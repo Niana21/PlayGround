@@ -2058,6 +2058,9 @@ fn material_finish_with_deposit(
             color[k] = ((color[k] as u16 * alpha + bg[k] as u16 * (255 - alpha)) / 255) as u8;
         }
     }
+    if mat.liquid() {
+        color = look57::translucent_liquid(game, x, y, mat, color);
+    }
     color
 }
 

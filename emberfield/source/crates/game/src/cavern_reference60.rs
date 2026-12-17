@@ -116,11 +116,9 @@ fn stone60(g: &Cave, x: i32, y: i32, m: Matter, mut c: [u8; 3]) -> [u8; 3] {
         c = c.map(|v| (v as u16 * 86 / 100) as u8);
     }
     if [get(0, -1), get(1, 0), get(-1, 0)].contains(&Matter::Water) {
-        c = [
-            (c[0] as u16 * 79 / 100) as u8,
-            (c[1] as u16 * 9 / 10) as u8,
-            c[2].saturating_add(5),
-        ];
+        c = look57::water_stain(c);
+    } else {
+        c = look57::chemical_stain(g, x, y, get(0, -1), get(-1, 0), get(1, 0), c);
     }
     // Keep geological deposits readable but stop uniformly bright grit.
     use cave::habitat::{Deposit, deposit};
@@ -129,6 +127,9 @@ fn stone60(g: &Cave, x: i32, y: i32, m: Matter, mut c: [u8; 3]) -> [u8; 3] {
         Deposit::Humus => (-7, 1, -3),
         Deposit::Salt => (2, 4, 8),
         Deposit::Sulfur => (7, 6, -5),
+        Deposit::Gold | Deposit::Coal => {
+            look57::vein_glint(g, x, y, deposit(g.world.seed, x, y) == Deposit::Gold)
+        }
         _ => (0, 0, 0),
     };
     c = [
@@ -230,6 +231,11 @@ pub(super) fn draw(game: &Cave, cam: V2, bytes: &mut [u8], cache: &mut Cache) {
                 color[1] = color[1].saturating_add(fire / 60);
             }
             let color = material_finish(game, wx, wy, mat, color);
+            let color = if mat.liquid() {
+                look57::translucent_liquid(game, wx, wy, mat, color)
+            } else {
+                color
+            };
             p.dot(x, y, surface54::skin(game, wx, wy, mat, color));
         }
     }

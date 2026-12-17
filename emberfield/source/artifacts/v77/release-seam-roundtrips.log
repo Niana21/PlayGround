@@ -1,6 +1,6 @@
-   Compiling emberfield-sim v0.77.0 (/home/user/emberfield/crates/sim)
-    Finished `release` profile [optimized] target(s) in 8.90s
-     Running `/var/tmp/ember-v33-target/release/examples/seam_route65 artifacts/v77/release-seam-roundtrips.json`
+   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
+    Finished `release` profile [optimized] target(s) in 3.71s
+     Running `target/release/examples/seam_route65 artifacts/v77/release-seam-roundtrips.json`
 seed0 Karst rightfalse passtrue phase5 openSome(1649) awaySome(1735) posV2 { x: 258.0, y: 875.9335 } hp100 fuel98.66658
 seed0 Karst righttrue passfalse phase1 openNone awayNone posV2 { x: 321.0, y: 839.76166 } hp100 fuel26.666628
 seed0 Basalt rightfalse passtrue phase5 openSome(770) awaySome(830) posV2 { x: 366.00073, y: 1258.8888 } hp100 fuel98.66664

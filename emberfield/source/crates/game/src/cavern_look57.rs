@@ -62,11 +62,9 @@ pub(super) fn stone_with_deposit(
         c = c.map(|v| (v as u16 * 86 / 100) as u8);
     }
     if [above, right, left].contains(&Matter::Water) {
-        c = [
-            (c[0] as u16 * 79 / 100) as u8,
-            (c[1] as u16 * 9 / 10) as u8,
-            c[2].saturating_add(5),
-        ];
+        c = water_stain(c);
+    } else {
+        c = chemical_stain(g, x, y, above, right, left, c);
     }
     // Keep geological deposits readable but stop uniformly bright grit.
     use cave::habitat::Deposit;
@@ -75,6 +73,7 @@ pub(super) fn stone_with_deposit(
         Deposit::Humus if m == Matter::Soil => (-7, 1, -3),
         Deposit::Salt => (2, 4, 8),
         Deposit::Sulfur => (7, 6, -5),
+        Deposit::Gold | Deposit::Coal => vein_glint(g, x, y, deposit == Deposit::Gold),
         _ => (0, 0, 0),
     };
     c = [
@@ -83,6 +82,106 @@ pub(super) fn stone_with_deposit(
         (c[2] as i16 + shift.2).clamp(0, 255) as u8,
     ];
     c
+}
+/// Noita liquid_stains: wet walls carry a trace of the touching liquid.
+/// The frozen-era Water darkening keeps its exact historical formula.
+pub(super) fn water_stain(c: [u8; 3]) -> [u8; 3] {
+    [
+        (c[0] as u16 * 79 / 100) as u8,
+        (c[1] as u16 * 9 / 10) as u8,
+        c[2].saturating_add(5),
+    ]
+}
+/// New-material stains only: blood, acid, oil, sludge, alcohol, lava.
+pub(super) fn chemical_stain(
+    g: &Cave,
+    x: i32,
+    y: i32,
+    above: Matter,
+    left: Matter,
+    right: Matter,
+    mut c: [u8; 3],
+) -> [u8; 3] {
+    let near = |m: Matter| above == m || left == m || right == m;
+    let s =
+        hash(g.world.seed ^ (x as u32).wrapping_mul(2654435761) ^ (y as u32).wrapping_mul(40503));
+    if near(Matter::Lava) {
+        // Scorched rock beside lava, cooling with distance from the vein.
+        let heat = if s.is_multiple_of(3) { 16 } else { 9 };
+        c = [
+            c[0].saturating_add(heat),
+            c[1].saturating_add(heat / 4),
+            (c[2] as u16 * 88 / 100) as u8,
+        ];
+    } else if near(Matter::Blood) {
+        c = [
+            c[0].saturating_add(if s.is_multiple_of(4) { 18 } else { 10 }),
+            (c[1] as u16 * 82 / 100) as u8,
+            (c[2] as u16 * 82 / 100) as u8,
+        ];
+    } else if near(Matter::Oil) {
+        c = [
+            (c[0] as u16 * 86 / 100) as u8 + 3,
+            (c[1] as u16 * 86 / 100) as u8,
+            (c[2] as u16 * 86 / 100) as u8,
+        ];
+    } else if near(Matter::Sludge) {
+        c = [
+            (c[0] as u16 * 92 / 100) as u8,
+            c[1].saturating_add(6),
+            (c[2] as u16 * 88 / 100) as u8,
+        ];
+    } else if near(Matter::Acid) {
+        c = [
+            c[0].saturating_add(8),
+            c[1].saturating_add(12),
+            c[2].saturating_add(4),
+        ];
+    } else if near(Matter::Alcohol) {
+        c = [
+            c[0].saturating_add(5),
+            c[1].saturating_add(5),
+            c[2].saturating_add(9),
+        ];
+    }
+    c
+}
+/// Noita gold and coal veins: rare bright nuggets inside a dimmed matrix.
+pub(super) fn vein_glint(g: &Cave, x: i32, y: i32, gold: bool) -> (i16, i16, i16) {
+    let s = hash(g.world.seed ^ (x as u32).wrapping_mul(8191) ^ (y as u32).wrapping_mul(131071));
+    if gold {
+        if s % 11 < 2 { (40, 31, -8) } else { (6, 4, -4) }
+    } else if s % 9 < 2 {
+        (-38, -36, -30)
+    } else {
+        (-8, -8, -7)
+    }
+}
+/// Render colour alpha straight from Noita materials.xml <graphics color>:
+/// water A0376259, acid 4B00ed32, oil e63D3728. Lava stays opaque.
+pub(super) fn liquid_alpha(m: Matter) -> Option<u16> {
+    match m {
+        Matter::Water => Some(160),
+        Matter::Acid => Some(75),
+        Matter::Oil => Some(230),
+        Matter::Alcohol => Some(150),
+        Matter::Sludge => Some(238),
+        Matter::Blood => Some(235),
+        _ => None,
+    }
+}
+/// Semi-transparent liquid body: the biome backdrop shows through, exactly
+/// like Noita's alpha-carrying material colours. Shared by both rasters.
+pub(super) fn translucent_liquid(g: &Cave, x: i32, y: i32, m: Matter, c: [u8; 3]) -> [u8; 3] {
+    match liquid_alpha(m) {
+        None => c,
+        Some(a) => {
+            let bg = backdrop(g, x, y);
+            std::array::from_fn(|k| {
+                ((c[k] as u16 * a + bg[k] as u16 * (255 - a) + 127) / 255) as u8
+            })
+        }
+    }
 }
 /// Deep silhouettes are distinct large masses, with the quiet rear face inside.
 /// Coordinates and contrast are stable; not a camera vignette or physical wall.
@@ -622,5 +721,83 @@ mod tests {
         g.grounded = true;
         g.vel = V2::new(0., 0.);
         assert!((6..12).contains(&a.frame(&g)));
+    }
+    #[test]
+    fn liquid_alphas_come_from_noita_materials_xml() {
+        assert_eq!(liquid_alpha(Matter::Water), Some(160));
+        assert_eq!(liquid_alpha(Matter::Acid), Some(75));
+        assert_eq!(liquid_alpha(Matter::Oil), Some(230));
+        assert_eq!(liquid_alpha(Matter::Alcohol), Some(150));
+        assert_eq!(liquid_alpha(Matter::Sludge), Some(238));
+        assert_eq!(liquid_alpha(Matter::Blood), Some(235));
+        assert_eq!(liquid_alpha(Matter::Lava), None);
+        assert_eq!(liquid_alpha(Matter::Rock), None);
+        assert_eq!(liquid_alpha(Matter::Fire), None);
+    }
+    #[test]
+    fn translucent_liquid_blends_toward_backdrop_and_lava_stays_opaque() {
+        let g = Cave::new(41);
+        let (x, y) = (100, 400);
+        let c = [180, 90, 60];
+        for m in [Matter::Water, Matter::Acid, Matter::Oil] {
+            let out = translucent_liquid(&g, x, y, m, c);
+            let a = liquid_alpha(m).unwrap();
+            let bg = backdrop(&g, x, y);
+            let want: [u8; 3] = std::array::from_fn(|k| {
+                ((c[k] as u16 * a + bg[k] as u16 * (255 - a) + 127) / 255) as u8
+            });
+            assert_eq!(out, want, "{m:?}");
+            assert_ne!(out, c);
+        }
+        assert_eq!(translucent_liquid(&g, x, y, Matter::Lava, c), c);
+    }
+    #[test]
+    fn chemical_stains_need_a_touching_liquid_and_water_keeps_frozen_formula() {
+        let stained = |m: Matter| {
+            let mut g = Cave::new(41);
+            g.field.put(100, 101, Matter::Rock);
+            g.field.put(100, 100, m);
+            stone_with_deposit(
+                &g,
+                100,
+                101,
+                Matter::Rock,
+                [90, 88, 84],
+                cave::habitat::Deposit::Stone,
+            )
+        };
+        let plain = stained(Matter::Air);
+        let red = stained(Matter::Blood);
+        assert_ne!(plain, red);
+        assert_ne!(stained(Matter::Water), plain);
+        let g = Cave::new(41);
+        let base = [90, 88, 84];
+        assert_eq!(
+            chemical_stain(&g, 100, 101, Matter::Air, Matter::Air, Matter::Air, base),
+            base
+        );
+        let red = chemical_stain(&g, 100, 101, Matter::Blood, Matter::Air, Matter::Air, base);
+        assert!(red[0] > base[0] && red[1] < base[1] && red[2] < base[2]);
+        assert_eq!(water_stain(base), [71, 79, 89]);
+    }
+    #[test]
+    fn vein_glints_are_rare_inside_dimmed_matrix() {
+        let g = Cave::new(41);
+        let mut bright = 0;
+        let mut n = 0;
+        for y in (250..340).step_by(2) {
+            for x in 200..280 {
+                let (dr, dg, db) = vein_glint(&g, x, y, true);
+                n += 1;
+                if dr > 20 {
+                    bright += 1;
+                    assert!(dg > 20 && db < 0);
+                } else {
+                    assert_eq!((dr, dg, db), (6, 4, -4));
+                }
+            }
+        }
+        assert!(bright * 4 < n, "nugget rarity {bright}/{n}");
+        assert!(bright > 0, "no nuggets at all");
     }
 }

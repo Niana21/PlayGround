@@ -1,19 +1,5 @@
-   Compiling proc-macro2 v1.0.107
-   Compiling quote v1.0.47
-   Compiling serde_core v1.0.229
-   Compiling zmij v1.0.23
-   Compiling memchr v2.8.4
-   Compiling unicode-ident v1.0.27
-   Compiling base64 v0.22.1
-   Compiling itoa v1.0.19
-   Compiling syn v3.0.10
-   Compiling bitflags v2.13.2
-   Compiling serde_json v1.0.156
-   Compiling serde_derive v1.0.229
-   Compiling serde v1.0.229
-   Compiling ron v0.11.0
    Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
-    Finished `release` profile [optimized] target(s) in 15.04s
+    Finished `release` profile [optimized] target(s) in 3.71s
      Running `target/release/examples/cave_route 0 1 2 41 778 4294967295`
 PILOT_POLICY swept_lookahead=false
 seed0 tick0 goal0/694 posV2 { x: 306.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 306.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 306.0, y: 149.0 } pilotV2 { x: 306.0, y: 149.0 } groundedfalse idle1

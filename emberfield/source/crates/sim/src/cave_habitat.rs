@@ -18,6 +18,8 @@ pub enum Deposit {
     Humus,
     Salt,
     Sulfur,
+    Gold,
+    Coal,
 }
 pub fn deposit(seed: u32, x: i32, y: i32) -> Deposit {
     let v = noise(seed ^ 0x434c4159, x, y, 79, 61);
@@ -27,7 +29,9 @@ pub fn deposit(seed: u32, x: i32, y: i32) -> Deposit {
     {
         return Deposit::Humus;
     }
-    if y > (crate::cave_world::GRID_TOP + 2 * crate::cave_world::LAYER_HEIGHT) as i32 && v > 580 {
+    let base = if y > (crate::cave_world::GRID_TOP + 2 * crate::cave_world::LAYER_HEIGHT) as i32
+        && v > 580
+    {
         Deposit::Sulfur
     } else if v < 300 {
         Deposit::Salt
@@ -37,7 +41,22 @@ pub fn deposit(seed: u32, x: i32, y: i32) -> Deposit {
         Deposit::Humus
     } else {
         Deposit::Stone
+    };
+    // Mine-wall veins (Noita coalmine carries gold and coal in the rock).
+    // They reclassify plain stone only: humus/salt/sulfur/clay patches and the
+    // flora/colony thresholds that read them stay byte-identical.
+    if base == Deposit::Stone
+        && y >= crate::cave_world::GRID_TOP as i32
+        && y < (crate::cave_world::GRID_TOP + crate::cave_world::LAYER_HEIGHT) as i32
+    {
+        if noise(seed ^ 0x474f4c44, x, y, 47, 37) > 820 {
+            return Deposit::Gold;
+        }
+        if noise(seed ^ 0x434f414c, x, y, 61, 53) > 790 {
+            return Deposit::Coal;
+        }
     }
+    base
 }
 pub fn damp(f: &Field, x: i32, y: i32) -> bool {
     // Sparse probes, bounded radius. No infinite source or far-away lake aura.
@@ -172,6 +191,43 @@ pub fn colonies(f: &Field, seed: u32) -> Vec<Colony> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn mine_veins_stay_in_the_mine_band_and_hold_clusters() {
+        let top = crate::cave_world::GRID_TOP as i32;
+        let bottom = (crate::cave_world::GRID_TOP + crate::cave_world::LAYER_HEIGHT) as i32;
+        for seed in [0u32, 41, 778, 123456, u32::MAX] {
+            let mut special = 0;
+            for y in [
+                top - 40,
+                top - 1,
+                top,
+                top + 60,
+                bottom - 1,
+                bottom,
+                bottom + 60,
+            ] {
+                for x in (0..1200).step_by(3) {
+                    let vein = matches!(deposit(seed, x, y), Deposit::Gold | Deposit::Coal);
+                    if y < top || y >= bottom {
+                        assert!(!vein, "vein outside Mine at {x},{y}");
+                    } else {
+                        special += usize::from(vein);
+                    }
+                }
+            }
+            assert!(special > 0, "no vein pixels anywhere for seed {seed}");
+        }
+        let mut edges = 0;
+        for x in 10..800 {
+            let a = deposit(41, x, top + 64);
+            let b = deposit(41, x + 1, top + 64);
+            let veinish = |d: Deposit| matches!(d, Deposit::Gold | Deposit::Coal);
+            if veinish(a) != veinish(b) {
+                edges += 1;
+            }
+        }
+        assert!(edges < 80, "vein scatter {edges}");
+    }
     #[test]
     fn water_has_local_not_global_influence() {
         let mut f = Field::empty();
