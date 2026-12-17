@@ -93,6 +93,10 @@ fn loop_path(w: &World, e: &Edge, side: f32) -> Vec<V2> {
 /// Up to two non-overlapping, context-valid bypasses per province. Refuges,
 /// old set-pieces and the giant tree's root are protected, never displaced.
 pub fn plan(w: &World) -> Vec<Reach> {
+    plan_with_cap(w, 2)
+}
+/// Deeper floors weave more province bypasses: the same grammar, a higher cap.
+pub fn plan_with_cap(w: &World, cap: usize) -> Vec<Reach> {
     let mut out: Vec<Reach> = Vec::new();
     let ancient = crate::cave::ancient::specimen(w).root;
     let rests: Vec<_> = w
@@ -123,7 +127,7 @@ pub fn plan(w: &World) -> Vec<Reach> {
             )
         });
         for e in edges {
-            if out.iter().filter(|s| s.province == province).count() >= 2 {
+            if out.iter().filter(|s| s.province == province).count() >= cap {
                 break;
             }
             if out

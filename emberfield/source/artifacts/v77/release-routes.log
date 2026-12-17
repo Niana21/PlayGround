@@ -1,4 +1,5 @@
-    Finished `release` profile [optimized] target(s) in 0.23s
+   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
+    Finished `release` profile [optimized] target(s) in 3.89s
      Running `target/release/examples/cave_route 0 1 2 41 778 4294967295`
 PILOT_POLICY swept_lookahead=false
 seed0 tick0 goal0/694 posV2 { x: 306.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 306.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 306.0, y: 149.0 } pilotV2 { x: 306.0, y: 149.0 } groundedfalse idle1

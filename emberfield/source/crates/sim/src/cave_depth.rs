@@ -23,10 +23,19 @@ impl Cave {
         let seed = self
             .run_seed
             .wrapping_add((depth - 1).wrapping_mul(0x9e3779b9));
-        let mut next = Self::new(seed);
-        // Only the initial run begins outdoors. Later gates lead directly to
-        // the new map's underground entry refuge, retaining actual positions.
-        next.pos = next.world.rooms[next.world.start_room].center;
+        let mut next = Self::new_for(seed, depth);
+        // Descending worlds never start at their entry hall: the arrival is
+        // the deepest-layer room, so the surface is a genuine climb away.
+        let arrival = ((crate::cave_world::LAYER_ROWS * 2) * crate::cave_world::COLS
+            ..crate::cave_world::COUNT)
+            .max_by_key(|&i| {
+                (
+                    next.world.rooms[i].center.y as i32,
+                    -next.world.rooms[i].center.x as i32,
+                )
+            })
+            .expect("bottom layer always has rooms");
+        next.pos = next.world.rooms[arrival].center;
         next.world.spawn = next.pos;
         next.world.benches[0] = next.pos;
         next.depth = depth;
@@ -96,6 +105,19 @@ mod tests {
         assert_eq!(c.outcome, Outcome::Playing);
     }
     #[test]
+    fn descent_arrives_in_the_deepest_layer_never_the_entry_hall() {
+        for seed in [41u32, 7, 123456] {
+            let mut c = Cave::new(seed);
+            c.pos.y = DEEP_GATE_Y + 12.;
+            assert!(c.descend());
+            let floor =
+                (crate::cave_world::GRID_TOP + 2 * crate::cave_world::LAYER_ROWS * 120) as f32;
+            assert!(c.pos.y >= floor, "{seed} {} < {floor}", c.pos.y);
+            let entry = c.world.rooms[c.world.start_room].center;
+            assert!(c.pos != entry);
+        }
+    }
+    #[test]
     fn deep_gate_requires_standing_in_the_bottom_zone() {
         let mut c = Cave::new(41);
         c.pos.y = DEEP_GATE_Y - 12.;
@@ -138,7 +160,7 @@ mod tests {
         for depth in 1..=6 {
             assert_eq!(a.depth, depth);
             assert!(seeds.insert(a.world.seed));
-            let b = Cave::new(a.world.seed);
+            let b = Cave::new_for(a.world.seed, a.depth);
             assert_eq!(
                 a.field.cells.iter().map(|c| c.mat as u64).sum::<u64>(),
                 b.field.cells.iter().map(|c| c.mat as u64).sum::<u64>()

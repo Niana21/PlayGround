@@ -1,2 +1,2 @@
-00f5373e6ed777ce29b5c1d2c7d7dfd5d6b495685098e43f5d6c5e72145c15c9  EMBERFIELD-0.77.0-noita.apk
-2d6a8b7938a85beb2f835f32a4b39432a4ae9f735b75816790f7bae74b0b47ca  emberfield77-noita-source.zip
+6ca09fffafcf4046e97680825ab1632a4164ab0010d8fb97ff1f705f42a3bb2a  EMBERFIELD-0.77.0-noita.apk
+beb81a55174df72006dcd2e964dd9e83685e6f4dbd962bf008bc4e8f1181c7b4  emberfield77-noita-source.zip

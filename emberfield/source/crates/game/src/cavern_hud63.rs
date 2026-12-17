@@ -33,8 +33,8 @@ fn wand_slot(parent: &mut ChildSpawnerCommands, icons: &icons::Icons, i: usize, 
             Action::Wand(i),
             WandSlot(i),
             Node {
-                width: px(46),
-                height: px(46),
+                width: px(42),
+                height: px(42),
                 border: UiRect::all(px(if selected { 2 } else { 1 })),
                 ..default()
             },
@@ -58,7 +58,7 @@ fn wand_slot(parent: &mut ChildSpawnerCommands, icons: &icons::Icons, i: usize, 
                     flex_direction: FlexDirection::Column,
                     align_items: AlignItems::Center,
                     justify_content: JustifyContent::Center,
-                    row_gap: px(3),
+                    row_gap: px(2),
                     ..default()
                 },
                 bevy::ui::FocusPolicy::Pass,
@@ -71,8 +71,8 @@ fn wand_slot(parent: &mut ChildSpawnerCommands, icons: &icons::Icons, i: usize, 
                         ..default()
                     },
                     Node {
-                        width: px(30),
-                        height: px(30),
+                        width: px(27),
+                        height: px(27),
                         ..default()
                     },
                     bevy::ui::FocusPolicy::Pass,
@@ -106,10 +106,10 @@ fn dock_button(
             Button,
             action,
             Node {
-                padding: UiRect::axes(px(9), px(7)),
-                min_height: px(44),
-                min_width: px(44),
-                column_gap: px(6),
+                padding: UiRect::axes(px(7), px(5)),
+                min_height: px(36),
+                min_width: px(36),
+                column_gap: px(5),
                 align_items: AlignItems::Center,
                 border: UiRect::all(px(1)),
                 ..default()
@@ -143,15 +143,15 @@ fn dock_button(
                     ..default()
                 },
                 Node {
-                    width: px(22),
-                    height: px(22),
+                    width: px(18),
+                    height: px(18),
                     ..default()
                 },
                 bevy::ui::FocusPolicy::Pass,
             ));
             match tag {
-                Some(l) => p.spawn((text(label, font, 12.), l)),
-                None => p.spawn(text(label, font, 12.)),
+                Some(l) => p.spawn((text(label, font, 11.), l)),
+                None => p.spawn(text(label, font, 11.)),
             };
         });
 }
@@ -170,10 +170,10 @@ fn root_node(part: Part, size: Vec2, insets: [f32; 4], menu: bool, _touch: bool)
             n.padding = UiRect::all(px(7.));
         }
         Part::Dock => {
-            n.right = px(r + 12.);
-            n.top = px(t + 12.);
-            n.width = px(((size.x - l - r) * 0.46 - 12.).max(1.));
-            n.row_gap = px(5.);
+            n.right = px(r + 10.);
+            n.top = px(t + 10.);
+            n.width = px(((size.x - l - r) * 0.32 - 10.).max(1.));
+            n.row_gap = px(4.);
             n.align_items = AlignItems::FlexEnd;
             n.flex_direction = FlexDirection::Column;
         }
@@ -241,7 +241,7 @@ pub(super) fn update(
             ))
             .with_children(|dock| {
                 dock.spawn(Node {
-                    column_gap: px(5),
+                    column_gap: px(4),
                     ..default()
                 })
                 .with_children(|row| {
@@ -250,7 +250,7 @@ pub(super) fn update(
                     }
                 });
                 dock.spawn(Node {
-                    column_gap: px(5),
+                    column_gap: px(4),
                     ..default()
                 })
                 .with_children(|row| {
@@ -283,19 +283,10 @@ pub(super) fn update(
                     );
                 });
                 dock.spawn(Node {
-                    column_gap: px(5),
+                    column_gap: px(4),
                     ..default()
                 })
                 .with_children(|row| {
-                    dock_button(
-                        row,
-                        &font.0,
-                        &icons,
-                        icons.kick.clone(),
-                        "ТОЛЧОК",
-                        None,
-                        Action::Kick,
-                    );
                     dock_button(
                         row,
                         &font.0,
@@ -669,7 +660,7 @@ mod tests {
             }
         }
         assert_eq!(wand_icons, 3);
-        assert!(plates >= 7, "dock buttons must face the gradient plate");
+        assert!(plates >= 6, "dock buttons must face the gradient plate");
     }
     #[test]
     fn dirty_selection_refreshes_text_without_waiting_a_tenth_second() {
@@ -792,9 +783,9 @@ mod tests {
             false,
             true,
         );
-        assert_eq!(n.right, px(43.));
-        assert_eq!(n.top, px(29.));
-        assert_eq!(n.width, px((768. - 23. - 31.) * 0.46 - 12.));
+        assert_eq!(n.right, px(41.));
+        assert_eq!(n.top, px(27.));
+        assert_eq!(n.width, px((768. - 23. - 31.) * 0.32 - 10.));
         assert_eq!(
             root_node(Part::Header, Vec2::new(768., 432.), [0.; 4], true, true).display,
             Display::None

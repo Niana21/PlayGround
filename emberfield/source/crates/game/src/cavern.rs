@@ -221,7 +221,6 @@ struct FlaskHud;
 struct MetricText;
 #[derive(Component, Clone, Copy, Debug, PartialEq)]
 enum Action {
-    Kick,
     Probe,
     Mark,
     Quiet,
@@ -909,12 +908,6 @@ fn buttons(
     }
     if let Some(action) = chosen {
         match action {
-            Action::Kick => {
-                if !state.menu && !state.paused && state.focused {
-                    state.cave.request_kick();
-                    state.block_pointer = true;
-                }
-            }
             Action::Probe | Action::Mark => {
                 let was_menu = state.menu;
                 if book.page != expedition73::Page::None {

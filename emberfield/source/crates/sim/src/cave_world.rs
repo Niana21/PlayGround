@@ -124,6 +124,15 @@ fn roll(seed: u32, domain: u32, index: usize) -> u32 {
 }
 impl World {
     pub fn plan(seed: u32) -> Self {
+        Self::plan_for(seed, 1)
+    }
+    /// Deeper floors keep the same layout grammar but weave more bypass
+    /// passages per province, so descending worlds grow more interconnected.
+    pub fn plan_for(seed: u32, depth: u32) -> Self {
+        let reach_cap = 2 + (depth.saturating_sub(1)).min(3) as usize;
+        Self::plan_inner(seed, reach_cap)
+    }
+    fn plan_inner(seed: u32, reach_cap: usize) -> Self {
         let start_room = 3 + (roll(seed, 1, 0) % (COLS as u32 - 5)) as usize;
         let seal_ids = std::array::from_fn::<_, 3, _>(|i| {
             ((i + 1) * LAYER_ROWS - 1) * COLS + (roll(seed, 2, i) % COLS as u32) as usize
@@ -303,7 +312,7 @@ impl World {
         }
         world.landmarks = landmarks::plan(&world);
         world.ecotones = landmarks::transitions(&world);
-        world.reaches = reaches::plan(&world);
+        world.reaches = reaches::plan_with_cap(&world, reach_cap);
         for s in &world.reaches {
             if let Some(i) = s.cache {
                 world.caches[i].pos = s.center();
@@ -385,7 +394,9 @@ impl World {
                     }),
             );
         }
-        let mut at = self.start_room;
+        // The walk begins at the room the actor actually spawns in, so descents
+        // that arrive deep route onward from there, not from the entry hall.
+        let mut at = self.room_at(self.spawn);
         for p in self.seals.into_iter().chain([self.exit]) {
             let target = self.room_at(p);
             let ids = self.route(at, target);

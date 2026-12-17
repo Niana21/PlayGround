@@ -14,7 +14,6 @@ pub(super) struct Icons {
     pub chart: Handle<Image>,
     pub runes: Handle<Image>,
     pub menu: Handle<Image>,
-    pub kick: Handle<Image>,
     pub probe: Handle<Image>,
     pub fill: Handle<Image>,
     pub pour: Handle<Image>,
@@ -168,17 +167,6 @@ fn menu_grid() -> Grid {
     g
 }
 
-fn kick_grid() -> Grid {
-    let mut g = Grid::new(S);
-    g.line(3, 6, 9, 6, SILVER);
-    g.line(8, 3, 11, 6, SILVER);
-    g.line(8, 9, 11, 6, SILVER);
-    g.set(2, 4, [120, 132, 126, 255]);
-    g.set(1, 6, [120, 132, 126, 255]);
-    g.set(2, 8, [120, 132, 126, 255]);
-    g
-}
-
 fn probe_grid() -> Grid {
     let mut g = Grid::new(S);
     g.rect(5, 1, 7, 2, SILVER);
@@ -260,7 +248,6 @@ pub(super) fn setup(images: &mut Assets<Image>) -> Icons {
         chart: images.add(chart_grid().image()),
         runes: images.add(runes_grid().image()),
         menu: images.add(menu_grid().image()),
-        kick: images.add(kick_grid().image()),
         probe: images.add(probe_grid().image()),
         fill: images.add(flask_grid(false).image()),
         pour: images.add(flask_grid(true).image()),
@@ -280,7 +267,6 @@ mod tests {
             chart_grid(),
             runes_grid(),
             menu_grid(),
-            kick_grid(),
             probe_grid(),
             flask_grid(false),
             flask_grid(true),

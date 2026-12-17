@@ -480,7 +480,12 @@ const RELICS: [V2; 3] = [
 const EXIT: V2 = V2 { x: 851., y: 298. };
 impl Cave {
     pub fn new(seed: u32) -> Self {
-        let mut world = crate::cave_world::World::plan(seed);
+        Self::new_for(seed, 1)
+    }
+    /// Deeper floors use the depth-aware planner and arrive in the bottom
+    /// layer: the way onward is down, the surface is a full climb away.
+    pub fn new_for(seed: u32, depth: u32) -> Self {
+        let mut world = crate::cave_world::World::plan_for(seed, depth);
         let field = world.rasterize();
         // Chests are grounded to the actual carved field, not the authored
         // outline: pockets, settles and reserve cuts may lower the real floor
