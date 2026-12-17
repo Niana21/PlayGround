@@ -1,0 +1,13 @@
+{
+  "session_date": "2026-12-07",
+  "method": "fetch_page, five public documentation pages read in this session; no claim of native engine source or latest game build",
+  "reference_assets_imported": false,
+  "sources": [
+    {"url":"https://noita.wiki.gg/wiki/Documentation:_SpriteComponent","revision_seen":58480,"read":"all, chunk0/1","used_facts":["alpha and visibility","separate emissive/additive/fog-hole","named animation"]},
+    {"url":"https://noita.wiki.gg/wiki/Documentation:_ProjectileComponent","read":"chunk0/2 only","used_facts":["frame-count lifetime","muzzle flash oriented along projectile path","velocity-dependent rotation/scale/animation"]},
+    {"url":"https://noita.wiki.gg/wiki/Documentation:_ParticleEmitterComponent","revision_seen":81326,"read":"all, chunk0/1","used_facts":["real and cosmetic particles are distinct","optional grid collision","optional lifetime alpha","trail previous/current positions","optional image-animation raytrace from source"]},
+    {"url":"https://noita.wiki.gg/wiki/Documentation:_SpriteAnimatorComponent","revision_seen":26674,"read":"all, chunk0/1","used_facts":["target sprite","animation state stack","finished-message machinery"]},
+    {"url":"https://noita.wiki.gg/wiki/Documentation:_CharacterPlatformingComponent","revision_seen":58789,"read":"all, chunk0/1","used_facts":["separate swim and fly parameters","animation thresholds","turning via X scale flip"]}
+  ],
+  "interpretation_limits": ["Configurable component options are not proof that every Noita effect uses them","Our seconds/30Hz are not Noita frame counts","No shared textures or engine algorithms imported","No exactNoita parity established"]
+}

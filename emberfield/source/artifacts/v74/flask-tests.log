@@ -1,0 +1,12 @@
+   Compiling emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 17.95s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-e20e863c5fb3964e)
+
+running 4 tests
+test cave::flask::tests74::blocked_dose_does_not_spend_budget ... ok
+test cave::flask::tests74::metered_hold_moves_exactly_sixteen_until_release ... ok
+test cave::flask::tests74::reserve_holds_sixteen_but_douse_can_use_it ... ok
+test cave::flask::tests74::combined_locks_preserve_mass_enthalpy_and_partial_burst ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 688 filtered out; finished in 0.02s
+

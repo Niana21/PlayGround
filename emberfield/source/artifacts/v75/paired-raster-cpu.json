@@ -1,0 +1,272 @@
+{
+  "version": "0.75.0",
+  "pairs": [
+    {
+      "74": [
+        {
+          "scene": 0,
+          "p50_ms": 5.2737,
+          "p95_ms": 7.0571,
+          "cold_ms": 17.1659,
+          "digest": "47b04c3df6f60eac"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.2037,
+          "p95_ms": 14.6982,
+          "cold_ms": 31.8195,
+          "digest": "96cd488ae2cc4da1"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.9988,
+          "p95_ms": 9.3004,
+          "cold_ms": 21.7479,
+          "digest": "2ec791e43ad438d2"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.2406,
+          "p95_ms": 7.1087,
+          "cold_ms": 18.0813,
+          "digest": "3261975b7475c359"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 4.9096,
+          "p95_ms": 6.4624,
+          "cold_ms": 16.7978,
+          "digest": "1ed8bd6f000d90dd"
+        }
+      ],
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.556,
+          "p95_ms": 8.5452,
+          "cold_ms": 21.1525,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.1286,
+          "p95_ms": 14.0127,
+          "cold_ms": 29.1651,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.0811,
+          "p95_ms": 8.3764,
+          "cold_ms": 20.3178,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.3919,
+          "p95_ms": 6.5691,
+          "cold_ms": 16.6495,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.9082,
+          "p95_ms": 8.0814,
+          "cold_ms": 22.8516,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.8767,
+          "p95_ms": 9.7177,
+          "cold_ms": 20.479,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.1268,
+          "p95_ms": 13.9674,
+          "cold_ms": 29.0342,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.0478,
+          "p95_ms": 8.6841,
+          "cold_ms": 20.2689,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.4888,
+          "p95_ms": 6.0096,
+          "cold_ms": 16.8303,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 6.0407,
+          "p95_ms": 8.141,
+          "cold_ms": 24.7523,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ],
+      "74": [
+        {
+          "scene": 0,
+          "p50_ms": 5.259,
+          "p95_ms": 7.4027,
+          "cold_ms": 21.1624,
+          "digest": "47b04c3df6f60eac"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.3359,
+          "p95_ms": 16.2725,
+          "cold_ms": 31.3628,
+          "digest": "96cd488ae2cc4da1"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.8998,
+          "p95_ms": 6.6746,
+          "cold_ms": 21.4191,
+          "digest": "2ec791e43ad438d2"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.228,
+          "p95_ms": 6.1947,
+          "cold_ms": 16.9188,
+          "digest": "3261975b7475c359"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 4.8425,
+          "p95_ms": 7.9225,
+          "cold_ms": 18.4279,
+          "digest": "1ed8bd6f000d90dd"
+        }
+      ]
+    },
+    {
+      "74": [
+        {
+          "scene": 0,
+          "p50_ms": 5.5113,
+          "p95_ms": 8.6672,
+          "cold_ms": 22.369,
+          "digest": "47b04c3df6f60eac"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.7155,
+          "p95_ms": 16.1371,
+          "cold_ms": 31.4898,
+          "digest": "96cd488ae2cc4da1"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.409,
+          "p95_ms": 10.4648,
+          "cold_ms": 24.8638,
+          "digest": "2ec791e43ad438d2"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.5744,
+          "p95_ms": 9.3369,
+          "cold_ms": 16.2828,
+          "digest": "3261975b7475c359"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.1242,
+          "p95_ms": 8.2209,
+          "cold_ms": 17.0422,
+          "digest": "1ed8bd6f000d90dd"
+        }
+      ],
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.8354,
+          "p95_ms": 9.8995,
+          "cold_ms": 22.8005,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.8265,
+          "p95_ms": 15.4603,
+          "cold_ms": 40.0673,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.7114,
+          "p95_ms": 11.9929,
+          "cold_ms": 27.4976,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.9476,
+          "p95_ms": 8.6272,
+          "cold_ms": 19.4144,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 6.5112,
+          "p95_ms": 9.8051,
+          "cold_ms": 21.5991,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "scene": 0,
+      "baseline74_p50_ms": 5.2737,
+      "candidate75_p50_ms": 6.8354,
+      "candidate75_p95_ms": 9.7177
+    },
+    {
+      "scene": 1,
+      "baseline74_p50_ms": 10.3359,
+      "candidate75_p50_ms": 10.1286,
+      "candidate75_p95_ms": 14.0127
+    },
+    {
+      "scene": 2,
+      "baseline74_p50_ms": 5.9988,
+      "candidate75_p50_ms": 6.0811,
+      "candidate75_p95_ms": 8.6841
+    },
+    {
+      "scene": 3,
+      "baseline74_p50_ms": 4.2406,
+      "candidate75_p50_ms": 4.4888,
+      "candidate75_p95_ms": 6.5691
+    },
+    {
+      "scene": 4,
+      "baseline74_p50_ms": 4.9096,
+      "candidate75_p50_ms": 6.0407,
+      "candidate75_p95_ms": 8.141
+    }
+  ],
+  "binaries": {
+    "74": "7ef567efffda9bdd6bed40db81a6c3e6adeb9edd3d3f1f65b71802257176c139",
+    "75": "ede36408ea8a8116f5e6c20aad63598f10f525cd76001da27c4d2253fe83351c"
+  },
+  "compiled_input_pins_sha256": "626dd08795457fb00c10bd99329a4fe306511c3f7902c7d0d4dcbf5018a15fcd",
+  "scope": "CPU-only terrain raster; each version current direct oracle exact. Three alternating runs,300samples/scene after20warmups. Generated scenes differ under gen14; not isolated texture algorithm comparison, not whole frame, GPU, Android or FPS.",
+  "physical_android_tested": false
+}

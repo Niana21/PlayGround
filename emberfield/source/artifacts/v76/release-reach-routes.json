@@ -1,0 +1,142 @@
+{
+  "controls_only": true,
+  "limits": "Six selected bypasses lying on sampled normal seal tours, not all graph approaches/bypasses/seeds/human Android playtest. A separately tried shortest approach to another side branch failed. Pilot may dig with ordinary wand when stuck.",
+  "natural_surface_start": true,
+  "runs": [
+    {
+      "bypass_midpoint": [
+        353.86114501953125,
+        469.7261657714844
+      ],
+      "goals": 682,
+      "hp": 75.0,
+      "outcome": "Escaped",
+      "province": "Timber",
+      "reach_index": 0,
+      "rooms": [
+        9,
+        17
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 0,
+      "ticks": 9316
+    },
+    {
+      "bypass_midpoint": [
+        753.4186401367188,
+        324.0566101074219
+      ],
+      "goals": 1022,
+      "hp": 100.0,
+      "outcome": "Escaped",
+      "province": "Shale",
+      "reach_index": 2,
+      "rooms": [
+        12,
+        13
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 42,
+      "ticks": 14209
+    },
+    {
+      "bypass_midpoint": [
+        293.69482421875,
+        904.8944091796875
+      ],
+      "goals": 698,
+      "hp": 75.0,
+      "outcome": "Escaped",
+      "province": "Karst",
+      "reach_index": 3,
+      "rooms": [
+        49,
+        50
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 0,
+      "ticks": 9334
+    },
+    {
+      "bypass_midpoint": [
+        378.9504089355469,
+        972.3092651367188
+      ],
+      "goals": 626,
+      "hp": 82.0,
+      "outcome": "Escaped",
+      "province": "Mycelium",
+      "reach_index": 4,
+      "rooms": [
+        43,
+        51
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 41,
+      "ticks": 7767
+    },
+    {
+      "bypass_midpoint": [
+        418.1310119628906,
+        1316.74072265625
+      ],
+      "goals": 718,
+      "hp": 78.0,
+      "outcome": "Escaped",
+      "province": "Basalt",
+      "reach_index": 8,
+      "rooms": [
+        66,
+        74
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 2,
+      "ticks": 9069
+    },
+    {
+      "bypass_midpoint": [
+        876.1349487304688,
+        1268.750244140625
+      ],
+      "goals": 698,
+      "hp": 75.0,
+      "outcome": "Escaped",
+      "province": "Oil",
+      "reach_index": 9,
+      "rooms": [
+        77,
+        78
+      ],
+      "seals": [
+        true,
+        true,
+        true
+      ],
+      "seed": 0,
+      "ticks": 9430
+    }
+  ],
+  "status": "PASS",
+  "teleport_heal_or_field_edits": false,
+  "version": "0.76.0"
+}

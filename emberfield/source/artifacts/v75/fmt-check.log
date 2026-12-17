@@ -1,0 +1,39 @@
+Diff in /home/user/emberfield/crates/game/src/cavern_raster61_tests.rs:36:
+     //75 deliberately removes false humus/clay colour from competent Rock.
+     // Frozen60 oracle is untouched. All other pixels must remain EXACT; the
+     // independent current slow oracle still checks the full cached raster.
+-    let ox=cam.x.round()as i32-WIDTH as i32/2;
+-    let oy=cam.y.round()as i32-HEIGHT as i32/2;
+-    use cave::habitat::{Deposit,deposit};
+-    for (i,(old,new)) in a.chunks_exact(4).zip(b.chunks_exact(4)).enumerate() {
+-        if old==new {continue;}
+-        let x=ox+(i%WIDTH)as i32;let y=oy+(i/WIDTH)as i32;
+-        assert_eq!(g.field.get(x,y),Matter::Rock,"unrelated delta {x},{y}");
+-        assert!(matches!(deposit(g.world.seed,x,y),Deposit::Clay|Deposit::Humus),"unrelated deposit {x},{y}");
+-        assert!(old[..3].iter().zip(&new[..3]).all(|(a,b)|a.abs_diff(*b)<=8),"excessive colour delta {x},{y}: {old:?}->{new:?}");
+-        assert_eq!(old[3],new[3]);
++    let ox = cam.x.round() as i32 - WIDTH as i32 / 2;
++    let oy = cam.y.round() as i32 - HEIGHT as i32 / 2;
++    use cave::habitat::{Deposit, deposit};
++    for (i, (old, new)) in a.chunks_exact(4).zip(b.chunks_exact(4)).enumerate() {
++        if old == new {
++            continue;
++        }
++        let x = ox + (i % WIDTH) as i32;
++        let y = oy + (i / WIDTH) as i32;
++        assert_eq!(g.field.get(x, y), Matter::Rock, "unrelated delta {x},{y}");
++        assert!(
++            matches!(deposit(g.world.seed, x, y), Deposit::Clay | Deposit::Humus),
++            "unrelated deposit {x},{y}"
++        );
++        assert!(
++            old[..3]
++                .iter()
++                .zip(&new[..3])
++                .all(|(a, b)| a.abs_diff(*b) <= 8),
++            "excessive colour delta {x},{y}: {old:?}->{new:?}"
++        );
++        assert_eq!(old[3], new[3]);
+     }
+ }
+ fn buffers() -> (Vec<u8>, Vec<u8>) {

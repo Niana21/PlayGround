@@ -1,0 +1,26 @@
+    Checking emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+error: this boolean expression can be simplified
+  --> crates/sim/src/cave_surface.rs:64:23
+   |
+64 |               } else if y >= GROUND && x > left && x < cx + 96
+   |  _______________________^
+65 | |                 || x > left && x < cx + 96 && y >= ridge_y(cx, x) + 5
+   | |_____________________________________________________________________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#nonminimal_bool
+   = note: `-D clippy::nonminimal-bool` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::nonminimal_bool)]`
+help: try
+   |
+64 -             } else if y >= GROUND && x > left && x < cx + 96
+65 -                 || x > left && x < cx + 96 && y >= ridge_y(cx, x) + 5
+64 +             } else if !(x <= left || x >= cx + 96 || y < GROUND && y < ridge_y(cx, x) + 5)
+   |
+64 -             } else if y >= GROUND && x > left && x < cx + 96
+65 -                 || x > left && x < cx + 96 && y >= ridge_y(cx, x) + 5
+64 +             } else if (y >= ridge_y(cx, x) + 5 || y >= GROUND) && x < cx + 96 && x > left
+   |
+
+error: could not compile `emberfield-sim` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `emberfield-sim` (lib test) due to 1 previous error

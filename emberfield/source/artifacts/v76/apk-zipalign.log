@@ -1,0 +1,9 @@
+Verifying alignment of /home/user/EMBERFIELD-0.76.0.apk (4)...
+      87 META-INF/com/android/build/gradle/app-metadata.properties (OK - compressed)
+     180 classes.dex (OK - compressed)
+     944 classes2.dex (OK - compressed)
+   16384 lib/arm64-v8a/libemberfield.so (OK)
+51095225 AndroidManifest.xml (OK - compressed)
+51096528 res/drawable/icon.png (OK)
+51098456 resources.arsc (OK)
+Verification successful

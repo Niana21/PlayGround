@@ -1,0 +1,11 @@
+CPU73_PAIR 1
+CPU73_PAIR 2
+CPU73_PAIR 3
+CPU73_PAIR 4
+CPU73_PAIR 5
+CPU73_PAIR 6
+CPU73_PAIR 7
+CPU73_PAIR 8
+CPU73_PAIR 9
+[{"scene": "idle71", "baseline72_p50_ms": 0.576765, "candidate73_p50_ms": 0.525989, "candidate73_p95_ms": 0.755519, "delta_ms": -0.05077599999999993}, {"scene": "combat71", "baseline72_p50_ms": 0.563576, "candidate73_p50_ms": 0.525348, "candidate73_p95_ms": 0.696798, "delta_ms": -0.03822799999999993}, {"scene": "crowd71", "baseline72_p50_ms": 0.641385, "candidate73_p50_ms": 0.611585, "candidate73_p95_ms": 0.784773, "delta_ms": -0.029799999999999938}, {"scene": "stress-dig72", "baseline72_p50_ms": 0.674671, "candidate73_p50_ms": 0.64394, "candidate73_p95_ms": 0.809936, "delta_ms": -0.030731000000000064}, {"scene": "stress-homing72", "baseline72_p50_ms": 1.025755, "candidate73_p50_ms": 0.99653, "candidate73_p95_ms": 1.171577, "delta_ms": -0.029224999999999945}, {"scene": "stress-bounce72", "baseline72_p50_ms": 0.588554, "candidate73_p50_ms": 0.556365, "candidate73_p95_ms": 0.724968, "delta_ms": -0.03218900000000002}]
+CPU73_DONE

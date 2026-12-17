@@ -1,0 +1,50 @@
+   Compiling emberfield v0.75.0 (/home/user/emberfield/crates/game)
+error[E0425]: cannot find function `prop` in this scope
+   --> crates/game/src/cavern_view66.rs:520:9
+    |
+520 |         prop(&mut p, (105, 100), 0);
+    |         ^^^^
+   --> /rustc/1159e78c4747b02ef996e55082b704c09b970588/library/core/src/mem/mod.rs:961:1
+    |
+    = note: similarly named function `drop` defined here
+    |
+help: a function with a similar name exists
+    |
+520 -         prop(&mut p, (105, 100), 0);
+520 +         drop(&mut p, (105, 100), 0);
+    |
+help: consider importing one of these functions
+    |
+365 +     use crate::cavern::art52::prop;
+    |
+365 +     use crate::cavern::style76::prop;
+    |
+
+error[E0502]: cannot borrow `*p` as mutable because it is also borrowed as immutable
+   --> crates/game/src/cavern_art52.rs:95:9
+    |
+ 81 |       for s in g
+    |  ______________-
+ 82 | |         .shots
+ 83 | |         .iter()
+ 84 | |         .filter(|s| {
+    | |                 --- immutable borrow occurs here
+...   |
+ 91 | |                 && p.pixel_alpha(s.pos.x.round() as i32 - ox, s.pos.y.round() as i32 - oy) > 0
+    | |                    - first borrow occurs due to use of `*p` in closure
+ 92 | |         })
+ 93 | |         .take(4)
+    | |________________- immutable borrow later used here
+ 94 |       {
+ 95 | /         halo(
+ 96 | |             p,
+ 97 | |             g,
+ 98 | |             s.pos,
+...   |
+105 | |             9,
+106 | |         );
+    | |_________^ mutable borrow occurs here
+
+Some errors have detailed explanations: E0425, E0502.
+For more information about an error, try `rustc --explain E0425`.
+error: could not compile `emberfield` (lib test) due to 2 previous errors

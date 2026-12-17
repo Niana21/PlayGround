@@ -1,0 +1,312 @@
+{
+  "all_attempts": [
+    {
+      "approach_hp": 57.0,
+      "approach_tick": 4011,
+      "end_hp": 62.0,
+      "index": 1,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Oil",
+      "roundtrip": {
+        "away": [
+          1038.0,
+          1379.0
+        ],
+        "away_landed_and_recharged_tick": 80,
+        "end_fuel": 98.66649627685547,
+        "end_hp": 62.0,
+        "end_phase": 5,
+        "end_position": [
+          986.0008544921875,
+          1393.864501953125
+        ],
+        "grounded_firing_ticks": 1,
+        "home": [
+          986.0,
+          1393.0
+        ],
+        "home_landed_and_recharged_tick": 122,
+        "open_tick": 41,
+        "passed": true,
+        "province": "Oil",
+        "seam": [
+          1006,
+          1376,
+          24
+        ],
+        "seed": 0,
+        "start_right": false,
+        "ticks": 122
+      },
+      "seed": 0,
+      "start_right": false,
+      "ticks": 4133
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 3566,
+      "end_hp": 77.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Oil",
+      "roundtrip": {
+        "away": [
+          606.0,
+          1402.0
+        ],
+        "away_landed_and_recharged_tick": 402,
+        "end_fuel": 98.66657257080078,
+        "end_hp": 77.0,
+        "end_phase": 5,
+        "end_position": [
+          550.0,
+          1411.979736328125
+        ],
+        "grounded_firing_ticks": 3,
+        "home": [
+          550.0,
+          1411.0
+        ],
+        "home_landed_and_recharged_tick": 482,
+        "open_tick": 332,
+        "passed": true,
+        "province": "Oil",
+        "seam": [
+          570,
+          1384,
+          28
+        ],
+        "seed": 1,
+        "start_right": false,
+        "ticks": 482
+      },
+      "seed": 1,
+      "start_right": false,
+      "ticks": 4048
+    },
+    {
+      "approach_hp": 98.0,
+      "approach_tick": 3954,
+      "end_hp": 98.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": false,
+      "province": "Oil",
+      "roundtrip": {
+        "away": [
+          918.0,
+          1400.0
+        ],
+        "away_landed_and_recharged_tick": null,
+        "end_fuel": 37.33329391479492,
+        "end_hp": 98.0,
+        "end_phase": 1,
+        "end_position": [
+          850.9998168945312,
+          1383.80712890625
+        ],
+        "grounded_firing_ticks": 10,
+        "home": [
+          838.0,
+          1410.0
+        ],
+        "home_landed_and_recharged_tick": null,
+        "open_tick": null,
+        "passed": false,
+        "province": "Oil",
+        "seam": [
+          858,
+          1384,
+          32
+        ],
+        "seed": 2,
+        "start_right": false,
+        "ticks": 1500
+      },
+      "seed": 2,
+      "start_right": false,
+      "ticks": 5454
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 1872,
+      "end_hp": 100.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Shale",
+      "roundtrip": {
+        "away": [
+          982.0,
+          666.0
+        ],
+        "away_landed_and_recharged_tick": 729,
+        "end_fuel": 97.333251953125,
+        "end_hp": 100.0,
+        "end_phase": 5,
+        "end_position": [
+          1058.0,
+          656.8644409179688
+        ],
+        "grounded_firing_ticks": 5,
+        "home": [
+          1058.0,
+          656.0
+        ],
+        "home_landed_and_recharged_tick": 974,
+        "open_tick": 635,
+        "passed": true,
+        "province": "Shale",
+        "seam": [
+          1006,
+          628,
+          24
+        ],
+        "seed": 42,
+        "start_right": true,
+        "ticks": 974
+      },
+      "seed": 42,
+      "start_right": true,
+      "ticks": 2846
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 3013,
+      "end_hp": 100.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": false,
+      "province": "Karst",
+      "roundtrip": {
+        "away": [
+          306.0,
+          1067.0
+        ],
+        "away_landed_and_recharged_tick": null,
+        "end_fuel": 69.33330535888672,
+        "end_hp": 100.0,
+        "end_phase": 1,
+        "end_position": [
+          242.0,
+          1065.9425048828125
+        ],
+        "grounded_firing_ticks": 10,
+        "home": [
+          242.0,
+          1065.0
+        ],
+        "home_landed_and_recharged_tick": null,
+        "open_tick": null,
+        "passed": false,
+        "province": "Karst",
+        "seam": [
+          266,
+          1056,
+          32
+        ],
+        "seed": 778,
+        "start_right": false,
+        "ticks": 1500
+      },
+      "seed": 778,
+      "start_right": false,
+      "ticks": 4513
+    },
+    {
+      "approach_hp": 91.0,
+      "approach_tick": 3414,
+      "end_hp": 91.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Mycelium",
+      "roundtrip": {
+        "away": [
+          966.0,
+          1104.0
+        ],
+        "away_landed_and_recharged_tick": 693,
+        "end_fuel": 97.33324432373047,
+        "end_hp": 91.0,
+        "end_phase": 5,
+        "end_position": [
+          898.0,
+          1105.9599609375
+        ],
+        "grounded_firing_ticks": 4,
+        "home": [
+          898.0,
+          1105.0
+        ],
+        "home_landed_and_recharged_tick": 919,
+        "open_tick": 523,
+        "passed": true,
+        "province": "Mycelium",
+        "seam": [
+          906,
+          1068,
+          32
+        ],
+        "seed": 123456,
+        "start_right": false,
+        "ticks": 919
+      },
+      "seed": 123456,
+      "start_right": false,
+      "ticks": 4333
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 3949,
+      "end_hp": 100.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Oil",
+      "roundtrip": {
+        "away": [
+          322.0,
+          1485.0
+        ],
+        "away_landed_and_recharged_tick": 1035,
+        "end_fuel": 97.3332748413086,
+        "end_hp": 100.0,
+        "end_phase": 5,
+        "end_position": [
+          262.0001525878906,
+          1502.9803466796875
+        ],
+        "grounded_firing_ticks": 7,
+        "home": [
+          262.0,
+          1502.0
+        ],
+        "home_landed_and_recharged_tick": 1093,
+        "open_tick": 962,
+        "passed": true,
+        "province": "Oil",
+        "seam": [
+          290,
+          1476,
+          24
+        ],
+        "seed": 4294967295,
+        "start_right": false,
+        "ticks": 1093
+      },
+      "seed": 4294967295,
+      "start_right": false,
+      "ticks": 5042
+    }
+  ],
+  "controls_only_no_teleport_heal_terrain_or_stat_edits": true,
+  "limits": "Selected omniscient graph/local-search pilot,not human discoverability or all routes. Uses actual combat and stock resources. Failed attempts retained. Not Android/FPS.",
+  "natural_surface_spawn_and_live_enemies_flora": true,
+  "physical_android_tested": false,
+  "status": "PASS",
+  "successful_natural_roundtrips": 5,
+  "version": "0.72.0"
+}

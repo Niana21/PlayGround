@@ -1,0 +1,592 @@
+{
+  "version": "0.77.0",
+  "frames": [
+    {
+      "file": "reports/v0.77-release/01-title-desktop.png",
+      "sha256": "675addb09eebcad98af92c6c516d4e60f0e591834dbf88c33096c3a3ca234bd2",
+      "size": [
+        1280,
+        720
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/02-title-small.png",
+      "sha256": "7b40151a2288d365361d2207bd23d9d7002e7d9c135286b77545b6193f9c9ba1",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/03-settings-small.png",
+      "sha256": "7aaabaa7a4d9195707e037e38f4e42f0330e319c9abfc5fc95b76a7e4177fbab",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/04-natural-entry.png",
+      "sha256": "bf45c15922d895d65f30898fb0e00246ff5351aeb8cbfdef24768ddccc0cb205",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/05-field-hub-small.png",
+      "sha256": "14d8f9113155e35f57599e3cb35d2fb2dae3cba18daff0b5c59ad0162f7fbb71",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/06-own-trace-and-marks.png",
+      "sha256": "affe4c09999cf82e9f2109f8fde18293c659f9e1a8cec8ebeda5259a0fcfe8f3",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/07-field-tasks.png",
+      "sha256": "e87c1869460685bcf7141b32027ffba06db09eaad47aaa4fc6b4a8e420f2c619",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/08-unknown-sample.png",
+      "sha256": "15fe78b16cde4f1bbb9108ab93af233a630dd75801bc10ccf673b25b70fd7898",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/09-locked-region-story.png",
+      "sha256": "0154f053ea6506c68b76c69658f87a3058d4b764bbb9cddef11df6ee4e8b0155",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/10-locked-bestiary.png",
+      "sha256": "df53e94de92b28170376349e25fe7a144d77c10010cbf1392d3260557482d602",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/11-real-chronology.png",
+      "sha256": "7d5d0db1dbb23695cee8115fb1709a728f9956d0a99d98fb8652d9dae0642be1",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/12-expedition-logistics.png",
+      "sha256": "9499e4cccf49982b73d3cb0d97b2df1733f203ddfc15c4b4e9787150d31ab57b",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/13-reserve-and-metered-small.png",
+      "sha256": "0d134004af6a8c0266cd0b07466f64fd832940b67d1591a0e5e6e0106204d2cd",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/14-reserve-settings.png",
+      "sha256": "6731dfb82fc0f11658061e2b4620560e6936dea8a748580a440d8a9e98e36596",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/15a-local-kick-attempt.png",
+      "sha256": "2115751777a6daa68dac49a643a3c3fdeb4433f245544b0631e1892c577ef8fc",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/15-return-menu.png",
+      "sha256": "abca00184f306b22e1ad2d797ce1a90b1b59964bc17ca3552458275350b232d5",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/16-workshop-small.png",
+      "sha256": "1b4d39306a90d0cb0fd89610d827596f830764b721f4742d9bf07b33ebd404e0",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/17-rune-palette-small.png",
+      "sha256": "5a90339a148fa650fc7aeb37ee9129f5f98e8c9ba8ddc9a1e504e2dedc79b81a",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/18-rune-palette-modifiers.png",
+      "sha256": "7dd8247f7d2d20c6d95176fe7dcd1ce149bb6ac2f1215f54864988adcd036814",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/19-edited-and-undo.png",
+      "sha256": "2205f484f2d34bdd4bdac6399f6c847fea3c1ee0f220026c70eaaff88024c6e4",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/20-cast-timeline-and-mana.png",
+      "sha256": "9b03b63db64340794d89b6f4278b566427ac4274db91032b333aa2f549630bf0",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/21-prepared-real-water-probe.png",
+      "sha256": "494cebc1ba1705afeb63c7ddf210c77c1349e7e8314ef46b746798c65225b9cc",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/26-contact-region-story.png",
+      "sha256": "4f219da6782e7c4287109bc0365afce2686f21818b446d792e084347018ccd97",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/27-confirmed-water-protocol.png",
+      "sha256": "849fde8b689676c70b6d0a9043b13b5bc9a8c7c931c69c7f6f571444b4790b72",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/22-real-reservoir.png",
+      "sha256": "5e0f2dd016a5234dadc0c37945ce38aa9eb75a6d1b6f8b87383caee46f52ebdc",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/23-trade-small.png",
+      "sha256": "be4a7463533ba7e4f9e4f1af74ef33fc095bb18504a1d9905ea2ecc2b5c384d4",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/24-reclaim-small.png",
+      "sha256": "b8aaef196f4d0441b616be483bf4a05ac5f3eac493784759b06ba27e2e96ef40",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.77-release/25-exchange-detail-small.png",
+      "sha256": "91b6a4a026897bfdb2bf4a31e3b1280642f01a25e46d8b62dc4fb7b68a7f9f1e",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    }
+  ],
+  "checks": [
+    {
+      "frame": "01-title-desktop",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Start",
+        "Book(Seeds)",
+        "Book(Guide)",
+        "Book(Journal)",
+        "Book(Field)",
+        "Book(Settings)"
+      ]
+    },
+    {
+      "frame": "02-title-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Start",
+        "Book(Seeds)",
+        "Book(Guide)",
+        "Book(Journal)",
+        "Book(Field)",
+        "Book(Settings)"
+      ]
+    },
+    {
+      "frame": "03-settings-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Quiet",
+        "Trace",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "04-natural-entry",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Book(Vessel)",
+        "Book(Field)",
+        "Kick",
+        "Probe"
+      ]
+    },
+    {
+      "frame": "05-field-hub-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Probe",
+        "Mark",
+        "Book(Route)",
+        "Book(Tasks)",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "06-own-trace-and-marks",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Mark",
+        "Book(Logistics)",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "07-field-tasks",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "08-unknown-sample",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Book(Samples(1))",
+        "Probe",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "09-locked-region-story",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Book(Regions(1))",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "10-locked-bestiary",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Book(Bestiary(1))",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "11-real-chronology",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Book(Logistics)",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "12-expedition-logistics",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "13-reserve-and-metered-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Outlet",
+        "Douse",
+        "Metered",
+        "ReserveWater",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "14-reserve-settings",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "15a-local-kick-attempt",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Kick",
+        "Probe"
+      ]
+    },
+    {
+      "frame": "15-return-menu",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Start",
+        "Book(Field)",
+        "Book(Settings)"
+      ]
+    },
+    {
+      "frame": "16-workshop-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Edit(0)",
+        "Edit(1)",
+        "Edit(2)",
+        "Resume",
+        "Book(Forecast)"
+      ]
+    },
+    {
+      "frame": "17-rune-palette-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "ChooseRune(0, Spark)",
+        "ChooseRune(0, Dig)",
+        "Book(Palette(0, 1))",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "18-rune-palette-modifiers",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "ChooseRune(0, Bounce)",
+        "ChooseRune(0, Empty)",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "19-edited-and-undo",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "UndoRunes",
+        "Book(Forecast)",
+        "Resume"
+      ]
+    },
+    {
+      "frame": "20-cast-timeline-and-mana",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "21-prepared-real-water-probe",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Probe",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "26-contact-region-story",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "27-confirmed-water-protocol",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "22-real-reservoir",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Metered",
+        "ReserveWater",
+        "CloseBook"
+      ]
+    },
+    {
+      "frame": "23-trade-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Workshop"
+      ]
+    },
+    {
+      "frame": "24-reclaim-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Reclaim",
+        "Workshop",
+        "Book(Exchange)"
+      ]
+    },
+    {
+      "frame": "25-exchange-detail-small",
+      "modal_buttons_inside": true,
+      "modal_targets_min44": true,
+      "no_checked_button_overlap": true,
+      "checked_actions": [
+        "Reclaim",
+        "CloseBook"
+      ]
+    }
+  ],
+  "binary_sha256": "cd58b0f5c11d822e3b6138cc80d3206b5f097f593f9b0082c07303d371fbf8ab",
+  "physical_android_tested": false,
+  "prepared_frames_are_not_progression_proof": true
+}

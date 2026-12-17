@@ -1,0 +1,31 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 10 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x000230 0x000230 R   0x8
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x1195d80 0x1195d80 R   0x4000
+  LOAD           0x1195d80 0x0000000001199d80 0x0000000001199d80 0x1b59bf0 0x1b59bf0 R E 0x4000
+  LOAD           0x2cef970 0x0000000002cf7970 0x0000000002cf7970 0x3792f8 0x379690 RW  0x4000
+  LOAD           0x3068c68 0x0000000003074c68 0x0000000003074c68 0x026960 0x0295c8 RW  0x4000
+  DYNAMIC        0x3065990 0x000000000306d990 0x000000000306d990 0x0001c0 0x0001c0 RW  0x8
+  GNU_RELRO      0x2cef970 0x0000000002cf7970 0x0000000002cf7970 0x3792f8 0x379690 R   0x1
+  GNU_EH_FRAME   0xadcdfc 0x0000000000adcdfc 0x0000000000adcdfc 0x1263c4 0x1263c4 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x0
+  NOTE           0x000270 0x0000000000000270 0x0000000000000270 0x000098 0x000098 R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .dynsym .gnu.version .gnu.version_r .gnu.hash .dynstr .rela.dyn .rela.plt .gcc_except_table .rodata .eh_frame_hdr .eh_frame 
+   02     .text .plt 
+   03     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   04     .data .bss 
+   05     .dynamic 
+   06     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   07     .eh_frame_hdr 
+   08     
+   09     .note.android.ident 
+   None   .comment .shstrtab 

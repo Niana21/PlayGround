@@ -1,0 +1,18 @@
+{
+  "version": "0.53.0",
+  "file": "organic53.idx",
+  "frames": 32,
+  "size": [
+    24,
+    24
+  ],
+  "families": [
+    "domed-cap",
+    "bracket-cap",
+    "ribbed-spore-head",
+    "pinnate-frond"
+  ],
+  "variants_per_family": 8,
+  "sha256": "ed839f72d240e7a59e4165d881505d8a0d26a616722efa77c830468cbd9c5f83",
+  "origin": "Original authored geometry only; no external image input; colours supplied by living plant state"
+}

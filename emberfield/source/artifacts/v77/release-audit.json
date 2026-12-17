@@ -1,0 +1,372 @@
+{
+  "version": "0.77.0",
+  "version_code": 78,
+  "generator_version": 14,
+  "status": "PASS",
+  "release_ready": true,
+  "substantive_changes": 30,
+  "substantive_improvements": [
+    {
+      "id": "77-01",
+      "title": "Раздельные позы подъёма и падения",
+      "cause": "Rise/Fall возвращали один grounded-кадр",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Новые собственные aerial77 банки выбираются по авторитетной Pose",
+      "verification": "rising_and_falling_do_not_use_identical_grounded_bank",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-02",
+      "title": "Вода не скрывает масло на теле",
+      "cause": "При wet>0 oil визуально полностью игнорировалось",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Независимые перемежающиеся source-alpha кластеры двух покрытий",
+      "verification": "wet_coating_does_not_hide_additional_oil",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-03",
+      "title": "Тихий режим убирает landing dust",
+      "cause": "Land отсутствовал в списке подавляемой декоративной обратной связи",
+      "code": "crates/game/src/cavern_view66.rs",
+      "change": "Live Land cue пропускается при quiet",
+      "verification": "quiet_mode_suppresses_landing_dust",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-04",
+      "title": "Верный индикатор мокрого противника",
+      "cause": "Условие !current ошибочно отправляло live wet status в oil-purple",
+      "code": "crates/game/src/cavern_view66.rs",
+      "change": "Wet colour выбирается и в current ветке",
+      "verification": "wet_enemy_status_bar_is_not_oil_purple",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-05",
+      "title": "Хвост не срезает закрытый угол",
+      "cause": "Короткий sampled sight ray не проверял обе клетки диагонального угла",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Trace использует строгий короткий supercover",
+      "verification": "trail_cannot_cut_a_closed_diagonal_corner",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-06",
+      "title": "Предупреждение не срезает закрытый угол",
+      "cause": "Warning-tip использовал тот же недостаточный sampled ray",
+      "code": "crates/game/src/cavern_view66.rs",
+      "change": "Декоративный отрезок останавливается по conservative contact ray",
+      "verification": "aim_warning_cannot_cut_a_closed_diagonal_corner",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-07",
+      "title": "Колба не перекрашивает камень",
+      "cause": "После object pass у hero/flask не оставалось terrain clip",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Scoped flask terrain clip с возвратом маски вызывающей стороны",
+      "verification": "flask_drawing_does_not_paint_over_rock",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-08",
+      "title": "Руны неподвижного снаряда не заменяют головку",
+      "cause": "Нулевой direction сводил боковые glyphs в один центральный пиксель",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Стабильный ортонормальный basis при скорости0",
+      "verification": "stationary_modified_shot_keeps_glyphs_outside_head",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-09",
+      "title": "Cast flash у реального spawn",
+      "cause": "Feedback находился на12px, а projectile появлялся на2px",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Cast position совпадает с реальным исходным spawn2 без переноса самого снаряда",
+      "verification": "cast_flash_is_at_the_simulation_spawn_not_twelve_cells_ahead",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-10",
+      "title": "Последний расход топлива виден как тяга",
+      "cause": "После расхода остатка до0 motion проверял уже пустой бак",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Передаётся факт thrust_used, а не повторно вычисленное намерение",
+      "verification": "last_fuel_tick_still_has_thrust_animation",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-11",
+      "title": "Hit flash затухает при оглушении",
+      "cause": "continue при stagger/burial обходил уменьшение flash timer",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Таймер уменьшается один раз на active tick до ранних выходов",
+      "verification": "stagger_does_not_freeze_hit_flash_forever",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-12",
+      "title": "Единая заморозка таймеров sleeping-врага",
+      "cause": "Recovery уменьшался вне awake area, остальные active timers нет",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Recovery переведён под тот же awake guard",
+      "verification": "sleeping_enemy_recovery_uses_same_frozen_clock_as_stagger",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-13",
+      "title": "Резерв воды не блокирует доступное масло",
+      "cause": "Mixed outlet выбирал зарезервированную воду и прекращал весь batch",
+      "code": "crates/sim/src/cave_flask.rs",
+      "change": "При резерве смешанный outlet сначала выбирает оставшееся масло; вода сохраняется",
+      "verification": "water_reserve_does_not_block_available_oil_in_mixed_outlet",
+      "classification": "failed_baseline_contract"
+    },
+    {
+      "id": "77-14",
+      "title": "Критические cues защищены от пыли",
+      "cause": "Полная FIFO могла вытеснить Damage/Blast/Seal ради Step",
+      "code": "crates/sim/src/cave_feedback.rs",
+      "change": "Bounded32 admission по приоритету, oldest-first внутри минимального приоритета",
+      "verification": "low_priority_footsteps_cannot_evict_damage_or_blast",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-15",
+      "title": "Материал шага фиксируется в событии",
+      "cause": "Рендер пересчитывал материал после разрушения/перемещения опоры",
+      "code": "crates/sim/src/cave_journey73.rs",
+      "change": "Snapshot ближайшей фактической контактной клетки в Cue.medium",
+      "verification": "step_snapshot_does_not_recolour_after_support_is_removed",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-16",
+      "title": "Всплеск сохраняет покинутую среду",
+      "cause": "После выхода из воды live resampling мог окрашивать splash в Rock/Oil",
+      "code": "crates/sim/src/cave_journey73.rs",
+      "change": "При выходе сохраняется old_medium, при входе текущая жидкость",
+      "verification": "splash_keeps_the_departed_water_when_current_cell_becomes_air",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-17",
+      "title": "Пузырь не перескакивает в другой бассейн",
+      "cause": "Проверялся лишь конечный liquid pixel, не пройденный путь/тип жидкости",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Snapshot среды и непрерывный same-medium путь до обода",
+      "verification": "tagged_bubble_cannot_teleport_into_a_disconnected_upper_pool",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-18",
+      "title": "Пыль шага несёт горизонтальный импульс",
+      "cause": "Событие не хранило скорость, dust всегда расходился неподвижно",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Направленный дрейф от записанной actor velocity",
+      "verification": "step_dust_carries_actor_horizontal_momentum",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-19",
+      "title": "Приземление читает силу удара",
+      "cause": "После столкновения vertical velocity уже0, все Land выглядели одинаково",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Запись fall_speed до обнуления; ограниченный impact fan",
+      "verification": "real_landing_event_records_impact_before_vertical_velocity_is_zeroed",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-20",
+      "title": "Высота всплеска зависит от пересечения",
+      "cause": "Медленное касание и быстрый вход имели одну декоративную дугу",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Ограниченная дуга от сохранённой vertical crossing speed",
+      "verification": "splash_height_depends_on_recorded_crossing_velocity",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-21",
+      "title": "Contact particles не появляются за стенкой",
+      "cause": "Air destination не гарантировал доступности из event source",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Строгий source-to-pixel ray для пыли и брызг",
+      "verification": "dust_does_not_resume_behind_a_thin_local_wall",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-22",
+      "title": "Косметические motes сталкиваются с сеткой",
+      "cause": "Motes перемещались напрямую и могли выйти из дальней стороны стены",
+      "code": "crates/sim/src/cave.rs",
+      "change": "Сегмент движения проверяется; столкновение завершает только cosmetic lifetime",
+      "verification": "cosmetic_motes_do_not_cross_grid_walls",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-23",
+      "title": "Головка payload вращается вместе с хвостом",
+      "cause": "Боковые Fire/Drill pixels оставались привязаны к экранным осям",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Общий velocity tangent/normal basis для всей геометрии shot",
+      "verification": "head_and_tail_share_the_velocity_basis",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-24",
+      "title": "Направленный cast-конус",
+      "cause": "Cast был общим четырёхточечным крестом без направления реального выстрела",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Короткий source-clipped конус по записанной оси",
+      "verification": "cast_cone_is_oriented_by_the_emitted_projectile_direction",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-25",
+      "title": "Направленные hit-осколки",
+      "cause": "Hit не отражал incident velocity и выглядел как прочие события",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Два коротких веера относительно tangent/normal попадания",
+      "verification": "hit_splinters_follow_actual_incident_direction",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-26",
+      "title": "Урон обозначен около тела",
+      "cause": "Damage cross визуально напоминал исходящий удар/взрыв",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Внутрь сходящиеся боковые brackets, без полноэкранной вспышки",
+      "verification": "damage_is_a_body_bracket_not_a_top_bottom_cross",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-27",
+      "title": "Открытый тайник: локальные блики",
+      "cause": "Cache использовал универсальный радиальный крест",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Пять коротких восходящих glints от фактического Cache event",
+      "verification": "cache_glints_rise_from_the_actual_opened_cache",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-28",
+      "title": "Печать: ограниченный эллипс",
+      "cause": "Seal повторял грамматику Hit/Blast",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Восемь вращающихся пиксельных кластеров с конечным lifetime",
+      "verification": "seal_uses_a_bounded_eight_cluster_ellipse",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-29",
+      "title": "Отдых: два спокойных потока",
+      "cause": "Rest изображался как очередная ударная вспышка",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Два малых восходящих зелёных потока без gameplay частиц",
+      "verification": "rest_has_two_green_updrafts_not_a_fake_blast",
+      "classification": "new_visual_or_cross_system_contract"
+    },
+    {
+      "id": "77-30",
+      "title": "Полное исчезновение важных cues",
+      "cause": "Уменьшение RGB оставляло затемняющий след вместо нулевого coverage",
+      "code": "crates/game/src/cavern_effects77.rs",
+      "change": "Lifetime-scaled opacity для Blast и остальных one-shot cues с возвратом caller opacity",
+      "verification": "expired_blast_and_all_other_cues_leave_no_black_cross",
+      "classification": "new_visual_or_cross_system_contract"
+    }
+  ],
+  "baseline_failed_contracts": [
+    "cavern::contract77_tests::cast_flash_is_at_the_simulation_spawn_not_twelve_cells_ahead",
+    "cavern::contract77_tests::aim_warning_cannot_cut_a_closed_diagonal_corner",
+    "cavern::contract77_tests::flask_drawing_does_not_paint_over_rock",
+    "cavern::contract77_tests::last_fuel_tick_still_has_thrust_animation",
+    "cavern::contract77_tests::quiet_mode_suppresses_landing_dust",
+    "cavern::contract77_tests::rising_and_falling_do_not_use_identical_grounded_bank",
+    "cavern::contract77_tests::sleeping_enemy_recovery_uses_same_frozen_clock_as_stagger",
+    "cavern::contract77_tests::stagger_does_not_freeze_hit_flash_forever",
+    "cavern::contract77_tests::stationary_modified_shot_keeps_glyphs_outside_head",
+    "cavern::contract77_tests::water_reserve_does_not_block_available_oil_in_mixed_outlet",
+    "cavern::contract77_tests::trail_cannot_cut_a_closed_diagonal_corner",
+    "cavern::contract77_tests::wet_coating_does_not_hide_additional_oil",
+    "cavern::contract77_tests::wet_enemy_status_bar_is_not_oil_purple"
+  ],
+  "tests": 1416,
+  "compiled_input_pins": 330,
+  "simulation_sources_intentionally_changed": true,
+  "frozen60_oracle_unchanged": true,
+  "oracle_tolerances_not_widened": true,
+  "worlds_checked": 66,
+  "main_routes_escaped": 8,
+  "prepared_roundtrips": 30,
+  "prepared_attempts": 38,
+  "natural_roundtrips": 7,
+  "natural_attempts": 7,
+  "route_pilot_unchanged_and_extended_budget_explicit": true,
+  "actual_linux_captures": 41,
+  "additional_diagnostic_renderer_atlas": true,
+  "paired_objects_summary": [
+    {
+      "scene": 0,
+      "baseline76_p50_ms": 0.00912,
+      "candidate77_p50_ms": 0.00916,
+      "candidate77_p95_ms": 0.00943
+    },
+    {
+      "scene": 1,
+      "baseline76_p50_ms": 0.23916,
+      "candidate77_p50_ms": 0.2433,
+      "candidate77_p95_ms": 0.27411
+    },
+    {
+      "scene": 2,
+      "baseline76_p50_ms": 0.15739,
+      "candidate77_p50_ms": 0.18528,
+      "candidate77_p95_ms": 0.21501
+    }
+  ],
+  "paired_sim_summary": [
+    {
+      "scene": "idle71",
+      "baseline76_p50_ms": 0.521812,
+      "candidate77_p50_ms": 0.520597,
+      "candidate77_p95_ms": 0.688418
+    },
+    {
+      "scene": "combat71",
+      "baseline76_p50_ms": 0.531089,
+      "candidate77_p50_ms": 0.524004,
+      "candidate77_p95_ms": 0.709542
+    },
+    {
+      "scene": "crowd71",
+      "baseline76_p50_ms": 0.614391,
+      "candidate77_p50_ms": 0.605335,
+      "candidate77_p95_ms": 0.851525
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline76_p50_ms": 0.645571,
+      "candidate77_p50_ms": 0.642271,
+      "candidate77_p95_ms": 0.837456
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline76_p50_ms": 1.006431,
+      "candidate77_p50_ms": 0.998088,
+      "candidate77_p95_ms": 1.2377
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline76_p50_ms": 0.555623,
+      "candidate77_p50_ms": 0.5487,
+      "candidate77_p95_ms": 0.724172
+    }
+  ],
+  "apk_sha256": "a7fd4beece756c065f57e2e683933946ca540cb408d79681cdc218a700fcef21",
+  "physical_android_tested": false,
+  "phone_fps_verified": false,
+  "exact_noita_parity": false,
+  "download_problem_resolved": false
+}

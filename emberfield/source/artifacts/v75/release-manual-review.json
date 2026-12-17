@@ -1,0 +1,186 @@
+{
+  "version": "0.75.0",
+  "manifest_hashes": {
+    "reports/v0.75-release/client-checks.json": "7d0998301e4e52bb4f48df744137fd1aa6537b7b91af7064e0e8878ffa74823a",
+    "reports/v0.75-landscape/surface-checks.json": "2102ee738e647ae73332ac9a7e2fa896f08a0ce278c15181bd5d32735f3999b3",
+    "reports/v0.75-landscape/province-checks.json": "7a7104bb38c442a5332e0a84193ea79225bf88e729e7b94db7a66f66128de5b7"
+  },
+  "frames": [
+    {
+      "file": "reports/v0.75-release/01-title-desktop.png",
+      "sha256": "700fd7d91987bcaab3711dd9f72baf040cf1e4db04741c8bd4ae4cdac91c391d"
+    },
+    {
+      "file": "reports/v0.75-release/02-title-small.png",
+      "sha256": "60518c321fd5a47f83b92c42aeabfc59f59d38c065a8c8a54d97c49e9f7f1561"
+    },
+    {
+      "file": "reports/v0.75-release/03-settings-small.png",
+      "sha256": "f235ddd61bfd4375e453f2f7e0c62b0f2d088bd59727442cfadc98d97bb45e50"
+    },
+    {
+      "file": "reports/v0.75-release/04-natural-entry.png",
+      "sha256": "c756a8fd75e1748619a25ab971665ff5c5b701aee2484fe9d88ccc79f3e0e96f"
+    },
+    {
+      "file": "reports/v0.75-release/05-field-hub-small.png",
+      "sha256": "560a01ea34102d39b1d86fbe40743d0ad557b19753ac6b8b75338dff38d46d53"
+    },
+    {
+      "file": "reports/v0.75-release/06-own-trace-and-marks.png",
+      "sha256": "e05ca3713d6aff50bd036baeb1bfd152a28e94332576cabd84f9b802a2bc46f6"
+    },
+    {
+      "file": "reports/v0.75-release/07-field-tasks.png",
+      "sha256": "c26313b69e327f2a7b5920b4fadf27613c9a38fb0e9d90b9c301583d42e0d7c8"
+    },
+    {
+      "file": "reports/v0.75-release/08-unknown-sample.png",
+      "sha256": "6172fbd86de77f9ee8e0024b25a98eeb0257027732ef236726d8a77df9ae53e5"
+    },
+    {
+      "file": "reports/v0.75-release/09-locked-region-story.png",
+      "sha256": "82aef088eb05d21d65ebace16222f15b8df8f70be27f0e5a5dada38644993fcb"
+    },
+    {
+      "file": "reports/v0.75-release/10-locked-bestiary.png",
+      "sha256": "e47cad02f6da66dc54b030ebc6264c2bdd15c5ab2bad2b8b5c9eb6cab7474c4c"
+    },
+    {
+      "file": "reports/v0.75-release/11-real-chronology.png",
+      "sha256": "9b3bb9133cc748e8a5521a7588e76b0510b3c012dd9a26914636932874fe29f0"
+    },
+    {
+      "file": "reports/v0.75-release/12-expedition-logistics.png",
+      "sha256": "206b729794242b7534b80a113929308d9dc73bd02980bd5266e13b8133f4bdf0"
+    },
+    {
+      "file": "reports/v0.75-release/13-reserve-and-metered-small.png",
+      "sha256": "f85754ab66a97ab9f29f9b32e8a9faef2755f47ef69d315a2c48a7220cf098c6"
+    },
+    {
+      "file": "reports/v0.75-release/14-reserve-settings.png",
+      "sha256": "607aa64acada5cfa9936591a11aaf0561a78b5e72de3afa3ee74c2acd340fb81"
+    },
+    {
+      "file": "reports/v0.75-release/15a-local-kick-attempt.png",
+      "sha256": "370b4742768b0826a37f20d76dd75a1db4dec88737ed42c4b3bb509940050bc5"
+    },
+    {
+      "file": "reports/v0.75-release/15-return-menu.png",
+      "sha256": "d30e0fdb621e6686deb4cb240899dc2f57d2afff44d63c67222604d6f1d97fae"
+    },
+    {
+      "file": "reports/v0.75-release/16-workshop-small.png",
+      "sha256": "a8c656501ce550abade4c8a7afff9dc538fd9f1499c4d365146c3cafb1a2dfa6"
+    },
+    {
+      "file": "reports/v0.75-release/17-rune-palette-small.png",
+      "sha256": "5a1618286fbe6b9e62ed4d3419834794805adedcd1f50d0c9186a2cbb5b80690"
+    },
+    {
+      "file": "reports/v0.75-release/18-rune-palette-modifiers.png",
+      "sha256": "c5690267920550320e7cee5de76088a4bb36eda7c20afa58daf7451f2792971f"
+    },
+    {
+      "file": "reports/v0.75-release/19-edited-and-undo.png",
+      "sha256": "90565a4ca8db256dffebac6a5b88bfd29ef0872174d1b92e07d39b111b249934"
+    },
+    {
+      "file": "reports/v0.75-release/20-cast-timeline-and-mana.png",
+      "sha256": "a8fb674fab35be010df9f986f76eb120b67d2994aea3570afef9d04135a13d12"
+    },
+    {
+      "file": "reports/v0.75-release/21-prepared-real-water-probe.png",
+      "sha256": "e48efdd7dd9b7501703282ec8eb2aed17adc9fcc24edb6cacac6597018cd8c2a"
+    },
+    {
+      "file": "reports/v0.75-release/26-contact-region-story.png",
+      "sha256": "09cd61365d8666391af5303e01e4c37c189bbd2ab8912d64ea95b6d109206fcf"
+    },
+    {
+      "file": "reports/v0.75-release/27-confirmed-water-protocol.png",
+      "sha256": "0cccf756c93bd6ad865e6e4d489bbb0cedf662537dd130f6aecffb5fcfe8cc73"
+    },
+    {
+      "file": "reports/v0.75-release/22-real-reservoir.png",
+      "sha256": "55f1cc48a738a081acdd03432f897d27f287a9bdb7a8f130b3e1cc2c8faeacfe"
+    },
+    {
+      "file": "reports/v0.75-release/23-trade-small.png",
+      "sha256": "d9a3a841c62123ac2dc2de97748fcefefc71ba393605e3ce38fffaf72b27b84b"
+    },
+    {
+      "file": "reports/v0.75-release/24-reclaim-small.png",
+      "sha256": "823863a37de972000587347cdbcc4e75dd18e953a8824f8b827ec8737ab08ecf"
+    },
+    {
+      "file": "reports/v0.75-release/25-exchange-detail-small.png",
+      "sha256": "95efbf227ab71fd0260435b271541161b03fa8794c8836b743cd53de96b0ea3b"
+    },
+    {
+      "file": "reports/v0.75-landscape/surface-start.png",
+      "sha256": "8a2c9a46abc92433cfc45a14a1c76aea28da26bffc00d3d6dd91f0a93ac08bd8"
+    },
+    {
+      "file": "reports/v0.75-landscape/surface-chart-compact.png",
+      "sha256": "782170def75c24ea7daab9f02500d47cae5143d262e5059005fe79cadb0954da"
+    },
+    {
+      "file": "reports/v0.75-landscape/surface-entrance.png",
+      "sha256": "fa82817c8ab62f4ad21a8c7237c46f6ae1ae8f1762375fab57cef2f464089961"
+    },
+    {
+      "file": "reports/v0.75-landscape/surface-descent.png",
+      "sha256": "68fe3dab1527f4f928e042a8cc60abe446d192b98be3357b63b53f53038cf349"
+    },
+    {
+      "file": "reports/v0.75-landscape/surface-ridge-flight.png",
+      "sha256": "f252470b1205df6c53bd7b37560488733d97a76cedc4f9d007774f2b9bd4b869"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-timber.png",
+      "sha256": "ac79c08374637152bef957171f38f11683e4b1938c6de0b65f4b7f3f446f1464"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-shale.png",
+      "sha256": "dfddfd1ce706af3590530b63375d3faa9716353b7162f48b5ca5072dd8539b9e"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-karst.png",
+      "sha256": "d24858e49fc5c3066a2bedc59f14e51198a8251744fd50a9cae6c60923a7e3f3"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-mycelium.png",
+      "sha256": "3ca44f8eb144e8f8923ebed9d3e0cff5c14d83589100ba64648cd74fea278731"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-mycelium-alive.png",
+      "sha256": "48993cb25907475d7af35799f4ece2cbc948e93b36290785b4aad537a62ab63f"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-basalt.png",
+      "sha256": "c5a00ae999ff5dcf95fdd8f512d53b5b8e8da464b8e3591ac066911e075b7272"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-oil.png",
+      "sha256": "cb092780af6fb8d745c88f51e7520726d98be68ad34f384a82057e23172ff623"
+    },
+    {
+      "file": "reports/v0.75-landscape/province-boundary.png",
+      "sha256": "5871a1c65e72622e2dd26ec1c968699899cdf805396438be988a46460185c3f6"
+    }
+  ],
+  "review_scope": "All41final frames inspected as overview/contact sheet; surface/entry/descent/title/province families and selected small-screen trade opened at full resolution. Automated layout checks inspect declared buttons, not every text glyph or physical touch UX.",
+  "observations": [
+    "Rock mass reads as broad competent host; long soil sheets and finite sand pockets, not widespread powder",
+    "Mine entrance has sloped route, vault, lintel and narrow body-clear descent; actual keyboard walk completed",
+    "Large bright rectangular mountain core removed; thin eastern hard buttress remains a deliberately straight artificial boundary and is visually distinguishable",
+    "Province art/floors/roofs/rear are differentiated; substrate still shares original room/graph layout",
+    "Flora does not overpaint solid pixels under tested render contract; live frames differ without world editing",
+    "Small-screen modal buttons tested within screen and nonoverlapping; sample/route/chronology/workshop/trade content remains dense, not redesigned here",
+    "No screenshot is proof of Android/FPS or exactNoita appearance"
+  ],
+  "physical_android_tested": false,
+  "minimum_120fps_verified": false
+}

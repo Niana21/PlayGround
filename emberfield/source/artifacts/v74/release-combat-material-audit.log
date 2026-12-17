@@ -1,0 +1,4 @@
+   Compiling emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+    Finished `release` profile [optimized] target(s) in 3.94s
+     Running `/var/tmp/ember-v33-target/release/examples/combat_material_audit60 artifacts/v74/release-combat-material-audit.json`
+PASS20contacthistoriesx180ticks/finiteburn/wash/wet/mineral/nonstacking

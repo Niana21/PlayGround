@@ -1,0 +1,66 @@
+{
+  "method": "XML structural comparison, raw attributes only; no engine defaults or inheritance inferred",
+  "added_names": [
+    "beer",
+    "fungi_yellow",
+    "grass_darker",
+    "grass_holy",
+    "just_death",
+    "magic_gas_fungus",
+    "magic_gas_midas",
+    "magic_gas_polymorph",
+    "magic_gas_teleport",
+    "magic_gas_weakness",
+    "magic_gas_worm_blood",
+    "magic_liquid_weakness",
+    "mammi",
+    "meat_static",
+    "milk",
+    "mimic_liquid",
+    "molut",
+    "plant_material_dark",
+    "plastic_grey",
+    "plastic_grey_molten",
+    "pus",
+    "rock_box2d_nohit_heavy",
+    "static_magic_material"
+  ],
+  "removed_names": [],
+  "selected_materials": {
+    "water": {
+      "changed_attributes": {
+        "tags": [
+          "[liquid],[corrodible],[freezable],[water],[liquid_common]",
+          "[liquid],[corrodible],[freezable],[water],[liquid_common],[chaotic_transmutation]"
+        ]
+      },
+      "whole_node_xml_bytes_equal": false
+    },
+    "oil": {
+      "changed_attributes": {
+        "tags": [
+          "[liquid],[burnable],[impure],[liquid_common]",
+          "[liquid],[burnable],[impure],[liquid_common],[chaotic_transmutation]"
+        ]
+      },
+      "whole_node_xml_bytes_equal": false
+    },
+    "sand": {
+      "changed_attributes": {
+        "tags": [
+          "[sand_ground],[corrodible],[meltable_to_lava_fast],[alchemy]",
+          "[sand_ground],[corrodible],[meltable_to_lava_fast],[alchemy],[chaotic_transmutation]"
+        ]
+      },
+      "whole_node_xml_bytes_equal": false
+    },
+    "rock_static": {
+      "changed_attributes": {},
+      "whole_node_xml_bytes_equal": true
+    },
+    "wood_static": {
+      "changed_attributes": {},
+      "whole_node_xml_bytes_equal": true
+    }
+  }
+}

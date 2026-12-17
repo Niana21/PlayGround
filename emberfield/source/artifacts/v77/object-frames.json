@@ -1,0 +1,38 @@
+[
+  {
+    "file": "reports/v0.77-landscape/objects-76-0.png",
+    "sha256": "ce4555fb26518e96451d755840e3603a464631927e94704a1715128d88a58634",
+    "baseline_version": 76,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  },
+  {
+    "file": "reports/v0.77-landscape/objects-76-1.png",
+    "sha256": "ed8322cba7dfce0e9d40f0d1a26ed41cf386b0f7413aa841d48ec73b5fafe893",
+    "baseline_version": 76,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  },
+  {
+    "file": "reports/v0.77-landscape/objects-76-2.png",
+    "sha256": "e2b3541088ca16cd39d47d6d837c8faf29f1e1fd5066e2358e7ddf12c2df0f46",
+    "baseline_version": 76,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  },
+  {
+    "file": "reports/v0.77-landscape/objects-77-0.png",
+    "sha256": "a8d5786b78c34c8500f88ddbd75b400f748a839516828eaae790408a9e311b2b",
+    "baseline_version": 77,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  },
+  {
+    "file": "reports/v0.77-landscape/objects-77-1.png",
+    "sha256": "a6d1916bd9b53f9f629936ac0b3d688b1a826cfeac64b16ed1ac1aa526ec65fc",
+    "baseline_version": 77,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  },
+  {
+    "file": "reports/v0.77-landscape/objects-77-2.png",
+    "sha256": "f2def23f975c9d04c29bbefab97382fa2b4debcb96d665e32f7f39585c950738",
+    "baseline_version": 77,
+    "source": "Direct actual renderer functions in shared controlled benchmark fixture; not a live-game screenshot"
+  }
+]

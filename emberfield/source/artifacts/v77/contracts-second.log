@@ -1,0 +1,43 @@
+   Compiling emberfield-sim v0.76.0 (/home/user/emberfield/crates/sim)
+   Compiling emberfield v0.76.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 20.08s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-8887213c0a3af032)
+
+running 34 tests
+test cavern::contract77_tests::aim_warning_cannot_cut_a_closed_diagonal_corner ... ok
+test cavern::contract77_tests::cache_glints_rise_from_the_actual_opened_cache ... ok
+test cavern::contract77_tests::cast_flash_is_at_the_simulation_spawn_not_twelve_cells_ahead ... ok
+test cavern::contract77_tests::cosmetic_motes_do_not_cross_grid_walls ... ok
+test cavern::contract77_tests::cast_cone_is_oriented_by_the_emitted_projectile_direction ... ok
+test cavern::contract77_tests::damage_is_a_body_bracket_not_a_top_bottom_cross ... ok
+test cavern::contract77_tests::death_pose_holds_terminal_authored_frame ... ok
+test cavern::contract77_tests::dust_does_not_resume_behind_a_thin_local_wall ... ok
+test cavern::contract77_tests::effect_branches_respect_terrain_visibility_and_caller_opacity ... ok
+test cavern::contract77_tests::each_new_event_grammar_is_distinct ... ok
+test cavern::contract77_tests::flask_drawing_does_not_paint_over_rock ... ok
+test cavern::contract77_tests::expired_blast_and_all_other_cues_leave_no_black_cross ... ok
+test cavern::contract77_tests::head_and_tail_share_the_velocity_basis ... ok
+test cavern::contract77_tests::hit_splinters_follow_actual_incident_direction ... ok
+test cavern::contract77_tests::landing_fan_height_depends_on_recorded_impact_speed ... ok
+test cavern::contract77_tests::low_priority_footsteps_cannot_evict_damage_or_blast ... ok
+test cavern::contract77_tests::last_fuel_tick_still_has_thrust_animation ... ok
+test cavern::contract77_tests::quiet_mode_suppresses_landing_dust ... ok
+test cavern::contract77_tests::real_step_producer_captures_contact_material_and_velocity ... ok
+test cavern::contract77_tests::rest_has_two_green_updrafts_not_a_fake_blast ... ok
+test cavern::contract77_tests::rising_and_falling_do_not_use_identical_grounded_bank ... ok
+test cavern::contract77_tests::seal_uses_a_bounded_eight_cluster_ellipse ... ok
+test cavern::contract77_tests::sleeping_enemy_recovery_uses_same_frozen_clock_as_stagger ... ok
+test cavern::contract77_tests::splash_height_depends_on_recorded_crossing_velocity ... ok
+test cavern::contract77_tests::splash_keeps_the_departed_water_when_current_cell_becomes_air ... ok
+test cavern::contract77_tests::stationary_modified_shot_keeps_glyphs_outside_head ... ok
+test cavern::contract77_tests::stagger_does_not_freeze_hit_flash_forever ... ok
+test cavern::contract77_tests::step_snapshot_does_not_recolour_after_support_is_removed ... ok
+test cavern::contract77_tests::step_dust_carries_actor_horizontal_momentum ... ok
+test cavern::contract77_tests::tagged_bubble_cannot_teleport_into_a_disconnected_upper_pool ... ok
+test cavern::contract77_tests::trail_cannot_cut_a_closed_diagonal_corner ... ok
+test cavern::contract77_tests::water_reserve_does_not_block_available_oil_in_mixed_outlet ... ok
+test cavern::contract77_tests::wet_coating_does_not_hide_additional_oil ... ok
+test cavern::contract77_tests::wet_enemy_status_bar_is_not_oil_purple ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 278 filtered out; finished in 8.13s
+

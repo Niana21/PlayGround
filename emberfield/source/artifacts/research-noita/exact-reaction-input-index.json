@@ -1,0 +1,1427 @@
+{
+  "scope": "Exact raw input tokens only. Does NOT include inherited tag expansion, runtime conditions, cadence, product placement or reaction dispatch.",
+  "inputs": {
+    "water": [
+      {
+        "raw_reaction_index": 3,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "100",
+          "input_cell1": "cement",
+          "input_cell2": "water",
+          "output_cell1": "concrete_static",
+          "output_cell2": "air",
+          "destroy_horizontally_lonely_pixels": "1",
+          "req_lifetime": "600"
+        }
+      },
+      {
+        "raw_reaction_index": 6,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "100",
+          "input_cell1": "water",
+          "input_cell2": "cement",
+          "output_cell1": "concrete_static",
+          "output_cell2": "air",
+          "destroy_horizontally_lonely_pixels": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 9,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "20",
+          "input_cell1": "[fire]",
+          "input_cell2": "water",
+          "output_cell1": "[fire]",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 22,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "water",
+          "input_cell2": "ice",
+          "output_cell1": "water",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 23,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "water",
+          "input_cell2": "ice_static",
+          "output_cell1": "water",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 24,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "water",
+          "input_cell2": "[ice]",
+          "output_cell1": "water",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 25,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "8",
+          "input_cell1": "ice_static",
+          "input_cell2": "water",
+          "output_cell1": "ice_static",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 26,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "6",
+          "input_cell1": "snow_static",
+          "input_cell2": "water",
+          "output_cell1": "snow_static",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 27,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "4",
+          "input_cell1": "snow_sticky",
+          "input_cell2": "water",
+          "input_cell3": "air",
+          "output_cell1": "snow_sticky",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 28,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "snowrock_static",
+          "input_cell2": "water",
+          "output_cell1": "snowrock_static",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 30,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "8",
+          "input_cell1": "ice",
+          "input_cell2": "water",
+          "output_cell1": "ice_static",
+          "output_cell2": "water_ice"
+        }
+      },
+      {
+        "raw_reaction_index": 35,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "13",
+          "input_cell1": "water",
+          "input_cell2": "radioactive_liquid",
+          "output_cell1": "water",
+          "output_cell2": "water"
+        }
+      },
+      {
+        "raw_reaction_index": 43,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "5",
+          "input_cell1": "salt",
+          "input_cell2": "water",
+          "output_cell1": "air",
+          "output_cell2": "water_salt"
+        }
+      },
+      {
+        "raw_reaction_index": 57,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "20",
+          "input_cell1": "[meltable]_molten",
+          "input_cell2": "water",
+          "output_cell1": "[meltable]",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 62,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "20",
+          "input_cell1": "[meltable_plastic]_molten",
+          "input_cell2": "water",
+          "output_cell1": "plastic_grey",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 65,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "water",
+          "output_cell1": "rock_static",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 132,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "mushroom_seed",
+          "input_cell2": "water",
+          "input_cell3": "air",
+          "output_cell1": "mushroom",
+          "output_cell2": "air"
+        }
+      },
+      {
+        "raw_reaction_index": 135,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "mushroom",
+          "input_cell2": "water",
+          "input_cell3": "air",
+          "output_cell1": "mushroom",
+          "output_cell2": "air"
+        }
+      },
+      {
+        "raw_reaction_index": 140,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "plant_seed",
+          "input_cell2": "water",
+          "output_cell1": "plant_material",
+          "output_cell2": "air"
+        }
+      },
+      {
+        "raw_reaction_index": 172,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "water",
+          "input_cell2": "[slime]",
+          "output_cell1": "water",
+          "output_cell2": "cloud_slime"
+        }
+      },
+      {
+        "raw_reaction_index": 174,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "water",
+          "input_cell2": "soil_lush",
+          "output_cell1": "swamp",
+          "output_cell2": "soil"
+        }
+      },
+      {
+        "raw_reaction_index": 175,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "water",
+          "input_cell2": "fungisoil",
+          "output_cell1": "swamp",
+          "output_cell2": "soil"
+        }
+      },
+      {
+        "raw_reaction_index": 176,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "swamp",
+          "input_cell2": "water",
+          "output_cell1": "swamp",
+          "output_cell2": "water_swamp"
+        }
+      },
+      {
+        "raw_reaction_index": 183,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "5",
+          "input_cell1": "water",
+          "input_cell2": "soil",
+          "output_cell1": "air",
+          "output_cell2": "mud"
+        }
+      },
+      {
+        "raw_reaction_index": 212,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "25",
+          "input_cell1": "magic_liquid_mana_regeneration",
+          "input_cell2": "water",
+          "output_cell1": "magic_liquid_mana_regeneration",
+          "output_cell2": "magic_liquid_mana_regeneration"
+        }
+      },
+      {
+        "raw_reaction_index": 219,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "21",
+          "input_cell1": "magic_liquid_invisibility",
+          "input_cell2": "water",
+          "output_cell1": "water",
+          "output_cell2": "water"
+        }
+      },
+      {
+        "raw_reaction_index": 221,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "5",
+          "input_cell1": "magic_liquid_unstable_teleportation",
+          "input_cell2": "magic_liquid_teleportation",
+          "input_cell3": "water",
+          "output_cell1": "magic_liquid_unstable_teleportation",
+          "output_cell2": "magic_liquid_unstable_teleportation",
+          "output_cell3": "magic_liquid_unstable_teleportation"
+        }
+      },
+      {
+        "raw_reaction_index": 294,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "100",
+          "input_cell1": "copper",
+          "input_cell2": "brass",
+          "input_cell3": "water",
+          "output_cell1": "silver",
+          "output_cell2": "smoke",
+          "output_cell3": "smoke"
+        }
+      },
+      {
+        "raw_reaction_index": 313,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "pus",
+          "input_cell2": "water",
+          "output_cell1": "pus",
+          "output_cell2": "pus"
+        }
+      }
+    ],
+    "oil": [
+      {
+        "raw_reaction_index": 220,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "35",
+          "input_cell1": "material_confusion",
+          "input_cell2": "blood",
+          "input_cell3": "oil",
+          "output_cell1": "magic_liquid_unstable_polymorph",
+          "output_cell2": "magic_liquid_unstable_polymorph",
+          "output_cell3": "magic_liquid_unstable_polymorph",
+          "blob_radius2": "15"
+        }
+      },
+      {
+        "raw_reaction_index": 305,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat",
+          "input_cell2": "[fire]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_warm",
+          "output_cell2": "[fire]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 306,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_warm",
+          "input_cell2": "[fire]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_hot",
+          "output_cell2": "[fire]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 307,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_hot",
+          "input_cell2": "[fire]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_done",
+          "output_cell2": "[fire]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 308,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "2",
+          "input_cell1": "meat_done",
+          "input_cell2": "[fire]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_burned",
+          "output_cell2": "[fire]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 309,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_warm",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 310,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_warm",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_hot",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 311,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_hot",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_done",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 312,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "2",
+          "input_cell1": "meat_done",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_burned",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      }
+    ],
+    "sand": [
+      {
+        "raw_reaction_index": 203,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "100",
+          "input_cell1": "radioactive_liquid",
+          "input_cell2": "sand",
+          "input_cell3": "blood_fungi",
+          "output_cell1": "fungi_creeping",
+          "output_cell2": "fungi_creeping",
+          "blob_radius1": "5",
+          "blob_radius2": "5"
+        }
+      },
+      {
+        "raw_reaction_index": 204,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "fungi_creeping",
+          "input_cell2": "sand",
+          "output_cell1": "fungi_creeping",
+          "output_cell2": "fungi_creeping",
+          "blob_radius2": "2"
+        }
+      }
+    ],
+    "wood_static": [],
+    "[lava]": [
+      {
+        "raw_reaction_index": 2,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "cement",
+          "input_cell2": "[lava]",
+          "output_cell1": "rock_static_grey",
+          "output_cell2": "rock_static_grey",
+          "destroy_horizontally_lonely_pixels": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 58,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[meltable]",
+          "input_cell2": "[lava]",
+          "output_cell1": "[meltable]_molten",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 59,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[meltable_metal]",
+          "input_cell2": "[lava]",
+          "output_cell1": "[meltable_metal]_molten",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 63,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[meltable_plastic]",
+          "input_cell2": "[lava]",
+          "output_cell1": "[meltable_plastic]_molten",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 64,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "0",
+          "input_cell1": "[lava]",
+          "input_cell2": "air",
+          "output_cell1": "smoke",
+          "output_cell2": "air"
+        }
+      },
+      {
+        "raw_reaction_index": 65,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "water",
+          "output_cell1": "rock_static",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 66,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "water_ice",
+          "output_cell1": "rock_static",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 67,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "mud",
+          "output_cell1": "sand_static",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 68,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "water_salt",
+          "output_cell1": "rock_static_glow",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 69,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "water_fading",
+          "output_cell1": "rock_static",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 70,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "sima",
+          "output_cell1": "rock_static",
+          "output_cell2": "fire",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 71,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "juhannussima",
+          "output_cell1": "rock_static",
+          "output_cell2": "fire",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 72,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "magic_liquid",
+          "output_cell1": "static_magic_material",
+          "output_cell2": "steam",
+          "cosmetic_particle": "steam",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 73,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "pea_soup",
+          "output_cell1": "[lava]",
+          "output_cell2": "liquid_fire",
+          "cosmetic_particle": "acid_gas",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 74,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "midas_precursor",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_midas",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 75,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "magic_liquid_polymorph",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_polymorph"
+        }
+      },
+      {
+        "raw_reaction_index": 76,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "magic_liquid_teleportation",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_teleport"
+        }
+      },
+      {
+        "raw_reaction_index": 77,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "magic_liquid_weakness",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_weakness"
+        }
+      },
+      {
+        "raw_reaction_index": 78,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "slime",
+          "output_cell1": "endslime",
+          "output_cell2": "endslime",
+          "cosmetic_particle": "fungal_gas",
+          "blob_radius1": "3",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 79,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "blood",
+          "output_cell1": "lavarock_static",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 80,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "blood_fading",
+          "output_cell1": "lavarock_static",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 81,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "blood_fading_slow",
+          "output_cell1": "lavarock_static",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 82,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "cloud_blood",
+          "output_cell1": "lavarock_static",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 83,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "cursed_liquid",
+          "output_cell1": "rock_static_cursed_green",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 84,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "slime_green",
+          "output_cell1": "fungi_green",
+          "output_cell2": "fungal_gas",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 85,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "slime_yellow",
+          "output_cell1": "fungi_yellow",
+          "output_cell2": "fungal_gas",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 86,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "[radioactive]",
+          "output_cell1": "rock_static_radioactive",
+          "output_cell2": "radioactive_gas",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 87,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "[regenerative]",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_hp_regeneration",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 88,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "urine",
+          "output_cell1": "templebrick_golden_static",
+          "output_cell2": "steam",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 89,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "poison",
+          "output_cell1": "rock_static_poison",
+          "output_cell2": "poison_gas",
+          "blob_radius1": "4",
+          "blob_radius2": "4",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 90,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "[lava]",
+          "input_cell2": "blood_worm",
+          "output_cell1": "[lava]",
+          "output_cell2": "magic_gas_worm_blood"
+        }
+      },
+      {
+        "raw_reaction_index": 92,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "[lava]",
+          "input_cell2": "vomit",
+          "output_cell1": "[lava]",
+          "output_cell2": "acid"
+        }
+      },
+      {
+        "raw_reaction_index": 93,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "8",
+          "input_cell1": "[lava]",
+          "input_cell2": "[burnable]",
+          "output_cell1": "[lava]",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 94,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[burnable_fast]",
+          "output_cell1": "[lava]",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 96,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "3",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_lava]",
+          "output_cell1": "smoke",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 97,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_lava_fast]",
+          "output_cell1": "smoke",
+          "output_cell2": "lava"
+        }
+      },
+      {
+        "raw_reaction_index": 98,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "60",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_water]",
+          "output_cell1": "[lava]",
+          "output_cell2": "water"
+        }
+      },
+      {
+        "raw_reaction_index": 99,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_acid]",
+          "output_cell1": "[lava]",
+          "output_cell2": "acid"
+        }
+      },
+      {
+        "raw_reaction_index": 101,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_cold]",
+          "output_cell1": "[lava]",
+          "output_cell2": "blood_cold"
+        }
+      },
+      {
+        "raw_reaction_index": 103,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_radioactive]",
+          "output_cell1": "[lava]",
+          "output_cell2": "radioactive_liquid"
+        }
+      },
+      {
+        "raw_reaction_index": 105,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "[meltable_to_poison]",
+          "output_cell1": "[lava]",
+          "output_cell2": "poison"
+        }
+      },
+      {
+        "raw_reaction_index": 107,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "8",
+          "input_cell1": "[lava]",
+          "input_cell2": "gunpowder",
+          "output_cell1": "[lava]",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 108,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "8",
+          "input_cell1": "[lava]",
+          "input_cell2": "gunpowder_explosive",
+          "output_cell1": "[lava]",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 110,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[lava]",
+          "input_cell2": "poo",
+          "output_cell1": "soil",
+          "output_cell2": "poo_gas",
+          "cosmetic_particle": "poo_gas",
+          "blob_radius1": "6",
+          "blob_radius2": "3",
+          "blob_restrict_to_input_material1": "1",
+          "blob_restrict_to_input_material2": "1",
+          "audio_fx_volume_1": "100.0"
+        }
+      },
+      {
+        "raw_reaction_index": 113,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[evaporable_by_fire]",
+          "input_cell2": "[lava]",
+          "output_cell1": "air",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 115,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "80",
+          "input_cell1": "[evaporable_custom]",
+          "input_cell2": "[lava]",
+          "output_cell1": "[evaporable_custom]_vapour",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 117,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "20",
+          "input_cell1": "cactus",
+          "input_cell2": "[lava]",
+          "output_cell1": "sand_herb_vapour",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 167,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "60",
+          "input_cell1": "alcohol",
+          "input_cell2": "[lava]",
+          "output_cell1": "[fire]",
+          "output_cell2": "alcohol_gas"
+        }
+      },
+      {
+        "raw_reaction_index": 280,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "30",
+          "input_cell1": "[meltable_metal_generic]",
+          "input_cell2": "[lava]",
+          "output_cell1": "metal_sand_molten",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 290,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "magic_liquid_teleportation",
+          "input_cell2": "[lava]",
+          "output_cell1": "blood_cold_vapour",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 291,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "70",
+          "input_cell1": "magic_liquid_unstable_teleportation",
+          "input_cell2": "[lava]",
+          "output_cell1": "blood_cold_vapour",
+          "output_cell2": "[lava]"
+        }
+      },
+      {
+        "raw_reaction_index": 309,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_warm",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 310,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_warm",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_hot",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 311,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "10",
+          "input_cell1": "meat_hot",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_done",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      },
+      {
+        "raw_reaction_index": 312,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "2",
+          "input_cell1": "meat_done",
+          "input_cell2": "[lava]",
+          "input_cell3": "oil",
+          "output_cell1": "meat_burned",
+          "output_cell2": "[lava]",
+          "output_cell3": "smoke",
+          "blob_radius1": "5",
+          "blob_restrict_to_input_material1": "1"
+        }
+      }
+    ],
+    "[water]": [
+      {
+        "raw_reaction_index": 46,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "sodium",
+          "input_cell2": "[water]",
+          "output_cell1": "sodium",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 49,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "20",
+          "input_cell1": "burning_powder",
+          "input_cell2": "[water]",
+          "output_cell1": "burning_powder",
+          "output_cell2": "fire"
+        }
+      },
+      {
+        "raw_reaction_index": 139,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "2",
+          "input_cell1": "grass_dry",
+          "input_cell2": "[water]",
+          "output_cell1": "grass",
+          "output_cell2": "air"
+        }
+      },
+      {
+        "raw_reaction_index": 163,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "100",
+          "input_cell1": "steelfrost_static",
+          "input_cell2": "[water]",
+          "output_cell1": "steelfrost_static",
+          "output_cell2": "ice_static"
+        }
+      },
+      {
+        "raw_reaction_index": 180,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "[rust]",
+          "input_cell2": "[water]",
+          "output_cell1": "rust_static",
+          "output_cell2": "[water]"
+        }
+      },
+      {
+        "raw_reaction_index": 181,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "[rust_box2d]",
+          "input_cell2": "[water]",
+          "output_cell1": "[rust_box2d]_rust",
+          "output_cell2": "[water]"
+        }
+      },
+      {
+        "raw_reaction_index": 182,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "1",
+          "input_cell1": "[rust_oxide]",
+          "input_cell2": "[water]",
+          "output_cell1": "[rust_oxide]_oxide",
+          "output_cell2": "[water]"
+        }
+      },
+      {
+        "raw_reaction_index": 190,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "2",
+          "input_cell1": "[water]",
+          "input_cell2": "liquid_fire",
+          "output_cell1": "fire",
+          "output_cell2": "liquid_fire"
+        }
+      },
+      {
+        "raw_reaction_index": 255,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "wizardstone",
+          "input_cell2": "[water]",
+          "output_cell1": "smoke",
+          "output_cell2": "magic_liquid_teleportation"
+        }
+      },
+      {
+        "raw_reaction_index": 265,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "gold_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "gold",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 266,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "silver_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "silver",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 267,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "copper_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "copper",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 268,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "brass_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "brass",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 269,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "steel_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "steel_sand",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 270,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "wax_molten",
+          "input_cell2": "[water]",
+          "output_cell1": "wax",
+          "output_cell2": "steam"
+        }
+      },
+      {
+        "raw_reaction_index": 271,
+        "kind": "Reaction",
+        "attributes": {
+          "probability": "50",
+          "input_cell1": "[molten_metal]",
+          "input_cell2": "[water]",
+          "output_cell1": "metal_sand",
+          "output_cell2": "steam"
+        }
+      }
+    ]
+  }
+}

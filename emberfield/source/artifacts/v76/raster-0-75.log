@@ -1,0 +1,11 @@
+
+running 1 test
+test cavern::perf_tests::terrain_cpu_benchmark ... CPU_PAIRED scene=0 lights=0 old_p50_ms=17.2669 old_p95_ms=19.2237 old_p99_ms=21.4729 new_p50_ms=6.3567 new_p95_ms=7.0271 new_p99_ms=8.5102 new_cold_ms=20.8284 digest=783e34939bbe0d78 samples_each=300
+CPU_PAIRED scene=1 lights=24 old_p50_ms=28.1172 old_p95_ms=31.3655 old_p99_ms=38.5927 new_p50_ms=9.9254 new_p95_ms=11.4159 new_p99_ms=13.7872 new_cold_ms=28.9881 digest=252650dabe73685b samples_each=300
+CPU_PAIRED scene=2 lights=0 old_p50_ms=18.0338 old_p95_ms=19.6830 old_p99_ms=28.2901 new_p50_ms=5.9193 new_p95_ms=6.8269 new_p99_ms=9.4889 new_cold_ms=20.3784 digest=ead0f9e14453256e samples_each=300
+CPU_PAIRED scene=3 lights=0 old_p50_ms=14.8772 old_p95_ms=16.7605 old_p99_ms=22.3755 new_p50_ms=4.3440 new_p95_ms=4.7018 new_p99_ms=8.0030 new_cold_ms=16.6527 digest=9bdce26a73c84e1a samples_each=300
+CPU_PAIRED scene=4 lights=0 old_p50_ms=16.2358 old_p95_ms=17.4385 old_p99_ms=20.5975 new_p50_ms=5.7299 new_p95_ms=6.4775 new_p99_ms=8.2118 new_cold_ms=20.5615 digest=a24ca3f3ac73c064 samples_each=300
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 242 filtered out; finished in 43.04s
+

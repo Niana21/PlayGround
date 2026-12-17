@@ -1,0 +1,39 @@
+    Checking emberfield-sim v0.76.0 (/home/user/emberfield/crates/sim)
+error: this `if` statement can be collapsed
+   --> crates/sim/src/cave_flask.rs:166:9
+    |
+166 | /         if action == Action::Pour && self.keep_water && self.count(Matter::Water) <= 16 {
+167 | |             if let Some(i) = self.contents().iter().position(|c| c.mat == Matter::Oil) {
+168 | |                 return Some(i);
+169 | |             }
+170 | |         }
+    | |_________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#collapsible_if
+    = note: `-D clippy::collapsible-if` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+    |
+166 ~         if action == Action::Pour && self.keep_water && self.count(Matter::Water) <= 16
+167 ~             && let Some(i) = self.contents().iter().position(|c| c.mat == Matter::Oil) {
+168 |                 return Some(i);
+169 ~             }
+    |
+
+error: items after a test module
+   --> crates/sim/src/cave_journey73.rs:274:1
+    |
+274 | mod tests {
+    | ^^^^^^^^^
+...
+310 | pub fn support(f: &Field, p: V2) -> Matter {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#items_after_test_module
+    = note: `-D clippy::items-after-test-module` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::items_after_test_module)]`
+    = help: move the items to before the test module was defined
+
+error: could not compile `emberfield-sim` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `emberfield-sim` (lib test) due to 2 previous errors

@@ -1,0 +1,63 @@
+   Compiling emberfield-sim v0.71.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 10.18s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-38d97bdb2d3b3a2e)
+
+running 43 tests
+test cave::spells72::tests::bounce_and_lifetime_modify_the_same_shot_state ... ok
+test cave::spells72::tests::bounce_reflects_wall_axis_and_loses_energy ... ok
+test cave::spells72::tests::ceiling_bounce_does_not_reverse_horizontal_velocity ... ok
+test cave::spells72::tests::damper_removes_recoil_without_changing_projectile_speed ... ok
+test cave::spells72::tests::diagonal_shot_segment_cannot_cut_through_a_corner ... ok
+test cave::spells72::tests::digging_cannot_cut_a_soft_cell_behind_hard_cover ... ok
+test cave::spells72::tests::digging_leaves_liquid_mass_alone ... ok
+test cave::spells72::tests::digging_removes_only_soft_real_terrain ... ok
+test cave::spells72::tests::dry_scorch_is_not_a_free_water_immunity ... ok
+test cave::spells72::tests::empty_gap_does_not_block_modifier_draw ... ok
+test cave::spells72::tests::empty_slots_are_not_draws_or_paid_spells ... ok
+test cave::spells72::tests::gravity_changes_velocity_not_damage_or_position_in_helper ... ok
+test cave::spells72::tests::gravity_has_a_terminal_speed ... ok
+test cave::spells72::tests::head_in_liquid_alone_is_not_immersion ... ok
+test cave::spells72::tests::homing_does_not_discover_a_target_behind_a_wall ... ok
+test cave::spells72::tests::homing_skips_dead_far_and_previously_pierced_targets ... ok
+test cave::spells72::tests::homing_turns_toward_visible_target ... ok
+test cave::spells72::tests::invalid_position_cannot_be_submerged ... ok
+test cave::spells72::tests::invalid_swap_is_a_strict_noop ... ok
+test cave::spells72::tests::lifetime_changes_bomb_fuse_not_damage ... ok
+test cave::spells72::tests::low_wet_still_protects_and_fire_spends_it ... ok
+
+thread 'cave::spells72::tests::mana_gain_is_ordered_and_not_a_retroactive_coupon' panicked at crates/sim/src/cave_spells72_tests.rs:304:5:
+assertion `left == right` failed
+  left: 1
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cave::spells72::tests::mana_gain_is_ordered_and_not_a_retroactive_coupon ... FAILED
+test cave::spells72::tests::mixed_wet_oil_only_burns_while_in_fire ... ok
+test cave::spells72::tests::multicast_accumulates_one_cast_impulse ... ok
+test cave::spells72::tests::negative_cost_cannot_bypass_projectile_pool_transaction ... ok
+test cave::spells72::tests::burning_increases_commanded_walk_speed ... ok
+test cave::spells72::tests::oil_changes_ground_braking_without_changing_collision_box ... ok
+test cave::spells72::tests::oil_puddle_is_not_complete_immersion ... ok
+test cave::spells72::tests::old_hostile_shots_do_not_gain_player_modifiers ... ok
+test cave::spells72::tests::overflow_is_available_inside_cast_but_not_as_starting_extra_mana ... ok
+test cave::spells72::tests::oil_surface_contact_does_not_extinguish_hero ... ok
+test cave::spells72::tests::piercing_reduces_damage_and_carries_two_extra_hits ... ok
+test cave::spells72::tests::piercing_hits_each_enemy_once_even_over_many_substeps ... ok
+test cave::spells72::tests::piercing_still_stops_at_a_thin_wall ... ok
+test cave::spells72::tests::real_cast_kicks_hero_once_in_opposite_direction ... ok
+test cave::spells72::tests::real_oil_immersion_extinguishes_hero_without_water ... ok
+test cave::spells72::tests::removing_a_dead_target_remaps_survivors_in_both_directions ... ok
+test cave::spells72::tests::rearrangement_is_denied_away_from_a_bench ... ok
+test cave::spells72::tests::slot_swap_preserves_cards_mana_and_pending_timers ... ok
+test cave::spells72::tests::submersion_wins_over_oily_surface_and_heat ... ok
+test cave::spells72::tests::unobstructed_segments_and_liquid_remain_traversable ... ok
+test cave::spells72::tests::wholly_empty_wand_cannot_spawn_a_default_spark ... ok
+test cave::spells72::tests::ricochet_survives_a_wall_but_eventually_expires ... ok
+
+failures:
+
+failures:
+    cave::spells72::tests::mana_gain_is_ordered_and_not_a_retroactive_coupon
+
+test result: FAILED. 42 passed; 1 failed; 0 ignored; 0 measured; 595 filtered out; finished in 2.13s
+
+error: test failed, to rerun pass `-p emberfield-sim --lib`

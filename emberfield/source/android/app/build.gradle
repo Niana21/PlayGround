@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'org.emberfield.prototype.remains'
+    compileSdk 36
+    ndkVersion '28.2.13676358'
+    defaultConfig {
+        applicationId 'org.emberfield.prototype.remains'
+        minSdk 26
+        targetSdk 36
+        versionCode 78
+        versionName '0.77.0'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+    signingConfigs {
+        debug {
+            def customKey = System.getenv("EMBERFIELD_DEBUG_KEYSTORE")
+            if (customKey) { storeFile file(customKey) }
+        }
+    }
+    buildTypes {
+        debug { debuggable true; jniDebuggable true }
+        release { minifyEnabled false; ndk { debugSymbolLevel 'NONE' } }
+    }
+    packaging { jniLibs { useLegacyPackaging = false } }
+    // NativeActivity window shell; all rendering/gameplay/content are embedded in libemberfield.so.
+}

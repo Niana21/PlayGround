@@ -1,0 +1,21 @@
+package: name='org.emberfield.prototype.remains' versionCode='76' versionName='0.75.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'36'
+application-label:'Emberfield Expedition 0.75'
+application-icon-160:'res/drawable/icon.png'
+application: label='Emberfield Expedition 0.75' icon='res/drawable/icon.png'
+application-debuggable
+launchable-activity: name='org.emberfield.prototype.remains.LauncherActivity'  label='' icon=''
+feature-group: label=''
+  uses-gl-es: '0x30000'
+  uses-feature-not-required: name='android.hardware.touchscreen'
+  uses-feature: name='android.hardware.vulkan.version' version='4198400'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+main
+other-activities
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'
+native-code: 'arm64-v8a'

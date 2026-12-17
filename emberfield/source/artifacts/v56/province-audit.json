@@ -1,0 +1,5243 @@
+{
+  "dimensions": [
+    1184,
+    1728
+  ],
+  "generator_version": 10,
+  "limits": "Six contiguous subregions within three main bands, not six new independent full-depth worlds; prepared vessel tests use ordinary Controls, not natural progression; no new poison/ice/gas-pressure/electricity/alchemy materials",
+  "minimum_120fps_verified": false,
+  "physical_android_tested": false,
+  "province_count": 6,
+  "status": "PASS",
+  "version": "0.56.0",
+  "vessel_interactions": [
+    {
+      "after_preparation_controls_only": true,
+      "fluid": "Water",
+      "initial_cells": 209,
+      "max_liquid_outside_vessel": 59,
+      "max_real_burning_cells": 0,
+      "no_refill_or_teleport": true,
+      "prepared_fixture": true,
+      "remaining_cells": 209,
+      "ticks": 240,
+      "wand": 0
+    },
+    {
+      "after_preparation_controls_only": true,
+      "fluid": "Oil",
+      "initial_cells": 209,
+      "max_liquid_outside_vessel": 13,
+      "max_real_burning_cells": 61,
+      "no_refill_or_teleport": true,
+      "prepared_fixture": true,
+      "remaining_cells": 40,
+      "ticks": 240,
+      "wand": 1
+    }
+  ],
+  "worlds": [
+    {
+      "regions": [
+        {
+          "materials": [
+            150986,
+            92640,
+            25049,
+            12203,
+            486,
+            0,
+            2270,
+            0,
+            0,
+            0,
+            0,
+            90
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 32,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                67.0,
+                304.0
+              ],
+              "room": 0,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                246.0,
+                255.0
+              ],
+              "room": 1,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                381.0,
+                278.0
+              ],
+              "room": 2,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                69.0,
+                407.0
+              ],
+              "room": 8,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                241.0,
+                405.0
+              ],
+              "room": 9,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                380.0,
+                394.0
+              ],
+              "room": 10,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                500.0,
+                412.0
+              ],
+              "room": 11,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                78.0,
+                522.0
+              ],
+              "room": 16,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                247.0,
+                546.0
+              ],
+              "room": 17,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                385.0,
+                527.0
+              ],
+              "room": 18,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                523.0,
+                547.0
+              ],
+              "room": 19,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                73.0,
+                624.0
+              ],
+              "room": 24,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                219.0,
+                664.0
+              ],
+              "room": 25,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                371.0,
+                631.0
+              ],
+              "room": 26,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                524.0,
+                624.0
+              ],
+              "room": 27,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            139584,
+            81405,
+            49720,
+            7466,
+            608,
+            0,
+            914,
+            0,
+            0,
+            0,
+            20,
+            79
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 7,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                643.0,
+                307.0
+              ],
+              "room": 4,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                797.0,
+                273.0
+              ],
+              "room": 5,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                943.0,
+                278.0
+              ],
+              "room": 6,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1098.0,
+                273.0
+              ],
+              "room": 7,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                674.0,
+                399.0
+              ],
+              "room": 12,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                830.0,
+                392.0
+              ],
+              "room": 13,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                946.0,
+                398.0
+              ],
+              "room": 14,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1103.0,
+                425.0
+              ],
+              "room": 15,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                653.0,
+                538.0
+              ],
+              "room": 20,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                817.0,
+                536.0
+              ],
+              "room": 21,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                959.0,
+                517.0
+              ],
+              "room": 22,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                1083.0,
+                543.0
+              ],
+              "room": 23,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                648.0,
+                632.0
+              ],
+              "room": 28,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                815.0,
+                630.0
+              ],
+              "room": 29,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1120.0,
+                663.0
+              ],
+              "room": 31,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            166564,
+            83039,
+            10943,
+            7995,
+            3525,
+            0,
+            12,
+            0,
+            0,
+            0,
+            40,
+            99
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 7,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                97.0,
+                745.0
+              ],
+              "room": 32,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                241.0,
+                741.0
+              ],
+              "room": 33,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                395.0,
+                754.0
+              ],
+              "room": 34,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                497.0,
+                784.0
+              ],
+              "room": 35,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                88.0,
+                854.0
+              ],
+              "room": 40,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                246.0,
+                869.0
+              ],
+              "room": 41,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                386.0,
+                858.0
+              ],
+              "room": 42,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                541.0,
+                867.0
+              ],
+              "room": 43,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                74.0,
+                995.0
+              ],
+              "room": 48,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                252.0,
+                1014.0
+              ],
+              "room": 49,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                376.0,
+                988.0
+              ],
+              "room": 50,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                513.0,
+                1000.0
+              ],
+              "room": 51,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                248.0,
+                1104.0
+              ],
+              "room": 57,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                366.0,
+                1125.0
+              ],
+              "room": 58,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                532.0,
+                1094.0
+              ],
+              "room": 59,
+              "scene": "Crystals"
+            }
+          ]
+        },
+        {
+          "materials": [
+            171688,
+            89788,
+            23849,
+            321,
+            4468,
+            0,
+            1014,
+            0,
+            0,
+            0,
+            175,
+            0
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 33,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                674.0,
+                752.0
+              ],
+              "room": 36,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                819.0,
+                765.0
+              ],
+              "room": 37,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                947.0,
+                736.0
+              ],
+              "room": 38,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                1085.0,
+                776.0
+              ],
+              "room": 39,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                656.0,
+                870.0
+              ],
+              "room": 44,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                785.0,
+                898.0
+              ],
+              "room": 45,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                934.0,
+                892.0
+              ],
+              "room": 46,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1094.0,
+                907.0
+              ],
+              "room": 47,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                662.0,
+                1017.0
+              ],
+              "room": 52,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                811.0,
+                1019.0
+              ],
+              "room": 53,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                929.0,
+                1001.0
+              ],
+              "room": 54,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                1102.0,
+                981.0
+              ],
+              "room": 55,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                668.0,
+                1128.0
+              ],
+              "room": 60,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                802.0,
+                1112.0
+              ],
+              "room": 61,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                953.0,
+                1099.0
+              ],
+              "room": 62,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1086.0,
+                1144.0
+              ],
+              "room": 63,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            161122,
+            155048,
+            1935,
+            1663,
+            0,
+            1782,
+            48,
+            0,
+            0,
+            0,
+            438,
+            0
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 9,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                71.0,
+                1231.0
+              ],
+              "room": 64,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                239.0,
+                1242.0
+              ],
+              "room": 65,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                357.0,
+                1257.0
+              ],
+              "room": 66,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                497.0,
+                1238.0
+              ],
+              "room": 67,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                102.0,
+                1352.0
+              ],
+              "room": 72,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                253.0,
+                1338.0
+              ],
+              "room": 73,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                357.0,
+                1333.0
+              ],
+              "room": 74,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                501.0,
+                1354.0
+              ],
+              "room": 75,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                74.0,
+                1474.0
+              ],
+              "room": 80,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                247.0,
+                1464.0
+              ],
+              "room": 81,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                380.0,
+                1491.0
+              ],
+              "room": 82,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                501.0,
+                1455.0
+              ],
+              "room": 83,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                71.0,
+                1585.0
+              ],
+              "room": 88,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                248.0,
+                1605.0
+              ],
+              "room": 89,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                360.0,
+                1596.0
+              ],
+              "room": 90,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                501.0,
+                1620.0
+              ],
+              "room": 91,
+              "scene": "OilWorks"
+            }
+          ]
+        },
+        {
+          "materials": [
+            146804,
+            161128,
+            3329,
+            7048,
+            40,
+            1341,
+            190,
+            0,
+            0,
+            0,
+            219,
+            43
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 6,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                641.0,
+                1254.0
+              ],
+              "room": 68,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                824.0,
+                1227.0
+              ],
+              "room": 69,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                928.0,
+                1266.0
+              ],
+              "room": 70,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1074.0,
+                1219.0
+              ],
+              "room": 71,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                673.0,
+                1343.0
+              ],
+              "room": 76,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                826.0,
+                1364.0
+              ],
+              "room": 77,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                949.0,
+                1348.0
+              ],
+              "room": 78,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1074.0,
+                1362.0
+              ],
+              "room": 79,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                686.0,
+                1504.0
+              ],
+              "room": 84,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                813.0,
+                1458.0
+              ],
+              "room": 85,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                929.0,
+                1466.0
+              ],
+              "room": 86,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1115.0,
+                1498.0
+              ],
+              "room": 87,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                820.0,
+                1581.0
+              ],
+              "room": 93,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                940.0,
+                1583.0
+              ],
+              "room": 94,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1113.0,
+                1608.0
+              ],
+              "room": 95,
+              "scene": "Geode"
+            }
+          ]
+        }
+      ],
+      "seed": 0
+    },
+    {
+      "regions": [
+        {
+          "materials": [
+            150924,
+            75585,
+            38986,
+            13348,
+            374,
+            0,
+            3525,
+            0,
+            0,
+            0,
+            0,
+            45
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 32,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                674.0,
+                294.0
+              ],
+              "room": 4,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                959.0,
+                290.0
+              ],
+              "room": 6,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1088.0,
+                293.0
+              ],
+              "room": 7,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                655.0,
+                413.0
+              ],
+              "room": 12,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                825.0,
+                424.0
+              ],
+              "room": 13,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                940.0,
+                405.0
+              ],
+              "room": 14,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1097.0,
+                422.0
+              ],
+              "room": 15,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                655.0,
+                497.0
+              ],
+              "room": 20,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                785.0,
+                513.0
+              ],
+              "room": 21,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                933.0,
+                523.0
+              ],
+              "room": 22,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                1076.0,
+                498.0
+              ],
+              "room": 23,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                646.0,
+                632.0
+              ],
+              "room": 28,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                816.0,
+                612.0
+              ],
+              "room": 29,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                941.0,
+                648.0
+              ],
+              "room": 30,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1099.0,
+                643.0
+              ],
+              "room": 31,
+              "scene": "Crystals"
+            }
+          ]
+        },
+        {
+          "materials": [
+            123085,
+            113073,
+            32491,
+            11161,
+            193,
+            0,
+            418,
+            0,
+            0,
+            0,
+            232,
+            80
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 42,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                73.0,
+                271.0
+              ],
+              "room": 0,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                255.0,
+                258.0
+              ],
+              "room": 1,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                379.0,
+                256.0
+              ],
+              "room": 2,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                531.0,
+                297.0
+              ],
+              "room": 3,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                93.0,
+                396.0
+              ],
+              "room": 8,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                220.0,
+                391.0
+              ],
+              "room": 9,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                370.0,
+                427.0
+              ],
+              "room": 10,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                533.0,
+                399.0
+              ],
+              "room": 11,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                101.0,
+                526.0
+              ],
+              "room": 16,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                229.0,
+                523.0
+              ],
+              "room": 17,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                391.0,
+                494.0
+              ],
+              "room": 18,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                543.0,
+                515.0
+              ],
+              "room": 19,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                88.0,
+                636.0
+              ],
+              "room": 24,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                245.0,
+                661.0
+              ],
+              "room": 25,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                543.0,
+                628.0
+              ],
+              "room": 27,
+              "scene": "SandShelf"
+            }
+          ]
+        },
+        {
+          "materials": [
+            155725,
+            103069,
+            6484,
+            2476,
+            3076,
+            0,
+            19,
+            0,
+            0,
+            0,
+            196,
+            0
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 2,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                642.0,
+                780.0
+              ],
+              "room": 36,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                794.0,
+                749.0
+              ],
+              "room": 37,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                928.0,
+                775.0
+              ],
+              "room": 38,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1072.0,
+                737.0
+              ],
+              "room": 39,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                652.0,
+                894.0
+              ],
+              "room": 44,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                826.0,
+                903.0
+              ],
+              "room": 45,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                971.0,
+                862.0
+              ],
+              "room": 46,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1078.0,
+                880.0
+              ],
+              "room": 47,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                660.0,
+                989.0
+              ],
+              "room": 52,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                819.0,
+                978.0
+              ],
+              "room": 53,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                949.0,
+                1002.0
+              ],
+              "room": 54,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1084.0,
+                981.0
+              ],
+              "room": 55,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                661.0,
+                1107.0
+              ],
+              "room": 60,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                800.0,
+                1142.0
+              ],
+              "room": 61,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                959.0,
+                1138.0
+              ],
+              "room": 62,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1117.0,
+                1120.0
+              ],
+              "room": 63,
+              "scene": "Reservoir"
+            }
+          ]
+        },
+        {
+          "materials": [
+            169278,
+            94318,
+            19998,
+            4164,
+            3744,
+            0,
+            890,
+            0,
+            0,
+            0,
+            0,
+            83
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 23,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                98.0,
+                788.0
+              ],
+              "room": 32,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                240.0,
+                767.0
+              ],
+              "room": 33,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                392.0,
+                767.0
+              ],
+              "room": 34,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                524.0,
+                753.0
+              ],
+              "room": 35,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                95.0,
+                862.0
+              ],
+              "room": 40,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                229.0,
+                899.0
+              ],
+              "room": 41,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                388.0,
+                870.0
+              ],
+              "room": 42,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                526.0,
+                866.0
+              ],
+              "room": 43,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                112.0,
+                1022.0
+              ],
+              "room": 48,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                230.0,
+                1026.0
+              ],
+              "room": 49,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                387.0,
+                999.0
+              ],
+              "room": 50,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                532.0,
+                1014.0
+              ],
+              "room": 51,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                80.0,
+                1105.0
+              ],
+              "room": 56,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                231.0,
+                1124.0
+              ],
+              "room": 57,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                522.0,
+                1138.0
+              ],
+              "room": 59,
+              "scene": "Reservoir"
+            }
+          ]
+        },
+        {
+          "materials": [
+            168813,
+            142598,
+            651,
+            3796,
+            0,
+            2367,
+            99,
+            0,
+            0,
+            0,
+            504,
+            0
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 2,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                643.0,
+                1237.0
+              ],
+              "room": 68,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                830.0,
+                1214.0
+              ],
+              "room": 69,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                973.0,
+                1244.0
+              ],
+              "room": 70,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1090.0,
+                1222.0
+              ],
+              "room": 71,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                646.0,
+                1360.0
+              ],
+              "room": 76,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                818.0,
+                1374.0
+              ],
+              "room": 77,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                962.0,
+                1379.0
+              ],
+              "room": 78,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                1105.0,
+                1363.0
+              ],
+              "room": 79,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                659.0,
+                1470.0
+              ],
+              "room": 84,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                798.0,
+                1475.0
+              ],
+              "room": 85,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                937.0,
+                1478.0
+              ],
+              "room": 86,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                1090.0,
+                1505.0
+              ],
+              "room": 87,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                667.0,
+                1586.0
+              ],
+              "room": 92,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                817.0,
+                1605.0
+              ],
+              "room": 93,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                933.0,
+                1583.0
+              ],
+              "room": 94,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1112.0,
+                1626.0
+              ],
+              "room": 95,
+              "scene": "Geode"
+            }
+          ]
+        },
+        {
+          "materials": [
+            138935,
+            179532,
+            1231,
+            2085,
+            0,
+            986,
+            93,
+            0,
+            0,
+            0,
+            414,
+            74
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 3,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                88.0,
+                1230.0
+              ],
+              "room": 64,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                221.0,
+                1227.0
+              ],
+              "room": 65,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                400.0,
+                1268.0
+              ],
+              "room": 66,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                518.0,
+                1252.0
+              ],
+              "room": 67,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                107.0,
+                1380.0
+              ],
+              "room": 72,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                251.0,
+                1341.0
+              ],
+              "room": 73,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                393.0,
+                1379.0
+              ],
+              "room": 74,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                503.0,
+                1386.0
+              ],
+              "room": 75,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                74.0,
+                1482.0
+              ],
+              "room": 80,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                218.0,
+                1466.0
+              ],
+              "room": 81,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                367.0,
+                1472.0
+              ],
+              "room": 82,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                540.0,
+                1458.0
+              ],
+              "room": 83,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                245.0,
+                1585.0
+              ],
+              "room": 89,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                396.0,
+                1617.0
+              ],
+              "room": 90,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                526.0,
+                1590.0
+              ],
+              "room": 91,
+              "scene": "Crystals"
+            }
+          ]
+        }
+      ],
+      "seed": 1
+    },
+    {
+      "regions": [
+        {
+          "materials": [
+            157542,
+            73126,
+            34161,
+            11502,
+            0,
+            0,
+            3274,
+            0,
+            0,
+            0,
+            0,
+            99
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 65,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                98.0,
+                293.0
+              ],
+              "room": 0,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                215.0,
+                252.0
+              ],
+              "room": 1,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                373.0,
+                290.0
+              ],
+              "room": 2,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                107.0,
+                390.0
+              ],
+              "room": 8,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                237.0,
+                373.0
+              ],
+              "room": 9,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                392.0,
+                413.0
+              ],
+              "room": 10,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                505.0,
+                423.0
+              ],
+              "room": 11,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                64.0,
+                519.0
+              ],
+              "room": 16,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                250.0,
+                544.0
+              ],
+              "room": 17,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                353.0,
+                539.0
+              ],
+              "room": 18,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                538.0,
+                517.0
+              ],
+              "room": 19,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                112.0,
+                623.0
+              ],
+              "room": 24,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                238.0,
+                634.0
+              ],
+              "room": 25,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                385.0,
+                658.0
+              ],
+              "room": 26,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                514.0,
+                667.0
+              ],
+              "room": 27,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            121245,
+            96453,
+            50129,
+            15026,
+            287,
+            0,
+            523,
+            0,
+            0,
+            0,
+            87,
+            66
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 18,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                678.0,
+                300.0
+              ],
+              "room": 4,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                808.0,
+                271.0
+              ],
+              "room": 5,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                967.0,
+                290.0
+              ],
+              "room": 6,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1080.0,
+                292.0
+              ],
+              "room": 7,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                649.0,
+                423.0
+              ],
+              "room": 12,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                822.0,
+                404.0
+              ],
+              "room": 13,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                941.0,
+                423.0
+              ],
+              "room": 14,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                1098.0,
+                417.0
+              ],
+              "room": 15,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                669.0,
+                509.0
+              ],
+              "room": 20,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                818.0,
+                497.0
+              ],
+              "room": 21,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                959.0,
+                517.0
+              ],
+              "room": 22,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1101.0,
+                494.0
+              ],
+              "room": 23,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                784.0,
+                614.0
+              ],
+              "room": 29,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                931.0,
+                641.0
+              ],
+              "room": 30,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1072.0,
+                667.0
+              ],
+              "room": 31,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            169623,
+            101630,
+            5536,
+            3188,
+            4892,
+            0,
+            38,
+            0,
+            0,
+            0,
+            277,
+            99
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 7,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                86.0,
+                735.0
+              ],
+              "room": 32,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                239.0,
+                770.0
+              ],
+              "room": 33,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                358.0,
+                788.0
+              ],
+              "room": 34,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                526.0,
+                770.0
+              ],
+              "room": 35,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                82.0,
+                884.0
+              ],
+              "room": 40,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                241.0,
+                900.0
+              ],
+              "room": 41,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                367.0,
+                884.0
+              ],
+              "room": 42,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                537.0,
+                856.0
+              ],
+              "room": 43,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                72.0,
+                1007.0
+              ],
+              "room": 48,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                237.0,
+                1022.0
+              ],
+              "room": 49,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                368.0,
+                983.0
+              ],
+              "room": 50,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                525.0,
+                986.0
+              ],
+              "room": 51,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                81.0,
+                1121.0
+              ],
+              "room": 56,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                221.0,
+                1130.0
+              ],
+              "room": 57,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                366.0,
+                1107.0
+              ],
+              "room": 58,
+              "scene": "Reservoir"
+            }
+          ]
+        },
+        {
+          "materials": [
+            182149,
+            64932,
+            24369,
+            3771,
+            2002,
+            0,
+            919,
+            0,
+            0,
+            0,
+            95,
+            0
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 47,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                658.0,
+                774.0
+              ],
+              "room": 36,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                787.0,
+                765.0
+              ],
+              "room": 37,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                956.0,
+                779.0
+              ],
+              "room": 38,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1094.0,
+                775.0
+              ],
+              "room": 39,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                685.0,
+                891.0
+              ],
+              "room": 44,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                810.0,
+                879.0
+              ],
+              "room": 45,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                940.0,
+                863.0
+              ],
+              "room": 46,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1110.0,
+                887.0
+              ],
+              "room": 47,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                679.0,
+                974.0
+              ],
+              "room": 52,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                806.0,
+                986.0
+              ],
+              "room": 53,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                938.0,
+                979.0
+              ],
+              "room": 54,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1084.0,
+                1020.0
+              ],
+              "room": 55,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                670.0,
+                1135.0
+              ],
+              "room": 60,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                820.0,
+                1148.0
+              ],
+              "room": 61,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                965.0,
+                1126.0
+              ],
+              "room": 62,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1107.0,
+                1101.0
+              ],
+              "room": 63,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            154883,
+            154513,
+            825,
+            2996,
+            0,
+            1265,
+            97,
+            0,
+            0,
+            0,
+            367,
+            32
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 0,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                79.0,
+                1216.0
+              ],
+              "room": 64,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                227.0,
+                1214.0
+              ],
+              "room": 65,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                377.0,
+                1252.0
+              ],
+              "room": 66,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                517.0,
+                1246.0
+              ],
+              "room": 67,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                106.0,
+                1359.0
+              ],
+              "room": 72,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                249.0,
+                1352.0
+              ],
+              "room": 73,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                354.0,
+                1377.0
+              ],
+              "room": 74,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                527.0,
+                1354.0
+              ],
+              "room": 75,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                77.0,
+                1503.0
+              ],
+              "room": 80,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                232.0,
+                1496.0
+              ],
+              "room": 81,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                369.0,
+                1486.0
+              ],
+              "room": 82,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                511.0,
+                1468.0
+              ],
+              "room": 83,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                74.0,
+                1572.0
+              ],
+              "room": 88,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                228.0,
+                1605.0
+              ],
+              "room": 89,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                503.0,
+                1600.0
+              ],
+              "room": 91,
+              "scene": "OilWorks"
+            }
+          ]
+        },
+        {
+          "materials": [
+            135003,
+            179554,
+            2729,
+            6537,
+            0,
+            2956,
+            256,
+            0,
+            0,
+            0,
+            165,
+            0
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 5,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                648.0,
+                1221.0
+              ],
+              "room": 68,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                808.0,
+                1236.0
+              ],
+              "room": 69,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                957.0,
+                1214.0
+              ],
+              "room": 70,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1083.0,
+                1244.0
+              ],
+              "room": 71,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                656.0,
+                1383.0
+              ],
+              "room": 76,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                791.0,
+                1367.0
+              ],
+              "room": 77,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                976.0,
+                1386.0
+              ],
+              "room": 78,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1104.0,
+                1385.0
+              ],
+              "room": 79,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                657.0,
+                1458.0
+              ],
+              "room": 84,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                821.0,
+                1481.0
+              ],
+              "room": 85,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                973.0,
+                1494.0
+              ],
+              "room": 86,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1087.0,
+                1470.0
+              ],
+              "room": 87,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                685.0,
+                1609.0
+              ],
+              "room": 92,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                809.0,
+                1582.0
+              ],
+              "room": 93,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                948.0,
+                1584.0
+              ],
+              "room": 94,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1096.0,
+                1626.0
+              ],
+              "room": 95,
+              "scene": "OilWorks"
+            }
+          ]
+        }
+      ],
+      "seed": 2
+    },
+    {
+      "regions": [
+        {
+          "materials": [
+            138369,
+            92855,
+            29498,
+            11743,
+            166,
+            0,
+            3720,
+            0,
+            0,
+            0,
+            51,
+            0
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 9,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                669.0,
+                257.0
+              ],
+              "room": 4,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                827.0,
+                255.0
+              ],
+              "room": 5,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                933.0,
+                294.0
+              ],
+              "room": 6,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1082.0,
+                299.0
+              ],
+              "room": 7,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                674.0,
+                385.0
+              ],
+              "room": 12,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                811.0,
+                396.0
+              ],
+              "room": 13,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                974.0,
+                392.0
+              ],
+              "room": 14,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1106.0,
+                375.0
+              ],
+              "room": 15,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                672.0,
+                527.0
+              ],
+              "room": 20,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                813.0,
+                530.0
+              ],
+              "room": 21,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                963.0,
+                519.0
+              ],
+              "room": 22,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                1088.0,
+                513.0
+              ],
+              "room": 23,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                679.0,
+                621.0
+              ],
+              "room": 28,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                804.0,
+                639.0
+              ],
+              "room": 29,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                943.0,
+                658.0
+              ],
+              "room": 30,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                1081.0,
+                633.0
+              ],
+              "room": 31,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            144961,
+            79946,
+            44717,
+            16015,
+            330,
+            0,
+            744,
+            0,
+            0,
+            0,
+            278,
+            127
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 54,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                91.0,
+                301.0
+              ],
+              "room": 0,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                245.0,
+                301.0
+              ],
+              "room": 1,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                353.0,
+                287.0
+              ],
+              "room": 2,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                82.0,
+                409.0
+              ],
+              "room": 8,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                209.0,
+                393.0
+              ],
+              "room": 9,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                354.0,
+                375.0
+              ],
+              "room": 10,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                504.0,
+                413.0
+              ],
+              "room": 11,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                71.0,
+                541.0
+              ],
+              "room": 16,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                233.0,
+                498.0
+              ],
+              "room": 17,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                352.0,
+                541.0
+              ],
+              "room": 18,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                523.0,
+                514.0
+              ],
+              "room": 19,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                106.0,
+                664.0
+              ],
+              "room": 24,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                228.0,
+                636.0
+              ],
+              "room": 25,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                527.0,
+                651.0
+              ],
+              "room": 27,
+              "scene": "SandShelf"
+            }
+          ]
+        },
+        {
+          "materials": [
+            178168,
+            93607,
+            5936,
+            3461,
+            4859,
+            0,
+            40,
+            0,
+            0,
+            0,
+            93,
+            0
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 9,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                681.0,
+                768.0
+              ],
+              "room": 36,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                827.0,
+                755.0
+              ],
+              "room": 37,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                935.0,
+                786.0
+              ],
+              "room": 38,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1093.0,
+                775.0
+              ],
+              "room": 39,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                670.0,
+                900.0
+              ],
+              "room": 44,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                800.0,
+                856.0
+              ],
+              "room": 45,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                945.0,
+                887.0
+              ],
+              "room": 46,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1073.0,
+                878.0
+              ],
+              "room": 47,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                656.0,
+                1024.0
+              ],
+              "room": 52,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                807.0,
+                989.0
+              ],
+              "room": 53,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                954.0,
+                974.0
+              ],
+              "room": 54,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                1091.0,
+                1011.0
+              ],
+              "room": 55,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                656.0,
+                1103.0
+              ],
+              "room": 60,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                807.0,
+                1144.0
+              ],
+              "room": 61,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                968.0,
+                1121.0
+              ],
+              "room": 62,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1114.0,
+                1117.0
+              ],
+              "room": 63,
+              "scene": "Waterfall"
+            }
+          ]
+        },
+        {
+          "materials": [
+            163592,
+            79853,
+            26034,
+            4348,
+            2159,
+            0,
+            1154,
+            0,
+            0,
+            0,
+            117,
+            99
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 49,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                76.0,
+                787.0
+              ],
+              "room": 32,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                247.0,
+                754.0
+              ],
+              "room": 33,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                392.0,
+                742.0
+              ],
+              "room": 34,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                512.0,
+                751.0
+              ],
+              "room": 35,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                78.0,
+                904.0
+              ],
+              "room": 40,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                227.0,
+                880.0
+              ],
+              "room": 41,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                364.0,
+                857.0
+              ],
+              "room": 42,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                506.0,
+                863.0
+              ],
+              "room": 43,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                77.0,
+                1026.0
+              ],
+              "room": 48,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                226.0,
+                1021.0
+              ],
+              "room": 49,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                396.0,
+                996.0
+              ],
+              "room": 50,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                544.0,
+                1009.0
+              ],
+              "room": 51,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                84.0,
+                1105.0
+              ],
+              "room": 56,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                214.0,
+                1138.0
+              ],
+              "room": 57,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                393.0,
+                1095.0
+              ],
+              "room": 58,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            148212,
+            159844,
+            482,
+            610,
+            0,
+            2802,
+            58,
+            0,
+            0,
+            0,
+            394,
+            99
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 0,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                666.0,
+                1258.0
+              ],
+              "room": 68,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                789.0,
+                1248.0
+              ],
+              "room": 69,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                931.0,
+                1224.0
+              ],
+              "room": 70,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1106.0,
+                1260.0
+              ],
+              "room": 71,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                669.0,
+                1371.0
+              ],
+              "room": 76,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                815.0,
+                1340.0
+              ],
+              "room": 77,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                941.0,
+                1366.0
+              ],
+              "room": 78,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                1096.0,
+                1370.0
+              ],
+              "room": 79,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                687.0,
+                1504.0
+              ],
+              "room": 84,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                797.0,
+                1463.0
+              ],
+              "room": 85,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                950.0,
+                1453.0
+              ],
+              "room": 86,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1073.0,
+                1501.0
+              ],
+              "room": 87,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                806.0,
+                1618.0
+              ],
+              "room": 93,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                969.0,
+                1591.0
+              ],
+              "room": 94,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1076.0,
+                1584.0
+              ],
+              "room": 95,
+              "scene": "Geode"
+            }
+          ]
+        },
+        {
+          "materials": [
+            147033,
+            178939,
+            789,
+            1808,
+            0,
+            693,
+            122,
+            0,
+            0,
+            0,
+            293,
+            0
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 0,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                68.0,
+                1266.0
+              ],
+              "room": 64,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                249.0,
+                1232.0
+              ],
+              "room": 65,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                386.0,
+                1260.0
+              ],
+              "room": 66,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                525.0,
+                1243.0
+              ],
+              "room": 67,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                103.0,
+                1377.0
+              ],
+              "room": 72,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                241.0,
+                1373.0
+              ],
+              "room": 73,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                393.0,
+                1345.0
+              ],
+              "room": 74,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                504.0,
+                1358.0
+              ],
+              "room": 75,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                64.0,
+                1474.0
+              ],
+              "room": 80,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                208.0,
+                1467.0
+              ],
+              "room": 81,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                397.0,
+                1504.0
+              ],
+              "room": 82,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                496.0,
+                1456.0
+              ],
+              "room": 83,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                67.0,
+                1580.0
+              ],
+              "room": 88,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                242.0,
+                1581.0
+              ],
+              "room": 89,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                399.0,
+                1583.0
+              ],
+              "room": 90,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                521.0,
+                1628.0
+              ],
+              "room": 91,
+              "scene": "OilWorks"
+            }
+          ]
+        }
+      ],
+      "seed": 41
+    },
+    {
+      "regions": [
+        {
+          "materials": [
+            153095,
+            88753,
+            24847,
+            17354,
+            0,
+            0,
+            4790,
+            0,
+            0,
+            0,
+            62,
+            1
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 44,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                104.0,
+                261.0
+              ],
+              "room": 0,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                230.0,
+                291.0
+              ],
+              "room": 1,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                386.0,
+                270.0
+              ],
+              "room": 2,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                512.0,
+                277.0
+              ],
+              "room": 3,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                100.0,
+                388.0
+              ],
+              "room": 8,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                227.0,
+                372.0
+              ],
+              "room": 9,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                392.0,
+                403.0
+              ],
+              "room": 10,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                530.0,
+                387.0
+              ],
+              "room": 11,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                104.0,
+                507.0
+              ],
+              "room": 16,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                254.0,
+                524.0
+              ],
+              "room": 17,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                398.0,
+                525.0
+              ],
+              "room": 18,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                498.0,
+                548.0
+              ],
+              "room": 19,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                218.0,
+                645.0
+              ],
+              "room": 25,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                358.0,
+                615.0
+              ],
+              "room": 26,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                527.0,
+                664.0
+              ],
+              "room": 27,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            127108,
+            103743,
+            35055,
+            8220,
+            0,
+            0,
+            477,
+            0,
+            0,
+            0,
+            0,
+            15
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 35,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                676.0,
+                286.0
+              ],
+              "room": 4,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                960.0,
+                301.0
+              ],
+              "room": 6,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1106.0,
+                275.0
+              ],
+              "room": 7,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                682.0,
+                391.0
+              ],
+              "room": 12,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                793.0,
+                414.0
+              ],
+              "room": 13,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                935.0,
+                409.0
+              ],
+              "room": 14,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1088.0,
+                411.0
+              ],
+              "room": 15,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                643.0,
+                504.0
+              ],
+              "room": 20,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                817.0,
+                501.0
+              ],
+              "room": 21,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                944.0,
+                514.0
+              ],
+              "room": 22,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1103.0,
+                534.0
+              ],
+              "room": 23,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                665.0,
+                661.0
+              ],
+              "room": 28,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                811.0,
+                656.0
+              ],
+              "room": 29,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                937.0,
+                659.0
+              ],
+              "room": 30,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1097.0,
+                637.0
+              ],
+              "room": 31,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            166423,
+            88718,
+            9054,
+            1942,
+            4344,
+            0,
+            14,
+            0,
+            0,
+            0,
+            432,
+            0
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 9,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                103.0,
+                781.0
+              ],
+              "room": 32,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                220.0,
+                766.0
+              ],
+              "room": 33,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                394.0,
+                777.0
+              ],
+              "room": 34,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                523.0,
+                784.0
+              ],
+              "room": 35,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                75.0,
+                869.0
+              ],
+              "room": 40,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                210.0,
+                876.0
+              ],
+              "room": 41,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                364.0,
+                859.0
+              ],
+              "room": 42,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                534.0,
+                898.0
+              ],
+              "room": 43,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                76.0,
+                1010.0
+              ],
+              "room": 48,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                222.0,
+                1016.0
+              ],
+              "room": 49,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                381.0,
+                990.0
+              ],
+              "room": 50,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                522.0,
+                1006.0
+              ],
+              "room": 51,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                108.0,
+                1099.0
+              ],
+              "room": 56,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                242.0,
+                1124.0
+              ],
+              "room": 57,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                399.0,
+                1122.0
+              ],
+              "room": 58,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                524.0,
+                1098.0
+              ],
+              "room": 59,
+              "scene": "Waterfall"
+            }
+          ]
+        },
+        {
+          "materials": [
+            165928,
+            86438,
+            32476,
+            3491,
+            3208,
+            0,
+            850,
+            0,
+            0,
+            0,
+            103,
+            99
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 53,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                657.0,
+                783.0
+              ],
+              "room": 36,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                830.0,
+                788.0
+              ],
+              "room": 37,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                942.0,
+                740.0
+              ],
+              "room": 38,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1108.0,
+                766.0
+              ],
+              "room": 39,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                646.0,
+                870.0
+              ],
+              "room": 44,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                805.0,
+                902.0
+              ],
+              "room": 45,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                956.0,
+                892.0
+              ],
+              "room": 46,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                1111.0,
+                855.0
+              ],
+              "room": 47,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                674.0,
+                1022.0
+              ],
+              "room": 52,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                800.0,
+                1007.0
+              ],
+              "room": 53,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                958.0,
+                991.0
+              ],
+              "room": 54,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1088.0,
+                1028.0
+              ],
+              "room": 55,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                653.0,
+                1102.0
+              ],
+              "room": 60,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                948.0,
+                1092.0
+              ],
+              "room": 62,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1091.0,
+                1145.0
+              ],
+              "room": 63,
+              "scene": "Grove"
+            }
+          ]
+        },
+        {
+          "materials": [
+            154062,
+            162047,
+            779,
+            3804,
+            0,
+            2230,
+            18,
+            0,
+            0,
+            0,
+            396,
+            44
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 0,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                77.0,
+                1239.0
+              ],
+              "room": 64,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                234.0,
+                1245.0
+              ],
+              "room": 65,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                375.0,
+                1263.0
+              ],
+              "room": 66,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                497.0,
+                1233.0
+              ],
+              "room": 67,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                79.0,
+                1386.0
+              ],
+              "room": 72,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                240.0,
+                1374.0
+              ],
+              "room": 73,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                365.0,
+                1358.0
+              ],
+              "room": 74,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                519.0,
+                1354.0
+              ],
+              "room": 75,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                81.0,
+                1462.0
+              ],
+              "room": 80,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                246.0,
+                1482.0
+              ],
+              "room": 81,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                377.0,
+                1483.0
+              ],
+              "room": 82,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                519.0,
+                1497.0
+              ],
+              "room": 83,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                83.0,
+                1590.0
+              ],
+              "room": 88,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                239.0,
+                1582.0
+              ],
+              "room": 89,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                521.0,
+                1599.0
+              ],
+              "room": 91,
+              "scene": "Crystals"
+            }
+          ]
+        },
+        {
+          "materials": [
+            142731,
+            171017,
+            1298,
+            1869,
+            0,
+            1525,
+            209,
+            0,
+            0,
+            0,
+            149,
+            0
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 3,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                643.0,
+                1235.0
+              ],
+              "room": 68,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                826.0,
+                1264.0
+              ],
+              "room": 69,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                936.0,
+                1259.0
+              ],
+              "room": 70,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                1110.0,
+                1231.0
+              ],
+              "room": 71,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                645.0,
+                1365.0
+              ],
+              "room": 76,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                816.0,
+                1335.0
+              ],
+              "room": 77,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                971.0,
+                1360.0
+              ],
+              "room": 78,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1103.0,
+                1345.0
+              ],
+              "room": 79,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                687.0,
+                1469.0
+              ],
+              "room": 84,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                810.0,
+                1495.0
+              ],
+              "room": 85,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                970.0,
+                1454.0
+              ],
+              "room": 86,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1117.0,
+                1452.0
+              ],
+              "room": 87,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                675.0,
+                1621.0
+              ],
+              "room": 92,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                810.0,
+                1625.0
+              ],
+              "room": 93,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                948.0,
+                1610.0
+              ],
+              "room": 94,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1094.0,
+                1583.0
+              ],
+              "room": 95,
+              "scene": "Crystals"
+            }
+          ]
+        }
+      ],
+      "seed": 42
+    },
+    {
+      "regions": [
+        {
+          "materials": [
+            153436,
+            79607,
+            45301,
+            6552,
+            74,
+            0,
+            2873,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "КРЕПЁЖНЫЕ ШТОЛЬНИ",
+          "plants": 44,
+          "province": "Timber",
+          "rooms": [
+            {
+              "position": [
+                108.0,
+                308.0
+              ],
+              "room": 0,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                252.0,
+                268.0
+              ],
+              "room": 1,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                390.0,
+                290.0
+              ],
+              "room": 2,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                542.0,
+                286.0
+              ],
+              "room": 3,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                104.0,
+                380.0
+              ],
+              "room": 8,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                233.0,
+                421.0
+              ],
+              "room": 9,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                367.0,
+                414.0
+              ],
+              "room": 10,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                533.0,
+                387.0
+              ],
+              "room": 11,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                95.0,
+                530.0
+              ],
+              "room": 16,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                222.0,
+                523.0
+              ],
+              "room": 17,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                369.0,
+                519.0
+              ],
+              "room": 18,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                525.0,
+                508.0
+              ],
+              "room": 19,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                84.0,
+                628.0
+              ],
+              "room": 24,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                225.0,
+                633.0
+              ],
+              "room": 25,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                397.0,
+                646.0
+              ],
+              "room": 26,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                524.0,
+                655.0
+              ],
+              "room": 27,
+              "scene": "Gallery"
+            }
+          ]
+        },
+        {
+          "materials": [
+            127081,
+            85134,
+            44881,
+            17171,
+            637,
+            0,
+            671,
+            0,
+            0,
+            0,
+            0,
+            102
+          ],
+          "name": "СЛАНЦЕВЫЕ ОСЫПИ",
+          "plants": 46,
+          "province": "Shale",
+          "rooms": [
+            {
+              "position": [
+                688.0,
+                303.0
+              ],
+              "room": 4,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                950.0,
+                298.0
+              ],
+              "room": 6,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                1093.0,
+                263.0
+              ],
+              "room": 7,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                660.0,
+                420.0
+              ],
+              "room": 12,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                787.0,
+                380.0
+              ],
+              "room": 13,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                945.0,
+                385.0
+              ],
+              "room": 14,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1074.0,
+                421.0
+              ],
+              "room": 15,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                678.0,
+                535.0
+              ],
+              "room": 20,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                797.0,
+                521.0
+              ],
+              "room": 21,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                933.0,
+                514.0
+              ],
+              "room": 22,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1110.0,
+                523.0
+              ],
+              "room": 23,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                822.0,
+                659.0
+              ],
+              "room": 29,
+              "scene": "Gallery"
+            },
+            {
+              "position": [
+                957.0,
+                645.0
+              ],
+              "room": 30,
+              "scene": "SandShelf"
+            },
+            {
+              "position": [
+                1091.0,
+                649.0
+              ],
+              "room": 31,
+              "scene": "SandShelf"
+            }
+          ]
+        },
+        {
+          "materials": [
+            183586,
+            100794,
+            6635,
+            3117,
+            3362,
+            0,
+            169,
+            0,
+            0,
+            0,
+            112,
+            0
+          ],
+          "name": "КАРСТОВЫЙ ВОДОСБОР",
+          "plants": 3,
+          "province": "Karst",
+          "rooms": [
+            {
+              "position": [
+                85.0,
+                733.0
+              ],
+              "room": 32,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                229.0,
+                734.0
+              ],
+              "room": 33,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                399.0,
+                746.0
+              ],
+              "room": 34,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                533.0,
+                733.0
+              ],
+              "room": 35,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                81.0,
+                872.0
+              ],
+              "room": 40,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                215.0,
+                900.0
+              ],
+              "room": 41,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                370.0,
+                907.0
+              ],
+              "room": 42,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                520.0,
+                898.0
+              ],
+              "room": 43,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                98.0,
+                1004.0
+              ],
+              "room": 48,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                255.0,
+                995.0
+              ],
+              "room": 49,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                368.0,
+                980.0
+              ],
+              "room": 50,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                521.0,
+                984.0
+              ],
+              "room": 51,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                97.0,
+                1111.0
+              ],
+              "room": 56,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                230.0,
+                1146.0
+              ],
+              "room": 57,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                354.0,
+                1095.0
+              ],
+              "room": 58,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                516.0,
+                1096.0
+              ],
+              "room": 59,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                641.0,
+                1096.0
+              ],
+              "room": 60,
+              "scene": "Waterfall"
+            }
+          ]
+        },
+        {
+          "materials": [
+            151479,
+            78099,
+            28541,
+            2602,
+            3971,
+            0,
+            780,
+            0,
+            0,
+            0,
+            174,
+            99
+          ],
+          "name": "МИЦЕЛИАЛЬНЫЕ СВОДЫ",
+          "plants": 42,
+          "province": "Mycelium",
+          "rooms": [
+            {
+              "position": [
+                662.0,
+                788.0
+              ],
+              "room": 36,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                821.0,
+                772.0
+              ],
+              "room": 37,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                954.0,
+                737.0
+              ],
+              "room": 38,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                1105.0,
+                738.0
+              ],
+              "room": 39,
+              "scene": "Waterfall"
+            },
+            {
+              "position": [
+                673.0,
+                900.0
+              ],
+              "room": 44,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                794.0,
+                898.0
+              ],
+              "room": 45,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                930.0,
+                907.0
+              ],
+              "room": 46,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                1088.0,
+                873.0
+              ],
+              "room": 47,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                678.0,
+                985.0
+              ],
+              "room": 52,
+              "scene": "Reservoir"
+            },
+            {
+              "position": [
+                787.0,
+                1007.0
+              ],
+              "room": 53,
+              "scene": "Grove"
+            },
+            {
+              "position": [
+                961.0,
+                996.0
+              ],
+              "room": 54,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                1077.0,
+                976.0
+              ],
+              "room": 55,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                827.0,
+                1115.0
+              ],
+              "room": 61,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                933.0,
+                1143.0
+              ],
+              "room": 62,
+              "scene": "Crystals"
+            }
+          ]
+        },
+        {
+          "materials": [
+            164013,
+            154167,
+            1850,
+            955,
+            5,
+            2268,
+            80,
+            0,
+            0,
+            0,
+            410,
+            0
+          ],
+          "name": "БАЗАЛЬТОВЫЕ КОЛОННЫ",
+          "plants": 0,
+          "province": "Basalt",
+          "rooms": [
+            {
+              "position": [
+                75.0,
+                1265.0
+              ],
+              "room": 64,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                230.0,
+                1231.0
+              ],
+              "room": 65,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                374.0,
+                1216.0
+              ],
+              "room": 66,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                498.0,
+                1220.0
+              ],
+              "room": 67,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                91.0,
+                1362.0
+              ],
+              "room": 72,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                246.0,
+                1352.0
+              ],
+              "room": 73,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                386.0,
+                1385.0
+              ],
+              "room": 74,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                517.0,
+                1368.0
+              ],
+              "room": 75,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                93.0,
+                1468.0
+              ],
+              "room": 80,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                255.0,
+                1455.0
+              ],
+              "room": 81,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                393.0,
+                1456.0
+              ],
+              "room": 82,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                525.0,
+                1500.0
+              ],
+              "room": 83,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                69.0,
+                1622.0
+              ],
+              "room": 88,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                244.0,
+                1602.0
+              ],
+              "room": 89,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                359.0,
+                1614.0
+              ],
+              "room": 90,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                498.0,
+                1574.0
+              ],
+              "room": 91,
+              "scene": "Geode"
+            }
+          ]
+        },
+        {
+          "materials": [
+            141688,
+            172169,
+            813,
+            1630,
+            0,
+            1593,
+            140,
+            0,
+            0,
+            0,
+            304,
+            93
+          ],
+          "name": "НЕФТЯНЫЕ КАРМАНЫ",
+          "plants": 0,
+          "province": "Oil",
+          "rooms": [
+            {
+              "position": [
+                686.0,
+                1255.0
+              ],
+              "room": 68,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                799.0,
+                1243.0
+              ],
+              "room": 69,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                951.0,
+                1261.0
+              ],
+              "room": 70,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1114.0,
+                1243.0
+              ],
+              "room": 71,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                662.0,
+                1332.0
+              ],
+              "room": 76,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                820.0,
+                1356.0
+              ],
+              "room": 77,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                956.0,
+                1334.0
+              ],
+              "room": 78,
+              "scene": "Geode"
+            },
+            {
+              "position": [
+                1089.0,
+                1333.0
+              ],
+              "room": 79,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                684.0,
+                1508.0
+              ],
+              "room": 84,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                820.0,
+                1495.0
+              ],
+              "room": 85,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                960.0,
+                1501.0
+              ],
+              "room": 86,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                1088.0,
+                1472.0
+              ],
+              "room": 87,
+              "scene": "Pillars"
+            },
+            {
+              "position": [
+                816.0,
+                1608.0
+              ],
+              "room": 93,
+              "scene": "Crystals"
+            },
+            {
+              "position": [
+                947.0,
+                1615.0
+              ],
+              "room": 94,
+              "scene": "OilWorks"
+            },
+            {
+              "position": [
+                1081.0,
+                1579.0
+              ],
+              "room": 95,
+              "scene": "OilWorks"
+            }
+          ]
+        }
+      ],
+      "seed": 778
+    }
+  ]
+}

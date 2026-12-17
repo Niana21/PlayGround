@@ -1,0 +1,173 @@
+{
+  "version": "0.72.0",
+  "all_final_frames_reviewed": true,
+  "frames": [
+    {
+      "file": "reports/v0.72-release/light-0-70.png",
+      "sha256": "804e124dfd356f8f036fb65feb48935322800ddacf41a2914e99ab78f4bdffa6",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-0-71.png",
+      "sha256": "43ce5b096a2f43b7f67fe5aa092acd2725aaafbd28dcf02b8d75bc046efe5b75",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-1-70.png",
+      "sha256": "db46adcf9e4ab0034b3876cf43673804a15255b5d0cf529520c84e3992c1502d",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-1-71.png",
+      "sha256": "db46adcf9e4ab0034b3876cf43673804a15255b5d0cf529520c84e3992c1502d",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-2-70.png",
+      "sha256": "9b6021ec592a54933ee57364d9551c2a354257774f6268a4e6b15215de18d76e",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-2-71.png",
+      "sha256": "2ae9c10206bc5bde35983d34d137fed4ee6cfe43103a74bfa886597c19d5a857",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-3-70.png",
+      "sha256": "2a8d8e9b26437e572accc52b9a5d57cd22e52f2e75c3b8f863e44e005c149cfd",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-3-71.png",
+      "sha256": "9b460da70b318a19e1a49a252774eea96d2801a4303e13aa0207e5784d7c51db",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-4-70.png",
+      "sha256": "29f8c8f50b53372cfd42a09dcbe043fc9daf1acb8217fda2f8270854e59a70c0",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-4-71.png",
+      "sha256": "29f8c8f50b53372cfd42a09dcbe043fc9daf1acb8217fda2f8270854e59a70c0",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-5-70.png",
+      "sha256": "f88e787035547e96bf85be31c70a280fafa51e00c4d16c52a4765e27c0757823",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-5-71.png",
+      "sha256": "f88e787035547e96bf85be31c70a280fafa51e00c4d16c52a4765e27c0757823",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-6-70.png",
+      "sha256": "5479bdab51fe5a757d0e7bc363c2fc2b4e28dfed1baac557d5b764830470223d",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-6-71.png",
+      "sha256": "5479bdab51fe5a757d0e7bc363c2fc2b4e28dfed1baac557d5b764830470223d",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-7-70.png",
+      "sha256": "0fa83c01231eb6fb5fb974de9cd293e87bdb00e6f870f57c98b32a68c6bc98f7",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/light-7-71.png",
+      "sha256": "0fa83c01231eb6fb5fb974de9cd293e87bdb00e6f870f57c98b32a68c6bc98f7",
+      "reviewed": true,
+      "note": "Reviewed actual raster: inherited70/71lighting comparison in current72draw;sparse flame/wood glow present only on current side where expected;hidden/dense/extinguished/closed-wall controls unchanged;solid green material not blacked out. Not executable70comparison."
+    },
+    {
+      "file": "reports/v0.72-release/surface-start.png",
+      "sha256": "d0d824cda2d1bca639fc82277c5893a7f950408ca043afea3dc8ff9ae51d0f9b",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/surface-chart-compact.png",
+      "sha256": "5388a8f7a29f87c858b3fc181fa4daf35e30d0559cfa768281fa60427862ec49",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/surface-entrance.png",
+      "sha256": "ee2dc03a488c706c0820c39558ee6ebd7fe37054f0dcbbdd2a15fefaa4747acb",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/surface-descent.png",
+      "sha256": "68802f171b76a9745ca21c9ee0d73e3b24b1cdde24b52c203393cf5060446acc",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/cave-fire-input.png",
+      "sha256": "97ea6cd89d1609499625c9c0eec679bf901d7d403ab4bf45446d026a7c9b72d5",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/cave-return-input.png",
+      "sha256": "9e16f3d112d28188144473aaf4154296120f16c4aae4cd043d481affd4518d8f",
+      "reviewed": true,
+      "note": "Reviewed actual natural seed41Linux input frame:surface/entrance/cave remain readable;terrain colour policy preserved;chart,mousecast andreturn correspond to logged realinputs. Not whole-route or Android proof."
+    },
+    {
+      "file": "reports/v0.72-release/workshop72-initial-desktop.png",
+      "sha256": "9f0d7a85a3dc03a31051ae7b6d175f5b8f3fce9f9a815e518cfd25f06261ae58",
+      "reviewed": true,
+      "note": "Reviewed final two-column workshop: card names/forecast and close visible,44px buttons inside small landscape frame;reordered Spark-first forecast correctly differs from modified group;preparedLinux,notphone."
+    },
+    {
+      "file": "reports/v0.72-release/workshop72-new-recipe-desktop.png",
+      "sha256": "49af96aa6d1d1e7ef3a7143852791f48f8c9751cc9a5e3d81ce1c840fd78b3e2",
+      "reviewed": true,
+      "note": "Reviewed final two-column workshop: card names/forecast and close visible,44px buttons inside small landscape frame;reordered Spark-first forecast correctly differs from modified group;preparedLinux,notphone."
+    },
+    {
+      "file": "reports/v0.72-release/workshop72-new-recipe-compact.png",
+      "sha256": "89b7b084927203e3658b43c17c1af4cc71190d92b8a97eb1e6fba315ae5a3da9",
+      "reviewed": true,
+      "note": "Reviewed final two-column workshop: card names/forecast and close visible,44px buttons inside small landscape frame;reordered Spark-first forecast correctly differs from modified group;preparedLinux,notphone."
+    },
+    {
+      "file": "reports/v0.72-release/workshop72-new-recipe-small.png",
+      "sha256": "1186ff4ac30c3795fa358f549b53ccd0f9aaffbfb45d0da6008d22cf9ef039dc",
+      "reviewed": true,
+      "note": "Reviewed final two-column workshop: card names/forecast and close visible,44px buttons inside small landscape frame;reordered Spark-first forecast correctly differs from modified group;preparedLinux,notphone."
+    },
+    {
+      "file": "reports/v0.72-release/workshop72-reordered-small.png",
+      "sha256": "00dd9aa1b777dcc21908bd7f79ef9763c8c8388396a1dbb87480e888f7f65ed7",
+      "reviewed": true,
+      "note": "Reviewed final two-column workshop: card names/forecast and close visible,44px buttons inside small landscape frame;reordered Spark-first forecast correctly differs from modified group;preparedLinux,notphone."
+    }
+  ],
+  "binary_sha256": "b59e8ac3a72f9ff704fd0e026c5e0a989428d3e2a21a242eff9f923dd1d24d3f",
+  "raster_test_binary_sha256": "aa2318ed62276ec7352e53b778678ee31e513f46a6177fc0375ea1fcfa2a3bc8",
+  "review_method": "Read final light16/surface6/workshop5 labelled contact sheets, plus full-size workshop frames;geometry/input/pixel invariants separately machine checked. Contact sheets are review aids, not extra evidence frames.",
+  "physical_android_tested": false,
+  "exact_noita_parity": false
+}

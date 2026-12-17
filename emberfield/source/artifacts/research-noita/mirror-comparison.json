@@ -1,0 +1,24 @@
+[
+  {
+    "file": "materials.xml",
+    "stable2023_sha256": "6599377e185eab44e2e3f8db27a6a6e94aa21169a07e3922ca67bc0dc363c98f",
+    "beta2025_sha256": "768fc676009e48ad181af8befebad9cf091e2aca66f9ab86b8cd05d420b010ac",
+    "bytes_identical": false,
+    "stable2023_material_nodes": 445,
+    "stable2023_reaction_nodes": 260,
+    "beta2025_material_nodes": 468,
+    "beta2025_reaction_nodes": 330
+  },
+  {
+    "file": "biome/coalmine.xml",
+    "stable2023_sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+    "beta2025_sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+    "bytes_identical": true
+  },
+  {
+    "file": "enemies_gfx/player.xml",
+    "stable2023_sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+    "beta2025_sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+    "bytes_identical": true
+  }
+]

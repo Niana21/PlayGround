@@ -1,0 +1,12 @@
+    Checking emberfield v0.72.0 (/home/user/emberfield/crates/game)
+warning: unused variable: `radius`
+  --> crates/game/src/cavern_graphics73.rs:65:9
+   |
+65 |     let radius=2+(age*8.)as i32;
+   |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_radius`
+   |
+   = note: `#[warn(unused_variables)]` on by default
+
+warning: `emberfield` (lib) generated 1 warning
+warning: `emberfield` (lib test) generated 1 warning (1 duplicate)
+    Finished `dev` profile [unoptimized] target(s) in 4.60s

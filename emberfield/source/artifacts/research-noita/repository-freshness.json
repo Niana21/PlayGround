@@ -1,0 +1,164 @@
+{
+  "checked_date": "2026-12-07",
+  "method": "GitHub repository pages and visible branch histories; immutable file SHA256 compared where fetched",
+  "api_attempt": {
+    "checked_date": "2026-12-07",
+    "method": "GitHub public API default-branch HEAD commit/tree; pushed_at is not game build version",
+    "repositories": [
+      {
+        "full_name": "vexx32/noita-data",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "NathanSnail/noitadata",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "Xkeeper0/noita-data",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "noita-player/noitadocs",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "dextercd/Noita-Wak-Extractor",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "dextercd/NoitaPatcher",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "Hedede/noita-reversing",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "necauqua/noita-utility-box",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "TwoAbove/noita-tools",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "Dadido3/noita-mapcap",
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "full_name": "acidflow-noita/noitamap",
+        "error": "HTTP Error 403: rate limit exceeded"
+      }
+    ]
+  },
+  "observations": [
+    {
+      "repository": "vexx32/noita-data",
+      "branch": "main",
+      "visible_head_sha": "7b6eca945caa3f2fad7f759142cdd44033d80e5b",
+      "visible_head_date": "2023-03-12",
+      "scope": "historical stable data mirror; only three files compared",
+      "html_evidence": "https://github.com/vexx32/noita-data",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "NathanSnail/noitadata",
+      "branch": "main",
+      "visible_head_sha": "ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00",
+      "visible_head_date": "2025-08-29",
+      "scope": "beta data mirror; current stable build identity unknown",
+      "html_evidence": "https://github.com/NathanSnail/noitadata",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "Xkeeper0/noita-data",
+      "branch": "main",
+      "visible_head_sha": "58f794fd4cfd4740c4ead907cc137084926c58a3",
+      "visible_head_date": "2021-02-05",
+      "scope": "extraction/reporting tools and Lua shims, not game-data mirror",
+      "html_evidence": "https://github.com/Xkeeper0/noita-data",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "noita-player/noitadocs",
+      "branch": "master",
+      "visible_head_sha": "d593dc082f670c2217fe1a7f77805ed0eb1e10fd",
+      "visible_head_date": "2019-10-30",
+      "scope": "historical engine/asset-container research; WAK wiki article 2019-10-12",
+      "html_evidence": "https://github.com/noita-player/noitadocs",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "dextercd/Noita-Wak-Extractor",
+      "branch": "master",
+      "visible_head_sha": "528356d30d9e7f00aecb5b89fa8bb187088a13f7",
+      "visible_head_date": "2026-09-24",
+      "scope": "container extractor, not physics implementation; repository index only",
+      "html_evidence": "https://github.com/dextercd/Noita-Wak-Extractor",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "dextercd/NoitaPatcher",
+      "branch": "main",
+      "visible_head_sha": "bbcc587d2f1ffe82905431b4518ba43c8f56e075",
+      "visible_head_date": "2025-08-29",
+      "scope": "unofficial API extension, version-specific engine memory FFI",
+      "html_evidence": "https://github.com/dextercd/NoitaPatcher",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "Hedede/noita-reversing",
+      "branch": "main",
+      "visible_head_sha": "ae5db9f4ca8e9501afedc98b136530aa719cf105",
+      "visible_head_date": "2022-06-29",
+      "scope": "partial grid layouts; many unknown fields; one visible commit",
+      "html_evidence": "https://github.com/Hedede/noita-reversing",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "necauqua/noita-utility-box",
+      "branch": "main",
+      "visible_head_sha": "a73d8010c20b39f0e266faaad637376574230793",
+      "visible_head_date": "2026-10-10",
+      "scope": "memory reader/profiler; latest visible commit dependency update",
+      "html_evidence": "https://github.com/necauqua/noita-utility-box/commits/main/",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "TwoAbove/noita-tools",
+      "branch": "develop",
+      "visible_head_sha": "d9d6137d22d6970a685e797bcb585bfd875fc017",
+      "visible_head_date": "2026-10-31",
+      "scope": "seed-tool development branch; not Noita engine; latest infra update",
+      "html_evidence": "https://github.com/TwoAbove/noita-tools/commits/develop/",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "Dadido3/noita-mapcap",
+      "branch": "master",
+      "visible_head_sha": "cf26be387cb39e64be1aabcea812dbe0efca1427",
+      "visible_head_date": "2026-07-02",
+      "scope": "capture tool; latest dependency update, visible game-build support Jan2025",
+      "html_evidence": "https://github.com/Dadido3/noita-mapcap/commits/master/",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "acidflow-noita/noitamap",
+      "branch": "main",
+      "visible_head_sha": "7db8c87de2c42303ce3df974ad08f8ea26557a24",
+      "visible_head_date": "2026-02-25",
+      "scope": "map viewer; latest logo/auth change, not map capture version",
+      "html_evidence": "https://github.com/acidflow-noita/noitamap/commits/main/",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    },
+    {
+      "repository": "vitaminmoo/noita-tools",
+      "branch": "main",
+      "visible_head_sha": "5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+      "visible_head_date": "2026-09-05",
+      "scope": "deeper provenance from user-named docs.rs crates; RNG/materials/worldgen; author-claimed fidelity not independently live-verified",
+      "html_evidence": "https://github.com/vitaminmoo/noita-tools/commits/main/",
+      "freshness_confidence": "visible GitHub page/commit history; API HEAD verification unavailable; commit date is not Noita build identity"
+    }
+  ]
+}

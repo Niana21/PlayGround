@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Actual natural surface start; keyboard walk to entry; fresh run jet probe."""
+from pathlib import Path
+from PIL import Image
+import os,subprocess,time,re,json,hashlib
+R=Path(__file__).resolve().parents[1];A=R/'artifacts/v62';D=R/'reports/v0.62-wands';B=Path('/var/tmp/ember-v33-target/debug/emberfield');frames=[];checks=[]
+for mode in ['walk','jet']:
+ e=os.environ.copy()
+ for k in list(e):
+  if k.startswith('EMBERFIELD_'):e.pop(k)
+ e.update(DISPLAY=':95',LD_LIBRARY_PATH='/var/tmp/ember-linux-libs/usr/lib/x86_64-linux-gnu',WGPU_BACKEND='vulkan',LP_NUM_THREADS='2',MESA_SHADER_CACHE_DISABLE='true',XDG_CACHE_HOME='/var/tmp/ember-v62-cache',EMBERFIELD_WORLD_SEED='41',EMBERFIELD_UI_AUDIT='1',EMBERFIELD_TOUCH_PREVIEW='1',EMBERFIELD_SURFACE_AUDIT54='1')
+ log=A/f'runtime-surface-{mode}.log'
+ def x(*args):return subprocess.run(['xdotool',*map(str,args)],env=e,check=True,capture_output=True,text=True,timeout=20).stdout.strip()
+ def rows():
+  out=[]
+  for v in re.findall(r'SURFACE_AUDIT54 (.+)',log.read_text()):
+   try:out.append(json.loads(v))
+   except json.JSONDecodeError:pass
+  return out
+ def wait(predicate,limit=90):
+  end=time.monotonic()+limit
+  while time.monotonic()<end:
+   r=rows()
+   if r and predicate(r[-1]):return r[-1]
+   if p.poll()is not None:raise RuntimeError(log.read_text()[-5000:])
+   time.sleep(.02)
+  raise AssertionError(log.read_text()[-4000:])
+ def shot(name):
+  path=D/(name+'.png');subprocess.run(['import','-window',wid,str(path)],env=e,check=True,timeout=30);im=Image.open(path);assert im.size==((768,432)if name=='surface-chart-compact'else(1536,864))
+  frames.append(dict(file=str(path.relative_to(R)),sha256=hashlib.sha256(path.read_bytes()).hexdigest(),size=list(im.size),source='Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.',sample=rows()[-1]))
+ with log.open('w')as f:
+  x('keyup','a','d','w','s','space','Up','Left','Right')
+  p=subprocess.Popen([str(B)],cwd=R,env=e,stdout=f,stderr=f)
+  try:
+   for _ in range(900):
+    q=subprocess.run(['xdotool','search','--name','EMBERFIELD'],env=e,capture_output=True,text=True)
+    if q.returncode==0:wid=q.stdout.splitlines()[-1];break
+    if p.poll()is not None:raise RuntimeError(log.read_text())
+    time.sleep(.1)
+   else:raise RuntimeError('window timeout')
+   x('windowfocus','--sync',wid);x('windowsize','--sync',wid,1536,864);time.sleep(1.5)
+   ui=json.loads(re.findall(r'UI_LAYOUT_AUDIT (.+)',log.read_text())[-1]);n=[n for n in ui['nodes']if n['action']=='Start'][-1]
+   x('mousemove','--window',wid,n['x'],n['y']);x('click',1);r=wait(lambda r:r['tick']>=6);assert r['rooms']==96 and r['dimensions']==[1184,1728]
+   if mode=='walk':
+    shot('surface-start');assert r['hero'][1]<192
+    x('key','m');x('windowsize','--sync',wid,768,432);time.sleep(.8)
+    ui=json.loads(re.findall(r'UI_LAYOUT_AUDIT (.+)',log.read_text())[-1]);assert all(n['inside']for n in ui['nodes']);shot('surface-chart-compact')
+    x('key','m');x('windowsize','--sync',wid,1536,864);time.sleep(.5)
+    x('keydown','d');wait(lambda r:r['hero'][0]>r['entry']-35);x('keyup','d');shot('surface-entrance')
+    x('keydown','d');wait(lambda r:r['hero'][1]>215);x('keyup','d');shot('surface-descent')
+    checks.append(dict(no_jump_or_thrust=True,entered_by_keyboard=True))
+   else:
+    x('keydown','d','space');r=wait(lambda r:r['hero'][0]>r['entry']+18 and r['tick']>150);shot('surface-ridge-flight')
+    r=wait(lambda r:r['tick']>330);x('keyup','d','space');checks.append(dict(jet_probe_ticks=r['tick'],hero=r['hero'],no_ridge_bypass=r['hero'][0]<r['entry']+107,not_blocked=not r['blocked']))
+   assert all(not r['blocked']for r in rows())
+  finally:
+   subprocess.run(['xdotool','keyup','d','space'],env=e,capture_output=True,timeout=10);p.terminate()
+   try:p.wait(timeout=10)
+   except subprocess.TimeoutExpired:p.kill();p.wait()
+ assert 'panicked'not in log.read_text()and'ERROR'not in log.read_text()
+(D/'surface-checks.json').write_text(json.dumps(dict(version='0.62.0',frames=frames,checks=checks,binary_sha256=hashlib.sha256(B.read_bytes()).hexdigest(),natural_start=True,hero_and_terrain_unedited=True,physical_android_tested=False,minimum_120fps_verified=False),ensure_ascii=False,indent=2)+'\n')
+print('PASS5surfaceframes/actualkeyboardwalk/actualjetprobe')

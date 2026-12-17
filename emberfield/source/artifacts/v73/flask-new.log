@@ -1,0 +1,12 @@
+   Compiling emberfield-sim v0.72.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 13.15s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-99c4eea01060f3e0)
+
+running 4 tests
+test cave::flask::decant73_tests::absent_selection_is_atomic ... ok
+test cave::flask::decant73_tests::douse_is_blocked_by_cover ... ok
+test cave::flask::decant73_tests::selected_outlet_never_discards_other_layer ... ok
+test cave::flask::decant73_tests::douse_moves_real_water_and_conserves_mass_heat_fuel ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 658 filtered out; finished in 0.02s
+

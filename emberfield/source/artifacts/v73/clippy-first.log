@@ -1,0 +1,38 @@
+    Checking emberfield-sim v0.72.0 (/home/user/emberfield/crates/sim)
+    Checking emberfield v0.72.0 (/home/user/emberfield/crates/game)
+error: manual implementation of `.is_multiple_of()`
+   --> crates/game/src/cavern_graphics73.rs:144:12
+    |
+144 |         if (g.motion.stride as usize) % 3 == 0 {
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `(g.motion.stride as usize).is_multiple_of(3)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#manual_is_multiple_of
+    = note: `-D clippy::manual-is-multiple-of` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::manual_is_multiple_of)]`
+
+error: this `if` statement can be collapsed
+    --> crates/game/src/cavern.rs:1149:5
+     |
+1149 | /     if state.menu && keys.just_pressed(KeyCode::Enter) {
+1150 | |         if state.cave.outcome == Outcome::Playing {
+1151 | |             state.menu = false;
+1152 | |             state.paused = false;
+...    |
+1157 | |     }
+     | |_____^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#collapsible_if
+     = note: `-D clippy::collapsible-if` implied by `-D warnings`
+     = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+     |
+1149 ~     if state.menu && keys.just_pressed(KeyCode::Enter)
+1150 ~         && state.cave.outcome == Outcome::Playing {
+1151 |             state.menu = false;
+ ...
+1155 |             state.acc = 0.;
+1156 ~         }
+     |
+
+error: could not compile `emberfield` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

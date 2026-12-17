@@ -1,0 +1,40 @@
+   Compiling emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 4.29s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-e20e863c5fb3964e)
+
+running 6 tests
+
+thread 'cave::landscape75_tests::competent_host_is_the_majority_in_each_province' panicked at crates/sim/src/cave_landscape75_tests.rs:20:13:
+seed0 760,250: rock3105/7056
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cave::landscape75_tests::competent_host_is_the_majority_in_each_province ... FAILED
+
+thread 'cave::landscape75_tests::intact_host_rock_does_not_contain_mobile_sand_everywhere' panicked at crates/sim/src/cave_landscape75_tests.rs:9:17:
+assertion `left != right` failed: host powder seed0 119,216
+  left: Sand
+ right: Sand
+test cave::landscape75_tests::intact_host_rock_does_not_contain_mobile_sand_everywhere ... FAILED
+test cave::landscape75_tests::intact_sand_still_exists_in_finite_authored_pockets ... ok
+
+thread 'cave::landscape75_tests::forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab' panicked at crates/sim/src/cave_landscape75_tests.rs:29:9:
+assertion `left == right` failed
+  left: Bedrock
+ right: Rock
+test cave::landscape75_tests::forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab ... FAILED
+
+thread 'cave::landscape75_tests::mountain_profile_is_not_one_straight_diagonal_cut' panicked at crates/sim/src/cave_landscape75_tests.rs:44:5:
+single slope [604, 588, 572, 557]
+test cave::landscape75_tests::mountain_profile_is_not_one_straight_diagonal_cut ... FAILED
+test cave::landscape75_tests::landscape_keeps_existing_actor_route_and_finite_physics_contracts ... ok
+
+failures:
+
+failures:
+    cave::landscape75_tests::competent_host_is_the_majority_in_each_province
+    cave::landscape75_tests::forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab
+    cave::landscape75_tests::intact_host_rock_does_not_contain_mobile_sand_everywhere
+    cave::landscape75_tests::mountain_profile_is_not_one_straight_diagonal_cut
+
+test result: FAILED. 2 passed; 4 failed; 0 ignored; 0 measured; 695 filtered out; finished in 1.40s
+
+error: test failed, to rerun pass `-p emberfield-sim --lib`

@@ -1,0 +1,6 @@
+{
+  "original": "tests-first.log",
+  "sha256": "936c4c18781b704e4a1d415d65fd9ab7d0c1dae578bc5f17b0d2216d9b796319",
+  "gzip": "tests-first.log.gz",
+  "reason": "Preserve rejected visual-diff assertion without spending snapshot budget on repeated framebuffer byte lists."
+}

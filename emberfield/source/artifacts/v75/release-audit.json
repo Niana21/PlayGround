@@ -1,0 +1,263 @@
+{
+  "version": "0.75.0",
+  "version_code": 76,
+  "status": "PASS",
+  "release_ready": true,
+  "substantive_improvements": [
+    {
+      "id": "competent-host",
+      "title": "Каменный массив вместо пересечения коротких случайных полей пород",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "competent_host_is_the_majority_in_each_province"
+    },
+    {
+      "id": "finite-powder",
+      "title": "Подвижный песок только в конечных осыпях/сценах, не во всём host",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "intact_host_rock_does_not_contain_mobile_sand_everywhere"
+    },
+    {
+      "id": "floor-weathering",
+      "title": "Настоящий ограниченный почвенный покров на верхних опорных гранях",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "floor_cover_does_not_paint_air_roofs_or_real_liquids"
+    },
+    {
+      "id": "province-roofs",
+      "title": "Контекстная геометрия кровли вместо одинаковых сталактитов повсюду",
+      "code": "crates/sim/src/cave_nature.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "rock-ramp",
+      "title": "Различимые спокойные палитры камня/почвы/песка без глубинной радуги грунта",
+      "code": "crates/game/src/cavern.rs",
+      "related_test": "clay_or_humus_does_not_paint_competent_rock_like_soil"
+    },
+    {
+      "id": "material-textures",
+      "title": "Новая тихая слоистая/трещиноватая фактура камня и комковатая почва вместо конфетти",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "geological-contact",
+      "title": "Один связный контакт семейств текстуры вместо случайной смеси2×2",
+      "code": "crates/game/src/cavern_regions56.rs",
+      "related_test": "region_contact_is_one_boundary_not_a_salt_and_pepper_zone"
+    },
+    {
+      "id": "deposit-honesty",
+      "title": "Clay/Humus меняют только Soil и больше не выдают Rock за землю",
+      "code": "crates/game/src/cavern_look57.rs",
+      "related_test": "clay_or_humus_does_not_paint_competent_rock_like_soil"
+    },
+    {
+      "id": "mountain-profile",
+      "title": "Уступчатая физическая гора вместо одной прямой диагонали",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "mountain_profile_is_not_one_straight_diagonal_cut"
+    },
+    {
+      "id": "shared-sky",
+      "title": "Небо и коллизия используют единый профиль/домен поверхности",
+      "code": "crates/game/src/cavern_surface54.rs",
+      "related_test": "sky_uses_the_same_ridge_as_physical_generation"
+    },
+    {
+      "id": "mineable-massif",
+      "title": "Разрушаемая Rock-внутренность горы с тонкой жёсткой внешней оболочкой",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab"
+    },
+    {
+      "id": "forest-subsoil",
+      "title": "Конечная почва переменной мощности над настоящим подслоем Rock",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab"
+    },
+    {
+      "id": "vaulted-mouth",
+      "title": "Объёмный сводчатый вход с сохранённым actor-tube спуска",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "structural-entrance",
+      "title": "Физическая деревянная перемычка в своде и боковая стойка вне прохода",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "roof-aware-growth",
+      "title": "Наружная растительность не размещается под непрозрачной кровлей как освещённая",
+      "code": "crates/sim/src/cave_habitat.rs",
+      "related_test": "underground_shallow_soil_does_not_grow_sunlit_forms_through_a_roof"
+    },
+    {
+      "id": "flora-draw-clip",
+      "title": "Гнущиеся растения/колонии/останки не закрашивают твёрдую породу",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "flora_layer_cannot_overpaint_solids_or_change_the_world"
+    },
+    {
+      "id": "regional-depth",
+      "title": "Разные крупные тёмные задние планы провинций без скрытых объектов/коллизии",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "surface-texture-continuity",
+      "title": "Устранён оставшийся гравийный путь текстуры выше GRID_TOP",
+      "code": "crates/game/src/cavern_pixel.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "landscape-title",
+      "title": "Собственная титульная гора согласована с новой формой; сухая дымка вместо воды",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "sky_uses_the_same_ridge_as_physical_generation"
+    },
+    {
+      "id": "interbed-shortcuts",
+      "title": "Естественные Soil-прослойки больше не уничтожают кандидаты исследовательских перемычек; ресурсы/порошки защищены",
+      "code": "crates/sim/src/cave_seams64.rs",
+      "related_test": "candidate_rejects_liquids_resources_and_unclosed_middle"
+    }
+  ],
+  "baseline_reproduced_fixes": [
+    "cave::landscape75_tests::competent_host_is_the_majority_in_each_province",
+    "cave::landscape75_tests::intact_host_rock_does_not_contain_mobile_sand_everywhere",
+    "cave::landscape75_tests::forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab",
+    "cave::landscape75_tests::mountain_profile_is_not_one_straight_diagonal_cut"
+  ],
+  "tests": 1345,
+  "compiled_input_pins": 324,
+  "actual_linux_captures": 41,
+  "worlds_checked": 66,
+  "graph_actors_goals_unchanged": true,
+  "terrain_fingerprints_changed_intentionally": 66,
+  "generator_version": 14,
+  "main_routes_escaped": 8,
+  "natural_roundtrips": 7,
+  "natural_attempts": 7,
+  "natural_in_original_1500_budget": 4,
+  "previous_natural_roundtrips": 5,
+  "prepared_roundtrips": 30,
+  "prepared_attempts": 38,
+  "prepared_in_original_1500_budget": 16,
+  "all_12_previous_prepared_successes_preserved_in_original_budget": true,
+  "pilot_budget_change": "First1500ticks original; next1500nearest-cell policy, no gameplay reset/resource changes. Extended ratios not a like-for-like performance claim.",
+  "wand_decks": 4096,
+  "wand_oracle_states": 1978368,
+  "paired_cpu_summary": [
+    {
+      "scene": "idle71",
+      "baseline74_p50_ms": 0.524843,
+      "candidate75_p50_ms": 0.524338,
+      "candidate75_p95_ms": 0.789985,
+      "delta_ms": -0.0005049999999999777
+    },
+    {
+      "scene": "combat71",
+      "baseline74_p50_ms": 0.523601,
+      "candidate75_p50_ms": 0.531174,
+      "candidate75_p95_ms": 0.732711,
+      "delta_ms": 0.007573000000000052
+    },
+    {
+      "scene": "crowd71",
+      "baseline74_p50_ms": 0.612243,
+      "candidate75_p50_ms": 0.642436,
+      "candidate75_p95_ms": 0.857427,
+      "delta_ms": 0.030193000000000025
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline74_p50_ms": 0.648839,
+      "candidate75_p50_ms": 0.646039,
+      "candidate75_p95_ms": 0.828418,
+      "delta_ms": -0.0028000000000000247
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline74_p50_ms": 1.006363,
+      "candidate75_p50_ms": 1.003368,
+      "candidate75_p95_ms": 1.235407,
+      "delta_ms": -0.002994999999999859
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline74_p50_ms": 0.552844,
+      "candidate75_p50_ms": 0.559917,
+      "candidate75_p95_ms": 0.745258,
+      "delta_ms": 0.007072999999999996
+    }
+  ],
+  "paired_raster_summary": [
+    {
+      "scene": 0,
+      "baseline74_p50_ms": 5.2737,
+      "candidate75_p50_ms": 6.8354,
+      "candidate75_p95_ms": 9.7177
+    },
+    {
+      "scene": 1,
+      "baseline74_p50_ms": 10.3359,
+      "candidate75_p50_ms": 10.1286,
+      "candidate75_p95_ms": 14.0127
+    },
+    {
+      "scene": 2,
+      "baseline74_p50_ms": 5.9988,
+      "candidate75_p50_ms": 6.0811,
+      "candidate75_p95_ms": 8.6841
+    },
+    {
+      "scene": 3,
+      "baseline74_p50_ms": 4.2406,
+      "candidate75_p50_ms": 4.4888,
+      "candidate75_p95_ms": 6.5691
+    },
+    {
+      "scene": 4,
+      "baseline74_p50_ms": 4.9096,
+      "candidate75_p50_ms": 6.0407,
+      "candidate75_p95_ms": 8.141
+    }
+  ],
+  "apk_sha256": "8b6c96d7e9eee86770ef00b357c4f8eaacb78dab2c7bb96bd3ddad012f96c210",
+  "physical_android_tested": false,
+  "minimum_120fps_verified": false,
+  "exact_noita_parity": false,
+  "download_problem_resolved": false,
+  "limits": [
+    "Собственная адаптация, не закрытый движок Noita и не импорт оригинальных ассетов",
+    "Gen14 меняет terrain-fingerprints; граф96узлов и цели сохранены",
+    "Неподвижная Soil и локальное обрушение не повторяют вязкость/прилипание Noita",
+    "Гора ограниченного мира без открытой вершины/тележки/бесконечного overworld",
+    "Нет новой полной системы анимаций/спрайтов/событий; сохранённые механики не посчитаны новыми",
+    "CPU Linux не FPS телефона; физическая Android-проверка не выполнялась",
+    "Сбой скачивания предыдущих версий не считается устранённым без подтверждения пользователя"
+  ],
+  "evidence_hashes": {
+    "artifacts/v75/release-build-android.log": "1f0e315ba6411712c7bfcf298dd2e68c575d67e8f904c23f6258e1792ffeb7d5",
+    "artifacts/v75/release-build-desktop.log": "6c8907b4469f0f0bb8745231728366486f23c106e1419cbc64c397a597d0aea0",
+    "artifacts/v75/release-clippy-audit42.log": "3b7a11194632f574c2a77ccc3007452c45685330de54da526739062ae661e395",
+    "artifacts/v75/release-clippy.log": "481918ebf1c557e29e3dce709e7787c2ed84ed9abeab94b08704f7b47515c5da",
+    "artifacts/v75/release-combat-material-audit.log": "4dfc919479f9205c0d1052caf750c24041b9c6a62c7fc6390d4c54bd75600977",
+    "artifacts/v75/release-depth-routes.log": "5e45a4d930f3ec2afe895555ee8425638bf2295447a0914864478055df6fcf45",
+    "artifacts/v75/release-flask-audit.log": "f9b3e917df511f219c42d49be30ef321d13d3545fb72fb0528aa679ff19159d4",
+    "artifacts/v75/release-fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/v75/release-generation-audit.log": "94bdcf061bbba898b84418cbba3c93c6d92b0ae4fa44373c51eb49f726b81f0b",
+    "artifacts/v75/release-light-cpu.log": "7380798875ad32bf46a898bec2140ea5bd229af32cbf52267b13cd10003a3aa7",
+    "artifacts/v75/release-light-sequence.log": "4401880773a9f50cefb7595d53c2f43671e00ccd7de8b0f126df557d74bc9155",
+    "artifacts/v75/release-natural-exploration.log": "b414668e637806838fcce7a8fdd49b7c051655e1a4bf28f71e6d868339c56496",
+    "artifacts/v75/release-reach-routes.log": "cc7586ed68ae109bbb317e7ffc4f2257b6a1450e39ca6cd9717768fdab28c671",
+    "artifacts/v75/release-routes-safe.log": "6c8be66fd4d8ac15942b2989372dbfefa64fe35e08bc9ed6893a3868f9022a20",
+    "artifacts/v75/release-routes.log": "7994535bc75679bc127e065f8c2f355e2581c8b672ad20f1f23e6ab966407ecd",
+    "artifacts/v75/release-seam-roundtrips.log": "0ad24384155e3dc36ffc0901725566216a9dbe3af667ea847632e5550e8f4343",
+    "artifacts/v75/release-tests-all.log": "a4a9e0d476a04baec857712c5403901416e08e088b7e8e7497c152b9a2f211c0",
+    "artifacts/v75/release-wand-audit.log": "5329f1795e77b5ad6824da8a0789a40b5e0b28db16c0e32da8fe54d031c4f250"
+  }
+}

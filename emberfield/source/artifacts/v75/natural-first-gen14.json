@@ -1,0 +1,269 @@
+{
+  "all_attempts": [
+    {
+      "approach_hp": 84.0,
+      "approach_tick": 4036,
+      "end_hp": 96.0,
+      "index": 1,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Oil",
+      "roundtrip": {
+        "away": [
+          1038.0,
+          1379.0
+        ],
+        "away_landed_and_recharged_tick": 78,
+        "end_fuel": 98.6666259765625,
+        "end_hp": 96.0,
+        "end_phase": 5,
+        "end_position": [
+          986.0008544921875,
+          1393.9044189453125
+        ],
+        "grounded_firing_ticks": 1,
+        "home": [
+          986.0,
+          1393.0
+        ],
+        "home_landed_and_recharged_tick": 120,
+        "open_tick": 40,
+        "passed": true,
+        "province": "Oil",
+        "seam": [
+          1006,
+          1376,
+          24
+        ],
+        "seed": 0,
+        "start_right": false,
+        "ticks": 120
+      },
+      "seed": 0,
+      "start_right": false,
+      "ticks": 4156
+    },
+    {
+      "approach_hp": 44.0,
+      "approach_tick": 4447,
+      "end_hp": 44.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Basalt",
+      "roundtrip": {
+        "away": [
+          210.0,
+          1359.0
+        ],
+        "away_landed_and_recharged_tick": 837,
+        "end_fuel": 97.33323669433594,
+        "end_hp": 44.0,
+        "end_phase": 5,
+        "end_position": [
+          130.0,
+          1367.855712890625
+        ],
+        "grounded_firing_ticks": 5,
+        "home": [
+          130.0,
+          1367.0
+        ],
+        "home_landed_and_recharged_tick": 1069,
+        "open_tick": 640,
+        "passed": true,
+        "province": "Basalt",
+        "seam": [
+          150,
+          1332,
+          32
+        ],
+        "seed": 2,
+        "start_right": false,
+        "ticks": 1069
+      },
+      "seed": 2,
+      "start_right": false,
+      "ticks": 5516
+    },
+    {
+      "approach_hp": 84.0,
+      "approach_tick": 5792,
+      "end_hp": 84.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": false,
+      "province": "Basalt",
+      "roundtrip": {
+        "away": [
+          438.0,
+          1350.0
+        ],
+        "away_landed_and_recharged_tick": null,
+        "end_fuel": 45.33329772949219,
+        "end_hp": 84.0,
+        "end_phase": 1,
+        "end_position": [
+          498.00006103515625,
+          1357.996826171875
+        ],
+        "grounded_firing_ticks": 10,
+        "home": [
+          498.0,
+          1357.0
+        ],
+        "home_landed_and_recharged_tick": null,
+        "open_tick": null,
+        "passed": false,
+        "province": "Basalt",
+        "seam": [
+          446,
+          1332,
+          28
+        ],
+        "seed": 42,
+        "start_right": true,
+        "ticks": 1500
+      },
+      "seed": 42,
+      "start_right": true,
+      "ticks": 7292
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 887,
+      "end_hp": 100.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": false,
+      "province": "Timber",
+      "roundtrip": {
+        "away": [
+          590.0,
+          391.0
+        ],
+        "away_landed_and_recharged_tick": null,
+        "end_fuel": 86.66664123535156,
+        "end_hp": 100.0,
+        "end_phase": 1,
+        "end_position": [
+          551.0054931640625,
+          383.5599670410156
+        ],
+        "grounded_firing_ticks": 11,
+        "home": [
+          530.0,
+          388.0
+        ],
+        "home_landed_and_recharged_tick": null,
+        "open_tick": null,
+        "passed": false,
+        "province": "Timber",
+        "seam": [
+          558,
+          384,
+          24
+        ],
+        "seed": 778,
+        "start_right": false,
+        "ticks": 1500
+      },
+      "seed": 778,
+      "start_right": false,
+      "ticks": 2387
+    },
+    {
+      "approach_hp": 85.0,
+      "approach_tick": 3592,
+      "end_hp": 85.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": true,
+      "province": "Basalt",
+      "roundtrip": {
+        "away": [
+          86.0,
+          1281.0
+        ],
+        "away_landed_and_recharged_tick": 1284,
+        "end_fuel": 98.66661834716797,
+        "end_hp": 85.0,
+        "end_phase": 5,
+        "end_position": [
+          25.994020462036133,
+          1289.9908447265625
+        ],
+        "grounded_firing_ticks": 9,
+        "home": [
+          26.0,
+          1289.0
+        ],
+        "home_landed_and_recharged_tick": 1329,
+        "open_tick": 1233,
+        "passed": true,
+        "province": "Basalt",
+        "seam": [
+          50,
+          1276,
+          28
+        ],
+        "seed": 123456,
+        "start_right": false,
+        "ticks": 1329
+      },
+      "seed": 123456,
+      "start_right": false,
+      "ticks": 4921
+    },
+    {
+      "approach_hp": 100.0,
+      "approach_tick": 1157,
+      "end_hp": 76.0,
+      "index": 0,
+      "natural_arrival": true,
+      "passed": false,
+      "province": "Shale",
+      "roundtrip": {
+        "away": [
+          490.0,
+          502.0
+        ],
+        "away_landed_and_recharged_tick": null,
+        "end_fuel": 23.99995994567871,
+        "end_hp": 76.0,
+        "end_phase": 2,
+        "end_position": [
+          469.5998229980469,
+          521.8483276367188
+        ],
+        "grounded_firing_ticks": 8,
+        "home": [
+          438.0,
+          508.0
+        ],
+        "home_landed_and_recharged_tick": null,
+        "open_tick": 1125,
+        "passed": false,
+        "province": "Shale",
+        "seam": [
+          446,
+          488,
+          32
+        ],
+        "seed": 4294967295,
+        "start_right": false,
+        "ticks": 1500
+      },
+      "seed": 4294967295,
+      "start_right": false,
+      "ticks": 2657
+    }
+  ],
+  "controls_only_no_teleport_heal_terrain_or_stat_edits": true,
+  "limits": "Selected omniscient graph/local-search pilot,not human discoverability or all routes. Uses actual combat and stock resources. Failed attempts retained. Not Android/FPS.",
+  "natural_surface_spawn_and_live_enemies_flora": true,
+  "physical_android_tested": false,
+  "status": "PASS",
+  "successful_natural_roundtrips": 3,
+  "version": "0.75.0"
+}

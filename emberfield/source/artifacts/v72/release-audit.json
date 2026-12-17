@@ -1,0 +1,222 @@
+{
+  "version": "0.72.0",
+  "version_code": 73,
+  "status": "PASS",
+  "release_ready": true,
+  "substantive_improvements": [
+    {
+      "id": 1,
+      "title": "Мокрое покрытие и расход влаги огнём",
+      "regression_test": "low_wet_still_protects_and_fire_spends_it"
+    },
+    {
+      "id": 2,
+      "title": "Тушение полным погружением, включая масло",
+      "regression_test": "real_oil_immersion_extinguishes_hero_without_water"
+    },
+    {
+      "id": 3,
+      "title": "Масляная инерция движения",
+      "regression_test": "oil_changes_ground_braking_without_changing_collision_box"
+    },
+    {
+      "id": 4,
+      "title": "Ускорение при горении",
+      "regression_test": "burning_increases_commanded_walk_speed"
+    },
+    {
+      "id": 5,
+      "title": "Углы стен опасного/физического полёта с сохранением точечной Искры",
+      "regression_test": "hostile_projectile_cannot_cross_a_touching_terrain_corner"
+    },
+    {
+      "id": 6,
+      "title": "Бур для мягкой породы",
+      "regression_test": "digging_removes_only_soft_real_terrain"
+    },
+    {
+      "id": 7,
+      "title": "Ограниченный отскок",
+      "regression_test": "ricochet_survives_a_wall_but_eventually_expires"
+    },
+    {
+      "id": 8,
+      "title": "Изменяемое время жизни и фитиль",
+      "regression_test": "lifetime_changes_bomb_fuse_not_damage"
+    },
+    {
+      "id": 9,
+      "title": "Баллистическая тяжесть",
+      "regression_test": "gravity_has_a_terminal_speed"
+    },
+    {
+      "id": 10,
+      "title": "Локальное наведение без поиска через стены",
+      "regression_test": "homing_does_not_discover_a_target_behind_a_wall"
+    },
+    {
+      "id": 11,
+      "title": "Физическая отдача каста и гаситель",
+      "regression_test": "real_cast_kicks_hero_once_in_opposite_direction"
+    },
+    {
+      "id": 12,
+      "title": "Смешанный конечный сосуд",
+      "regression_test": "mixed_vessel_alternates_components_without_mass_or_energy_loss"
+    },
+    {
+      "id": 13,
+      "title": "Перестановка физических карт",
+      "regression_test": "slot_swap_preserves_cards_mana_and_pending_timers"
+    },
+    {
+      "id": 14,
+      "title": "Пустые слоты и пустой жезл",
+      "regression_test": "wholly_empty_wand_cannot_spawn_a_default_spark"
+    },
+    {
+      "id": 15,
+      "title": "Отрицательная стоимость по порядку чтения",
+      "regression_test": "mana_gain_is_ordered_and_not_a_retroactive_coupon"
+    },
+    {
+      "id": 16,
+      "title": "Пробой ряда с учётом уже поражённых целей",
+      "regression_test": "enemy_removal_does_not_reenable_an_old_piercing_hit"
+    }
+  ],
+  "tests": 1272,
+  "new_tests": 53,
+  "compiled_input_pins": 309,
+  "changed_existing_inputs": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "android/app/build.gradle",
+    "android/app/src/main/AndroidManifest.xml",
+    "assets/i18n/en.json",
+    "assets/i18n/ru.json",
+    "crates/game/src/cavern.rs",
+    "crates/game/src/cavern_hud63.rs",
+    "crates/game/src/cavern_light71_tests.rs",
+    "crates/game/src/cavern_lighting67.rs",
+    "crates/game/src/cavern_shadow68_tests.rs",
+    "crates/game/src/cavern_shadow69_tests.rs",
+    "crates/game/src/cavern_view66.rs",
+    "crates/game/src/cavern_visibility67_tests.rs",
+    "crates/game/src/cavern_wand_ui.rs",
+    "crates/sim/examples/wand_audit62.rs",
+    "crates/sim/src/cave.rs",
+    "crates/sim/src/cave_combat_material_tests.rs",
+    "crates/sim/src/cave_combat_materials.rs",
+    "crates/sim/src/cave_creatures.rs",
+    "crates/sim/src/cave_ecology.rs",
+    "crates/sim/src/cave_flask.rs",
+    "crates/sim/src/cave_flask_tests.rs",
+    "crates/sim/src/cave_flora_tests.rs",
+    "crates/sim/src/cave_projectile71_tests.rs",
+    "crates/sim/src/cave_tempo_tests.rs",
+    "crates/sim/src/cave_wand.rs",
+    "crates/sim/src/cave_wand62_oracle.rs",
+    "crates/sim/src/cave_wand62_tests.rs",
+    "crates/sim/src/cave_wand_tests.rs"
+  ],
+  "added_inputs": [
+    "crates/sim/examples/sim_bench72.rs",
+    "crates/sim/src/cave_spells72.rs",
+    "crates/sim/src/cave_spells72_tests.rs"
+  ],
+  "generation_exact_worlds": 66,
+  "main_routes_escaped": 8,
+  "natural_roundtrips": 4,
+  "natural_attempts": 7,
+  "preserved_prior_natural_successes": true,
+  "prepared_roundtrips": 12,
+  "prepared_attempts": 26,
+  "reviewed_png": 27,
+  "direct_raster_frames": 16,
+  "natural_client_frames": 6,
+  "prepared_workshop_frames": 5,
+  "material70_terrain_and_vision_preserved": true,
+  "sparse_fire71_preserved": true,
+  "hostile_contact71_preserved": true,
+  "shot_cap": 160,
+  "light_source_cap": 16,
+  "owned_shadow_buffer_bytes": 1801741,
+  "added_shadow_buffer_bytes": 0,
+  "cpu_summary": [
+    {
+      "scene": "idle71",
+      "baseline_p50_ms": 0.52542,
+      "candidate_p50_ms": 0.571137,
+      "candidate_p95_ms": 0.755415,
+      "delta_ms": 0.045717
+    },
+    {
+      "scene": "combat71",
+      "baseline_p50_ms": 0.529355,
+      "candidate_p50_ms": 0.565109,
+      "candidate_p95_ms": 0.76434,
+      "delta_ms": 0.035754
+    },
+    {
+      "scene": "crowd71",
+      "baseline_p50_ms": 0.613333,
+      "candidate_p50_ms": 0.64844,
+      "candidate_p95_ms": 0.847581,
+      "delta_ms": 0.035107
+    }
+  ],
+  "cpu_new_workloads": [
+    {
+      "scene": "dig72",
+      "p50_ms": 0.569764,
+      "p95_ms": 1.01775,
+      "peak_shots": 6
+    },
+    {
+      "scene": "homing72",
+      "p50_ms": 0.706262,
+      "p95_ms": 0.994984,
+      "peak_shots": 1
+    },
+    {
+      "scene": "bounce72",
+      "p50_ms": 0.581904,
+      "p95_ms": 0.844462,
+      "peak_shots": 24
+    },
+    {
+      "scene": "stress-dig72",
+      "p50_ms": 0.676013,
+      "p95_ms": 0.869498,
+      "peak_shots": 160
+    },
+    {
+      "scene": "stress-homing72",
+      "p50_ms": 1.01345,
+      "p95_ms": 1.24746,
+      "peak_shots": 160
+    },
+    {
+      "scene": "stress-bounce72",
+      "p50_ms": 0.606532,
+      "p95_ms": 0.795236,
+      "peak_shots": 160
+    }
+  ],
+  "apk_sha256": "88631274961e5005de20fe75b665f9b384f3c86d72174697273086018ee7abf5",
+  "physical_android_tested": false,
+  "minimum_120fps_verified": false,
+  "exact_noita_parity": false,
+  "limits": [
+    "Original3slot/16options;15active runes plus Empty;no triggers/shuffle/payload/4wands/Noita spell economy",
+    "Dig only soft Soil/Sand/Wood;our shape/durability,not exact DiggingBolt",
+    "Pierce-row max3different enemies,one hit each,no terrain/friendlyfire;not Noita PiercingShot",
+    "Wet/oil timings and fire damage remain original balance;not exact2%maxHP/s",
+    "Homing fixed8nearest candidate list/local56radius/LOS;no global target or wall reveal",
+    "Finite192cell mixed vessel,alternating components;no thrown glass or unsupported alchemy",
+    "CPU full prepared step excludes GPU/render/physicalAndroid/FPS;no universal acceleration claim",
+    "Prepared UI/raster scenes are not natural exploration/phone playtests;natural pilot limited to selected routes",
+    "Development/debug ARM64/Vulkan1.1 Android8+;no phone install/update/lifecycle/thermal/PSS or touch evidence;no disk run save"
+  ]
+}

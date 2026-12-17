@@ -1,0 +1,41 @@
+   Compiling emberfield-sim v0.75.0 (/home/user/emberfield/crates/sim)
+    Finished `release` profile [optimized] target(s) in 5.36s
+     Running `/var/tmp/ember-v33-target/release/examples/seam_route65 artifacts/v75/release-seam-roundtrips.json`
+seed0 Karst rightfalse passtrue phase5 openSome(1649) awaySome(1735) posV2 { x: 258.0, y: 875.9335 } hp100 fuel98.66658
+seed0 Karst righttrue passfalse phase1 openNone awayNone posV2 { x: 321.0, y: 839.76166 } hp100 fuel26.666628
+seed0 Basalt rightfalse passtrue phase5 openSome(770) awaySome(830) posV2 { x: 366.00073, y: 1258.8888 } hp100 fuel98.66664
+seed0 Basalt righttrue passtrue phase5 openSome(1548) awaySome(1597) posV2 { x: 433.99942, y: 1255.9889 } hp100 fuel98.66657
+seed0 Oil rightfalse passtrue phase5 openSome(63) awaySome(107) posV2 { x: 986.00085, y: 1393.964 } hp100 fuel98.666626
+seed0 Oil righttrue passfalse phase1 openNone awayNone posV2 { x: 1037.0, y: 1375.744 } hp100 fuel62.666603
+seed1 Oil rightfalse passtrue phase5 openSome(325) awaySome(412) posV2 { x: 550.0, y: 1411.8743 } hp100 fuel98.66649
+seed1 Oil righttrue passtrue phase5 openSome(370) awaySome(425) posV2 { x: 606.0, y: 1402.9819 } hp100 fuel98.66651
+seed2 Basalt rightfalse passtrue phase5 openSome(496) awaySome(691) posV2 { x: 130.0, y: 1367.937 } hp100 fuel97.333244
+seed2 Basalt righttrue passtrue phase5 openSome(498) awaySome(579) posV2 { x: 210.0, y: 1359.9791 } hp100 fuel98.66652
+seed2 Oil rightfalse passtrue phase5 openSome(663) awaySome(740) posV2 { x: 838.0, y: 1410.8947 } hp100 fuel98.66648
+seed2 Oil righttrue passtrue phase5 openSome(1511) awaySome(1816) posV2 { x: 918.0, y: 1400.8575 } hp100 fuel98.66661
+seed41 Shale rightfalse passtrue phase5 openSome(1540) awaySome(1576) posV2 { x: 390.04788, y: 387.98193 } hp100 fuel97.33318
+seed41 Shale righttrue passtrue phase5 openSome(1574) awaySome(1626) posV2 { x: 445.9998, y: 385.99683 } hp100 fuel98.66655
+seed41 Oil rightfalse passtrue phase5 openSome(1846) awaySome(1914) posV2 { x: 418.0, y: 1449.9996 } hp100 fuel97.33317
+seed41 Oil righttrue passtrue phase5 openSome(1645) awaySome(1703) posV2 { x: 470.0, y: 1469.9691 } hp100 fuel97.33325
+seed42 Timber rightfalse passtrue phase5 openSome(1129) awaySome(1195) posV2 { x: 566.0, y: 404.9626 } hp100 fuel98.66659
+seed42 Timber righttrue passtrue phase5 openSome(498) awaySome(681) posV2 { x: 646.0, y: 407.90756 } hp100 fuel97.333176
+seed42 Shale rightfalse passfalse phase1 openNone awayNone posV2 { x: 999.0, y: 627.76654 } hp100 fuel37.333294
+seed42 Shale righttrue passtrue phase5 openSome(504) awaySome(571) posV2 { x: 1058.0, y: 656.9463 } hp100 fuel98.66659
+seed42 Basalt rightfalse passtrue phase5 openSome(1579) awaySome(1717) posV2 { x: 438.0, y: 1350.993 } hp100 fuel98.66665
+seed42 Basalt righttrue passtrue phase5 openSome(1860) awaySome(2016) posV2 { x: 497.99997, y: 1357.8442 } hp100 fuel98.66665
+seed42 Oil rightfalse passtrue phase5 openSome(1265) awaySome(1327) posV2 { x: 1050.0, y: 1450.9886 } hp100 fuel97.333244
+seed42 Oil righttrue passtrue phase5 openSome(1617) awaySome(1738) posV2 { x: 1110.0, y: 1453.9602 } hp100 fuel97.33316
+seed778 Timber rightfalse passtrue phase5 openSome(1510) awaySome(1687) posV2 { x: 529.9999, y: 388.98312 } hp100 fuel97.33324
+seed778 Timber righttrue passtrue phase5 openSome(1547) awaySome(1731) posV2 { x: 590.00006, y: 391.93927 } hp100 fuel98.666595
+seed778 Karst rightfalse passtrue phase5 openSome(324) awaySome(496) posV2 { x: 242.00092, y: 1065.9762 } hp100 fuel97.33329
+seed778 Karst righttrue passtrue phase5 openSome(1582) awaySome(1715) posV2 { x: 305.99942, y: 1067.9169 } hp100 fuel97.333305
+seed123456 Mycelium rightfalse passtrue phase5 openSome(725) awaySome(792) posV2 { x: 898.0, y: 1105.8636 } hp100 fuel97.33326
+seed123456 Mycelium righttrue passtrue phase5 openSome(809) awaySome(1003) posV2 { x: 966.0, y: 1104.9954 } hp100 fuel98.66649
+seed123456 Basalt rightfalse passtrue phase5 openSome(1085) awaySome(1135) posV2 { x: 25.99402, y: 1289.9855 } hp100 fuel98.66662
+seed123456 Basalt righttrue passfalse phase1 openNone awayNone posV2 { x: 85.00015, y: 1275.0713 } hp100 fuel90.66665
+seed123456 Oil rightfalse passtrue phase5 openSome(1754) awaySome(1817) posV2 { x: 858.0, y: 1602.8419 } hp100 fuel98.66653
+seed123456 Oil righttrue passfalse phase1 openNone awayNone posV2 { x: 901.0, y: 1579.8378 } hp100 fuel75.999954
+seed4294967295 Shale rightfalse passfalse phase2 openSome(1258) awayNone posV2 { x: 467.69037, y: 648.9776 } hp100 fuel85.33329
+seed4294967295 Shale righttrue passfalse phase2 openSome(1618) awayNone posV2 { x: 466.48636, y: 649.92346 } hp100 fuel63.999973
+seed4294967295 Oil rightfalse passtrue phase5 openSome(523) awaySome(568) posV2 { x: 262.00092, y: 1502.8064 } hp100 fuel97.33319
+seed4294967295 Oil righttrue passfalse phase4 openSome(1540) awaySome(1586) posV2 { x: 261.99954, y: 1485.0216 } hp100 fuel62.666603

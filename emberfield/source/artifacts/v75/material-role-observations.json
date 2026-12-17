@@ -1,0 +1,230 @@
+{
+  "source": "Pinned data/materials.xml; declarations do not recover native cell solver; inheritance must be resolved per field",
+  "materials": [
+    {
+      "name": "rock_static",
+      "tag": "CellData",
+      "attributes": {
+        "name": "rock_static",
+        "ui_name": "$mat_rock_static",
+        "tags": "[static],[corrodible],[meltable_to_lava],[alchemy],[solid],[earth]",
+        "burnable": "0",
+        "density": "10",
+        "cell_type": "liquid",
+        "wang_color": "ff353923",
+        "liquid_gravity": "1.2",
+        "liquid_sand": "1",
+        "liquid_static": "1",
+        "solid_static_type": "1",
+        "durability": "10",
+        "on_fire": "0",
+        "hp": "100000",
+        "platform_type": "1",
+        "audio_physics_material_event": "rock",
+        "audio_physics_material_wall": "rock",
+        "audio_physics_material_solid": "rock",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/rock.png",
+          "color": "ff313b36",
+          "pixel_all_around": "ff313b36"
+        }
+      ]
+    },
+    {
+      "name": "rock_hard",
+      "tag": "CellDataChild",
+      "attributes": {
+        "_parent": "rock_static",
+        "_inherit_reactions": "1",
+        "tags": "[static],[alchemy],[solid],[earth]",
+        "name": "rock_hard",
+        "ui_name": "$mat_rock_hard",
+        "wang_color": "ff003344",
+        "hp": "200000",
+        "audio_physics_material_event": "rock",
+        "audio_physics_material_wall": "rock",
+        "audio_physics_material_solid": "rock",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/rock_hard.png",
+          "color": "ff003344"
+        }
+      ]
+    },
+    {
+      "name": "soil",
+      "tag": "CellData",
+      "attributes": {
+        "name": "soil",
+        "ui_name": "$mat_soil",
+        "tags": "[sand_ground],[corrodible],[grows_grass],[meltable_to_lava],[alchemy],[solid]",
+        "burnable": "0",
+        "density": "6",
+        "cell_type": "liquid",
+        "wang_color": "ff36311e",
+        "generates_smoke": "0",
+        "liquid_gravity": "0.5",
+        "liquid_sand": "1",
+        "liquid_viscosity": "75",
+        "liquid_sticks_to_ceiling": "50",
+        "on_fire": "0",
+        "requires_oxygen": "1",
+        "temperature_of_fire": "10",
+        "hp": "2000",
+        "durability": "10",
+        "audio_physics_material_event": "gravel",
+        "audio_physics_material_wall": "gravel",
+        "audio_physics_material_solid": "rock",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/soil.png",
+          "color": "ff36311e"
+        }
+      ]
+    },
+    {
+      "name": "sand",
+      "tag": "CellData",
+      "attributes": {
+        "name": "sand",
+        "ui_name": "$mat_sand",
+        "tags": "[sand_ground],[corrodible],[meltable_to_lava_fast],[alchemy],[chaotic_transmutation]",
+        "burnable": "0",
+        "density": "6",
+        "cell_type": "liquid",
+        "wang_color": "ffebcd00",
+        "generates_smoke": "0",
+        "liquid_gravity": "0.9",
+        "liquid_sand": "1",
+        "on_fire": "0",
+        "requires_oxygen": "1",
+        "temperature_of_fire": "10",
+        "hp": "800",
+        "audio_physics_material_event": "sand",
+        "audio_physics_material_wall": "sand",
+        "audio_physics_material_solid": "sand",
+        "durability": "4",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/sand.png",
+          "color": "ffb89e57"
+        }
+      ]
+    },
+    {
+      "name": "sand_static",
+      "tag": "CellData",
+      "attributes": {
+        "name": "sand_static",
+        "ui_name": "$mat_sand_static",
+        "tags": "[static],[corrodible],[alchemy],[solid],[earth]",
+        "burnable": "0",
+        "density": "10",
+        "cell_type": "liquid",
+        "wang_color": "ff524f2d",
+        "durability": "10",
+        "generates_smoke": "0",
+        "liquid_gravity": "1.2",
+        "liquid_sand": "1",
+        "liquid_static": "1",
+        "on_fire": "0",
+        "requires_oxygen": "1",
+        "temperature_of_fire": "10",
+        "hp": "19000",
+        "platform_type": "1",
+        "audio_physics_material_event": "gravel",
+        "audio_physics_material_wall": "gravel",
+        "audio_physics_material_solid": "rock",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/earth.png",
+          "color": "ff524f2d"
+        }
+      ]
+    },
+    {
+      "name": "coal",
+      "tag": "CellData",
+      "attributes": {
+        "name": "coal",
+        "ui_name": "$mat_coal",
+        "tags": "[sand_other],[corrodible],[burnable],[alchemy],[chaotic_transmutation]",
+        "burnable": "1",
+        "density": "6",
+        "cell_type": "liquid",
+        "wang_color": "ff505052",
+        "generates_smoke": "0",
+        "liquid_gravity": "2",
+        "liquid_sand": "1",
+        "on_fire": "0",
+        "requires_oxygen": "1",
+        "temperature_of_fire": "95",
+        "autoignition_temperature": "94",
+        "hp": "1000",
+        "durability": "8",
+        "fire_hp": "1000",
+        "audio_physics_material_event": "sand",
+        "audio_physics_material_wall": "sand",
+        "audio_physics_material_solid": "sand",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/coal.png",
+          "color": "ff505050"
+        }
+      ]
+    },
+    {
+      "name": "wood_static",
+      "tag": "CellData",
+      "attributes": {
+        "name": "wood_static",
+        "ui_name": "$mat_wood_static",
+        "tags": "[corrodible],[burnable],[alchemy],[solid],[earth]",
+        "burnable": "1",
+        "density": "11",
+        "cell_type": "liquid",
+        "wang_color": "ff413F24",
+        "generates_smoke": "0",
+        "liquid_gravity": "0.5",
+        "liquid_sand": "1",
+        "liquid_static": "1",
+        "on_fire": "0",
+        "fire_hp": "600",
+        "requires_oxygen": "1",
+        "temperature_of_fire": "90",
+        "autoignition_temperature": "85",
+        "solid_friction": "0.9",
+        "hp": "2000",
+        "durability": "10",
+        "wang_noise_percent": "0.01",
+        "wang_curvature": "0.25",
+        "supports_collapsible_structures": "1",
+        "platform_type": "1",
+        "audio_physics_material_wall": "woodwall",
+        "audio_physics_material_solid": "wood",
+        "audio_materialbreakaudio_type": "WOOD",
+        "show_in_creative_mode": "1"
+      },
+      "graphics": [
+        {
+          "texture_file": "data/materials_gfx/wood.png",
+          "color": "ff413F24",
+          "pixel_all_around": "ff5d5a33"
+        }
+      ]
+    }
+  ]
+}

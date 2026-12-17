@@ -1,0 +1,68 @@
+   Compiling emberfield-sim v0.72.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 4.09s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-99c4eea01060f3e0)
+
+running 7 tests
+test cave::regression73_tests::bug73_contact_rejects_nonfinite_positions ... ok
+test cave::regression73_tests::bug73_damage_must_not_heal_or_accept_nonfinite ... FAILED
+test cave::regression73_tests::bug73_exit_must_not_activate_through_wall ... FAILED
+test cave::regression73_tests::bug73_purchase_updates_active_mirrors_immediately ... FAILED
+test cave::regression73_tests::bug73_rest_must_not_reach_through_wall ... FAILED
+test cave::regression73_tests::bug73_rest_refreshes_mana_mirror_in_same_tick ... FAILED
+test cave::regression73_tests::bug73_swimming_must_not_burn_flight_fuel ... FAILED
+
+failures:
+
+---- cave::regression73_tests::bug73_damage_must_not_heal_or_accept_nonfinite stdout ----
+
+thread 'cave::regression73_tests::bug73_damage_must_not_heal_or_accept_nonfinite' panicked at crates/sim/src/cave_regression73_tests.rs:14:47:
+assertion `left == right` failed
+  left: 62.0
+ right: 50.0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- cave::regression73_tests::bug73_exit_must_not_activate_through_wall stdout ----
+
+thread 'cave::regression73_tests::bug73_exit_must_not_activate_through_wall' panicked at crates/sim/src/cave_regression73_tests.rs:37:75:
+assertion `left == right` failed
+  left: Escaped
+ right: Playing
+
+---- cave::regression73_tests::bug73_purchase_updates_active_mirrors_immediately stdout ----
+
+thread 'cave::regression73_tests::bug73_purchase_updates_active_mirrors_immediately' panicked at crates/sim/src/cave_regression73_tests.rs:21:33:
+assertion `left == right` failed
+  left: 1.0
+ right: 181.0
+
+---- cave::regression73_tests::bug73_rest_must_not_reach_through_wall stdout ----
+
+thread 'cave::regression73_tests::bug73_rest_must_not_reach_through_wall' panicked at crates/sim/src/cave_regression73_tests.rs:32:33:
+assertion failed: !g.world.rested[0]
+
+---- cave::regression73_tests::bug73_rest_refreshes_mana_mirror_in_same_tick stdout ----
+
+thread 'cave::regression73_tests::bug73_rest_refreshes_mana_mirror_in_same_tick' panicked at crates/sim/src/cave_regression73_tests.rs:46:60:
+assertion `left == right` failed
+  left: 1.8000001
+ right: 100.0
+
+---- cave::regression73_tests::bug73_swimming_must_not_burn_flight_fuel stdout ----
+
+thread 'cave::regression73_tests::bug73_swimming_must_not_burn_flight_fuel' panicked at crates/sim/src/cave_regression73_tests.rs:26:56:
+assertion `left == right` failed
+  left: 48.666668
+ right: 50.0
+
+
+failures:
+    cave::regression73_tests::bug73_damage_must_not_heal_or_accept_nonfinite
+    cave::regression73_tests::bug73_exit_must_not_activate_through_wall
+    cave::regression73_tests::bug73_purchase_updates_active_mirrors_immediately
+    cave::regression73_tests::bug73_rest_must_not_reach_through_wall
+    cave::regression73_tests::bug73_rest_refreshes_mana_mirror_in_same_tick
+    cave::regression73_tests::bug73_swimming_must_not_burn_flight_fuel
+
+test result: FAILED. 1 passed; 6 failed; 0 ignored; 0 measured; 647 filtered out; finished in 1.03s
+
+error: test failed, to rerun pass `-p emberfield-sim --lib`

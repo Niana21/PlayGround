@@ -1,0 +1,443 @@
+{
+  "status": "PASS_SOURCE_STRUCTURE_ONLY",
+  "checked_date": "2026-12-07",
+  "source_file_hashes": 61,
+  "source_structure_checks": 45,
+  "unchanged_production_pins": null,
+  "checks": [
+    {
+      "id": "source-sha256:data/biome/_biomes_all.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/coalmine.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/excavationsite.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/snowcave.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/snowcastle.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/rainforest.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/vault.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/crypt.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/materials.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/enemies_gfx/player.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/player.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/animals/miner.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/animals/shotgunner.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/props/physics_barrel_oil.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biomes/coalmine.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biome_modifiers.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/items/potion.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/items/potion_starting.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/magic/fungal_shift.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/gun/gun.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/gun/gun_actions.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/shaders/post_final.frag",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biome_scripts.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/director_helpers.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/director_helpers_design.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/wang_scripts.csv",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/player_base.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/base_enemy_basic.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/entities/base_item_physics2.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biomes/snowcave.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biomes/snowcastle.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biomes/vault.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome/_pixel_scenes.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/perks/perk.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/gun/gun_extra_modifiers.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/scripts/biomes/temple_shared.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/enemies_gfx/miner.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/enemies_gfx/shotgunner.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/enemies_gfx/player.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/wang_tiles/coalmine.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/wang_tiles/snowcave.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/wang_tiles/snowcastle.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/biome_impl/biome_map.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:data/materials_gfx/rock.png",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:Hedede/grid/Cell.h",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:Hedede/grid/CellData.h",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:Hedede/grid/WorldChunk.h",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:Hedede/grid/ChunkGeometry.h",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:Hedede/grid/WorldChunksContainer.h",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-materials/src/db.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-materials/src/raw.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-materials/tests/real_install.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-rng/tests/game_accuracy.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-worldgen/src/coords.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vitaminmoo/crates/noita-worldgen/src/wang.rs",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:NoitaPatcher/nsew/nsew/world_ffi.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:NoitaPatcher/nsew/nsew/world.lua",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:NoitaPatcher/Documentation/index.rst",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vexx32/materials.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vexx32/biome/coalmine.xml",
+      "pass": true
+    },
+    {
+      "id": "source-sha256:vexx32/enemies_gfx/player.xml",
+      "pass": true
+    },
+    {
+      "id": "material-declarations-are-not-unique-names",
+      "pass": true,
+      "observed": {
+        "declarations": 468,
+        "unique_names": 466
+      }
+    },
+    {
+      "id": "duplicate-name-counterexample",
+      "pass": true
+    },
+    {
+      "id": "base-child-load-order-must-be-preserved",
+      "pass": true
+    },
+    {
+      "id": "raw-reactions-are-not-expanded-reactions",
+      "pass": true
+    },
+    {
+      "id": "graphics-colour-is-not-wang-material-code",
+      "pass": true
+    },
+    {
+      "id": "raw-density-order-water-above-oil",
+      "pass": true
+    },
+    {
+      "id": "liquid-cell-type-does-not-imply-flowing-liquid",
+      "pass": true
+    },
+    {
+      "id": "child-omits-inherited-physical-properties",
+      "pass": true
+    },
+    {
+      "id": "water-freeze-melt-links",
+      "pass": true
+    },
+    {
+      "id": "water-toxic-liquid-is-material-transformation",
+      "pass": true
+    },
+    {
+      "id": "lava-water-is-solid-plus-gas",
+      "pass": true
+    },
+    {
+      "id": "reaction-probability-unit-conversion-in-parser",
+      "pass": true
+    },
+    {
+      "id": "real-install-upstream-tests-can-skip",
+      "pass": true
+    },
+    {
+      "id": "player-54-declared-not-necessarily-active-animations",
+      "pass": true
+    },
+    {
+      "id": "player-45-declared-frame-events",
+      "pass": true
+    },
+    {
+      "id": "sprite-metadata-distinct-states",
+      "pass": true
+    },
+    {
+      "id": "sprite-seconds-not-all-values-are-frames",
+      "pass": true
+    },
+    {
+      "id": "nonlooping-landing-state",
+      "pass": true
+    },
+    {
+      "id": "frame-footstep-events",
+      "pass": true
+    },
+    {
+      "id": "per-sprite-attachment-anchors",
+      "pass": true
+    },
+    {
+      "id": "ranged-action-has-delayed-event",
+      "pass": true
+    },
+    {
+      "id": "entity-has-independent-hitbox-component",
+      "pass": true
+    },
+    {
+      "id": "entity-inheritance-is-not-file-local-values",
+      "pass": true
+    },
+    {
+      "id": "physical-shape-not-visual-line-segment",
+      "pass": true
+    },
+    {
+      "id": "physical-container-leaks-and-spills",
+      "pass": true
+    },
+    {
+      "id": "macro-biome-map-distinct-from-material-map",
+      "pass": true
+    },
+    {
+      "id": "biome-map-snapshot-dimensions-not-old-example",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:coalmine",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:excavationsite",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:snowcave",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:snowcastle",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:rainforest",
+      "pass": true
+    },
+    {
+      "id": "biome-three-distinct-inputs:crypt",
+      "pass": true
+    },
+    {
+      "id": "same-material-set-does-not-mean-same-biome",
+      "pass": true
+    },
+    {
+      "id": "preserved-malformed-vault-xml-counterexample",
+      "pass": true
+    },
+    {
+      "id": "modifiers-not-just-flat-seed-probability",
+      "pass": true
+    },
+    {
+      "id": "modifier-random-chance-separated-from-weight",
+      "pass": true
+    },
+    {
+      "id": "fungal-shift-has-world-state-and-cooldown",
+      "pass": true
+    },
+    {
+      "id": "postprocessing-has-separated-render-inputs",
+      "pass": true
+    },
+    {
+      "id": "liquid-refraction-rechecks-displaced-mask",
+      "pass": true
+    },
+    {
+      "id": "old-grid-reversing-is-partial-not-an-engine",
+      "pass": true
+    },
+    {
+      "id": "rng-upstream-states-test-provenance-not-our-live-proof",
+      "pass": true
+    },
+    {
+      "id": "cross-mirror-bytes:biome/coalmine.xml",
+      "pass": true
+    },
+    {
+      "id": "cross-mirror-bytes:enemies_gfx/player.xml",
+      "pass": true
+    },
+    {
+      "id": "cross-mirror-bytes:materials.xml",
+      "pass": true
+    }
+  ],
+  "gameplay_changes": 0,
+  "noita_live_game_run": false,
+  "upstream_test_suite_run": false,
+  "full_original_engine_parity_proven": false,
+  "all_source_lines_reviewed": false,
+  "android_physical_tested": false
+}

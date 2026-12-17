@@ -1,0 +1,15 @@
+   Compiling emberfield-sim v0.73.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 14.78s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-002323b66020c7f2)
+
+running 7 tests
+test cave::regression74_tests::bug74_douse_does_not_depend_on_aim ... ok
+test cave::regression74_tests::bug74_buried_bench_is_not_accessible ... ok
+test cave::regression74_tests::bug74_edit_mirror_is_immediate ... ok
+test cave::regression74_tests::bug74_escape_objective_is_not_find_gate ... ok
+test cave::regression74_tests::bug74_fatal_environment_cannot_commit_player_cast ... ok
+test cave::regression74_tests::guard74_invalid_damage_already_rejected ... ok
+test cave::regression74_tests::bug74_real_side_contact_unlocks_water_note ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 681 filtered out; finished in 0.99s
+

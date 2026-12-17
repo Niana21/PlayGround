@@ -1,0 +1,166 @@
+{
+  "snapshot_sha": "ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00",
+  "snapshot_readme": "beta, hopefully up to date; not confirmed current stable",
+  "checked_date": "2026-12-07",
+  "files": [
+    {
+      "path": "data/biome/_biomes_all.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/_biomes_all.xml",
+      "bytes": 19844,
+      "sha256": "a5ece6d258f33d94bc7284e16106ed0caeab8fcdab423b58e85f86b29e10e101",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/coalmine.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/coalmine.xml",
+      "bytes": 10305,
+      "sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/excavationsite.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/excavationsite.xml",
+      "bytes": 9993,
+      "sha256": "70c5f997833b0d90faf901407ccfac13d85036032a55b46effe33b6e579c2571",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/snowcave.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/snowcave.xml",
+      "bytes": 3553,
+      "sha256": "5904e333dce7069b23797ef7a89d8bfdbab895947d0d4caafdf4693c785a1730",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/snowcastle.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/snowcastle.xml",
+      "bytes": 3577,
+      "sha256": "477b3258cee4797e8f5a13aa567cb371e5cb222a2bbbdd3e8884b07d370a2834",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/rainforest.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/rainforest.xml",
+      "bytes": 11695,
+      "sha256": "b169c92105958e98779c7fc8042370791e912a2b6d75cdb49b93a64c696780b2",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/vault.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/vault.xml",
+      "bytes": 6858,
+      "sha256": "e1104b8f6eb2c5c181fd70fe37d3cf4a6a6b21b8d712bb9a7003b25516f181ba",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/biome/crypt.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/crypt.xml",
+      "bytes": 6549,
+      "sha256": "6849f9cb70343dc1054a29261755ec6a2c25294837ee5b9dee0e9040184820e9",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/materials.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/materials.xml",
+      "bytes": 401698,
+      "sha256": "768fc676009e48ad181af8befebad9cf091e2aca66f9ab86b8cd05d420b010ac",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/enemies_gfx/player.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/player.xml",
+      "bytes": 18453,
+      "sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/entities/player.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/player.xml",
+      "bytes": 829,
+      "sha256": "2d135eeb4b0e57fce0103f971387ecf10d5b360fdb4274e8254a4f70b2fc5c88",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/entities/animals/miner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/animals/miner.xml",
+      "bytes": 3001,
+      "sha256": "7dcfd68dc39425adf4c0bc37ecea8c6840cc57209d76c674a04e5dc732d2f791",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/entities/animals/shotgunner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/animals/shotgunner.xml",
+      "bytes": 3202,
+      "sha256": "67966f2984eae2f216bc058ccfdd79d75c7b1ce00735323029289be50656fb0c",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/entities/props/physics_barrel_oil.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/props/physics_barrel_oil.xml",
+      "bytes": 3132,
+      "sha256": "c1aff3aa197904945fd1d16c9a752a05655bbeaae492ca505243ba3b1acf6d3f",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/biomes/coalmine.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/coalmine.lua",
+      "bytes": 29046,
+      "sha256": "5f6bda7f0a6094be0614855f8372f2e9e8e70084f7eba5ad0f1d9eff2dada1c2",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/biomes/biome_scripts.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/biome_scripts.lua",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "data/scripts/biome_modifiers.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biome_modifiers.lua",
+      "bytes": 40325,
+      "sha256": "cc830150b7381b29acf5bee8f19c39fc7f36e627b291c6cea57e5eeda3d5f155",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/items/potion.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/items/potion.lua",
+      "bytes": 3757,
+      "sha256": "90707edf5e15794448292c60c32e51d3fddd9a47bf5dd5a6d4098cc338f4c916",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/items/potion_starting.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/items/potion_starting.lua",
+      "bytes": 1676,
+      "sha256": "739ff6a597a5cbae3972bd1bd7b9592adfe8d147ff61d1c83a1c0e1c3fe8913c",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/magic/fungal_shift.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/magic/fungal_shift.lua",
+      "bytes": 9271,
+      "sha256": "38ddff8aea7c8cc0f5dc0beab142e25d90102988b1b1bb2a0963266e83dcdbf6",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/gun/gun.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/gun/gun.lua",
+      "bytes": 15440,
+      "sha256": "5b73f9745f095bd6b5e679989666d39f9bf3c11d6f3151f5fd336ce2e695f1cf",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/scripts/gun/gun_actions.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/gun/gun_actions.lua",
+      "bytes": 410637,
+      "sha256": "e50adca4efe62d000ca5ed3d3d78fd96968d07f1ee86c74dbe52efb7edba9e46",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    },
+    {
+      "path": "data/shaders/post_final.frag",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/shaders/post_final.frag",
+      "bytes": 25435,
+      "sha256": "c2568a5e54f6b2b35f61c78d5785985c749bfe93bc97814f4208cc2d0ef6779b",
+      "status": "selected_sections_reviewed_not_full_engine_validation"
+    }
+  ]
+}

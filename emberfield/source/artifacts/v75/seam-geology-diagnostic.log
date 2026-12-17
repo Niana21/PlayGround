@@ -1,0 +1,15 @@
+   Compiling emberfield-sim v0.75.0 (/home/user/emberfield/crates/sim)
+    Finished `release` profile [optimized] target(s) in 4.57s
+     Running `/var/tmp/ember-v33-target/release/examples/landscape_probe75`
+0 374/1248/32 accessSome(Access { left: V2 { x: 366.0, y: 1258.0 }, right: V2 { x: 434.0, y: 1255.0 } }) mat[806, 151, 15, 0] planned[(282, 840, 32), (1006, 1376, 24)]
+0 1006/1376/24 accessSome(Access { left: V2 { x: 986.0, y: 1393.0 }, right: V2 { x: 1038.0, y: 1379.0 } }) mat[716, 40, 0, 0] planned[(282, 840, 32), (1006, 1376, 24)]
+1 570/1384/28 accessSome(Access { left: V2 { x: 550.0, y: 1411.0 }, right: V2 { x: 606.0, y: 1402.0 } }) mat[740, 76, 48, 0] planned[]
+1 570/1384/28 accessSome(Access { left: V2 { x: 550.0, y: 1411.0 }, right: V2 { x: 606.0, y: 1402.0 } }) mat[740, 76, 48, 0] planned[]
+2 858/1384/32 accessSome(Access { left: V2 { x: 838.0, y: 1410.0 }, right: V2 { x: 918.0, y: 1400.0 } }) mat[706, 246, 20, 0] planned[(150, 1332, 32)]
+42 1006/628/24 accessSome(Access { left: V2 { x: 982.0, y: 666.0 }, right: V2 { x: 1058.0, y: 656.0 } }) mat[508, 105, 143, 0] planned[(446, 1332, 28), (726, 1324, 28)]
+42 1074/1420/24 accessSome(Access { left: V2 { x: 1050.0, y: 1450.0 }, right: V2 { x: 1110.0, y: 1453.0 } }) mat[551, 181, 24, 0] planned[(446, 1332, 28), (726, 1324, 28)]
+778 266/1056/32 accessSome(Access { left: V2 { x: 242.0, y: 1065.0 }, right: V2 { x: 306.0, y: 1067.0 } }) mat[780, 116, 76, 0] planned[(558, 384, 24)]
+123456 906/1068/32 accessSome(Access { left: V2 { x: 898.0, y: 1105.0 }, right: V2 { x: 966.0, y: 1104.0 } }) mat[534, 99, 339, 0] planned[(50, 1276, 28), (866, 1580, 28)]
+123456 906/1068/32 accessSome(Access { left: V2 { x: 898.0, y: 1105.0 }, right: V2 { x: 966.0, y: 1104.0 } }) mat[534, 99, 339, 0] planned[(50, 1276, 28), (866, 1580, 28)]
+123456 50/1276/28 accessSome(Access { left: V2 { x: 26.0, y: 1289.0 }, right: V2 { x: 86.0, y: 1281.0 } }) mat[683, 181, 0, 0] planned[(50, 1276, 28), (866, 1580, 28)]
+4294967295 290/1476/24 accessSome(Access { left: V2 { x: 262.0, y: 1502.0 }, right: V2 { x: 322.0, y: 1485.0 } }) mat[613, 143, 0, 0] planned[(446, 488, 32), (290, 1476, 24)]

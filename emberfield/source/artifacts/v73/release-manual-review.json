@@ -1,0 +1,273 @@
+{
+  "version": "0.73.0",
+  "capture_manifest_sha256": "d4746eea6bba638f8d31d67b9a35f8a45dcce376f40c3dc32a7b411149b8677b",
+  "reviewed": "25-frame contact overview plus full-size title/workshop/swim/vessel/trade/confirmation/reclaim frames; previous full-size journal/pause/seeds/ending inspection retained in process.",
+  "checks": [
+    "Small title actions bounded and legible",
+    "Journal two columns; close/navigation visible",
+    "Eight seed actions one row",
+    "Compact pause and outcome actions",
+    "Workshop two columns, real forecast visible",
+    "Trade and purchase confirmation bounded; previous wand swap visible",
+    "Prepared swim separate oxygen bar and swim pose",
+    "Finite douse stock visibly 192 before / 164 after; wetness100, not created water",
+    "No observed solid RGB recolouring in sampled views; no universal image-quality proof"
+  ],
+  "frames": [
+    {
+      "file": "reports/v0.73-release/01-title-desktop.png",
+      "sha256": "5f3465b013631a72619ca759320cc2653f633fc02e9b1728e77dc2727fe57dec",
+      "size": [
+        1280,
+        720
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/02-title-small.png",
+      "sha256": "25627fb758851afd6add7526e318814fbfbee4a2507c5ac19808bb102e2c0770",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/03-guide-small.png",
+      "sha256": "f4aa4adc23a7ceb1213e7c88be47c6bc9371188a24d3c600873f32ed953bf711",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/04-seeds-small.png",
+      "sha256": "9ed82dd7bcb6948652812b2ffa1f0e735b5cdc1ebc0e3bdb7e64df73840e8b0f",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/05-natural-entry.png",
+      "sha256": "96fcd6d6c7816522340979788a38e86b753794fb63634ebbcaa548bdb85b03fb",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/06-journal-small.png",
+      "sha256": "08eeeb6bc0589056befb7a5a4c9532bce18b4ba3d611e96e3dbd398f815657a4",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/07-contact-locked-note.png",
+      "sha256": "88967e49d5747534a2a172bd4cad5f764ef8e71bae6b6565fbf444b738f62634",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/08-vessel-small.png",
+      "sha256": "2b59bf64fd75089297f2e25dd172521d39fcc5a0e8d26d9cb3cfa6abd9f5060c",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/09-selected-water.png",
+      "sha256": "236e2c0b22fc1860eff39e8b69b69ff39fd39feb708b6da9dbc4f0d256a7ea20",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/10-pause-small.png",
+      "sha256": "9b0cc13193059de2c536fe9f86737baa216d0bb6292606289899d1d21f9a529d",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/11-retry-confirmation.png",
+      "sha256": "17edbe460cdde45b7197f16271c26f9df5ba0494d8ec12f90786124bdd6700c3",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/12-return-menu-keeps-run.png",
+      "sha256": "2a7366b48305c516004b0b027ea64bca8eb97adc5ebc432b513978aa5c2e86c5",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/13-flight-action.png",
+      "sha256": "cdf0738a071c2b44acf26c317cb8f76ddcd3364bf6f69094ac31d2f96d9fda49",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/14-forecast-workshop.png",
+      "sha256": "028fb5b8c139b774cdb55c1183695303c6e028b2796d6a2d59da41eed0d17b29",
+      "size": [
+        1280,
+        720
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/15-forecast-workshop-small.png",
+      "sha256": "00b1af0aa1a2080ef187f3b44dba4aa242d5a738046d99ada8463b94fe1d55a6",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/16-prepared-gate-ending.png",
+      "sha256": "ec5539e6bb38ab7452e3ccf8e884db24fdd61a3d6104e612ee72edecf480594a",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/17-prepared-swim-action.png",
+      "sha256": "3e0ed0cba9fc58c37fb879006817c79a11d7621674003ef63a8700202d26ec15",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/18-real-water-stock.png",
+      "sha256": "71684d213d8459b8b2a3e6adb2e484c7a006929714cf061e10cd2e99470a4bbb",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/19-finite-reserve-before-use.png",
+      "sha256": "be72d01c13539f6f91318550804c7e72b39f79997e52d69c01a28351469a1e62",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/20-finite-reserve-after-use.png",
+      "sha256": "0659fccf73aeb6b55fb5a25a33b4dd8d3ec3d6129e699707883063fe9c2fc7de",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/21-trade-desktop.png",
+      "sha256": "5e461739d1ebef6d1f33fdb041c77853041f47608c9a0592ab47bb7f3f73f0f3",
+      "size": [
+        1280,
+        720
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/22-trade-small.png",
+      "sha256": "1488685ea7ac3b12063f5b49335bb279a8ae9e8fcdbf1cf993195d7b154dfd31",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/23-purchase-confirmation.png",
+      "sha256": "8fd5cc52fcbd8f527444b8f29a753273ee64b39985f9f1e0fe7811c3fe41683c",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/24-reclaim-old-wand.png",
+      "sha256": "a8deac75a26b44deafd25953ef267d7ea691165bae8c162883210f7419f09c42",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.73-release/25-reclaimed-without-refill.png",
+      "sha256": "e702a7ba2454613ab7a4f73cce2c27a8c93e40b506ac0ddabd53d34015095a45",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    }
+  ],
+  "limits": [
+    "Human visual review is sampling, not OCR of every label",
+    "Selected modal button bounds only, not exhaustive text/stick/finger usability",
+    "Prepared scenes are not natural progression; Linux not physical Android"
+  ]
+}

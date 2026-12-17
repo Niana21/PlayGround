@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Vulkan is the primary tested build backend. GLES is an experimental build profile. -->
+    <uses-feature android:glEsVersion="0x00030000" android:required="false" />
+    <uses-feature android:name="android.hardware.vulkan.version" android:version="0x00401000" android:required="true" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <application android:label="Emberfield Expedition 0.77" android:icon="@drawable/icon"
+        android:theme="@style/AppTheme" android:hasCode="true"
+        android:allowBackup="false" android:supportsRtl="true" android:appCategory="game">
+        <activity android:name=".GameActivity" android:exported="false" android:process=":engine"
+            android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density"
+            android:resizeableActivity="true" android:maxAspectRatio="4.0">
+            <meta-data android:name="android.app.lib_name" android:value="emberfield" />
+
+        </activity>
+        <activity android:name=".LauncherActivity" android:exported="true" android:screenOrientation="sensorLandscape">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+    </application>
+</manifest>
