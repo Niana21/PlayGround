@@ -1,14 +1,21 @@
 //! Explicit gated floor transition. No disk save, no hidden per-tick respawn.
 use super::*;
+/// Top of the deepest chamber row. From here down the bottom gate reads the
+/// carried seals: the way onward is "down", not a climb back to the surface.
+pub const DEEP_GATE_Y: f32 =
+    (crate::cave_world::GRID_TOP + (crate::cave_world::ROWS - 1) * 120) as f32;
 impl Cave {
+    /// True while standing in the bottom gate zone with every seal carried.
+    pub fn deep_gate_open(&self) -> bool {
+        self.outcome == Outcome::Playing
+            && self.pos.y >= DEEP_GATE_Y
+            && self.relics.iter().all(|v| *v)
+    }
     /// Called only after actual three-seal gate completion. Build replacement
     /// before swapping; exact wand mana/cursors/timers and HP/gold carry over.
     pub fn descend(&mut self) -> bool {
-        if self.outcome != Outcome::Escaped
-            || !self.relics.iter().all(|v| *v)
-            || !self.hp.is_finite()
-            || self.hp <= 0.
-        {
+        let gate = self.outcome == Outcome::Escaped || self.deep_gate_open();
+        if !gate || !self.relics.iter().all(|v| *v) || !self.hp.is_finite() || self.hp <= 0. {
             return false;
         }
         let Some(depth) = self.depth.checked_add(1) else {
@@ -78,6 +85,24 @@ mod tests {
     fn all_seals_are_still_required() {
         let mut c = Cave::new(41);
         c.outcome = Outcome::Escaped;
+        assert!(!c.descend());
+    }
+    #[test]
+    fn deep_gate_opens_the_next_floor_without_climbing_back() {
+        let mut c = Cave::new(41);
+        c.relics = [true, true, true];
+        c.pos.y = DEEP_GATE_Y + 12.;
+        assert!(c.descend());
+        assert_eq!(c.depth, 2);
+        assert_eq!(c.outcome, Outcome::Playing);
+    }
+    #[test]
+    fn deep_gate_still_requires_every_seal_and_the_bottom_zone() {
+        let mut c = Cave::new(41);
+        c.pos.y = DEEP_GATE_Y + 12.;
+        assert!(!c.descend());
+        c.relics = [true, true, true];
+        c.pos.y = DEEP_GATE_Y - 12.;
         assert!(!c.descend());
     }
     #[test]

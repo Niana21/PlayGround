@@ -107,6 +107,8 @@ mod forecast74;
 mod graphics73;
 #[path = "cavern_graphics74.rs"]
 mod graphics74;
+#[path = "cavern_interact.rs"]
+mod interact;
 #[cfg(test)]
 #[path = "cavern_raster61_tests.rs"]
 mod raster61_tests;
@@ -215,7 +217,7 @@ struct Hud;
 struct FlaskHud;
 #[derive(Component)]
 struct MetricText;
-#[derive(Component, Clone, Copy, Debug)]
+#[derive(Component, Clone, Copy, Debug, PartialEq)]
 enum Action {
     Kick,
     Probe,
@@ -253,6 +255,7 @@ enum Action {
     Edit(usize),
     Metrics,
     Take(usize),
+    TakeNearby(usize),
     Trade,
 }
 const INK: Color = Color::srgb(0.055, 0.085, 0.11);
@@ -710,6 +713,7 @@ pub fn run() {
                 hud63::update,
                 interface,
                 touch_ui::update,
+                interact::update,
                 vitals::update,
             )
                 .chain(),
@@ -834,6 +838,7 @@ fn setup(
         BackgroundColor(Color::srgba(0.02, 0.04, 0.06, 0.85)),
     ));
     touch_ui::setup(&mut commands, &font);
+    interact::setup(&mut commands);
     vitals::setup(&mut commands);
     commands.insert_resource(Typeface(font));
 }
@@ -1097,6 +1102,15 @@ fn buttons(
                     book.open(expedition73::Page::Take(index), &mut state);
                 }
             }
+            Action::TakeNearby(index) => {
+                state.block_pointer = true;
+                let slot = state.wand;
+                if state.cave.offer_in_reach(index) && state.cave.take_offer(index, slot) {
+                    let at = state.cave.offers[index].pos;
+                    state.cave.spark(at, 3, 12);
+                    state.dirty = true;
+                }
+            }
             Action::Metrics => {
                 metrics.enabled = !metrics.enabled;
                 state.dirty = true;
@@ -1224,7 +1238,10 @@ fn controls(
         state.dirty = true;
         state.acc = 0.;
     }
-    if keys.just_pressed(KeyCode::Enter) && !state.menu && state.cave.outcome == Outcome::Escaped {
+    if keys.just_pressed(KeyCode::Enter)
+        && !state.menu
+        && (state.cave.outcome == Outcome::Escaped || state.cave.deep_gate_open())
+    {
         state.descend();
     }
     if keys.just_pressed(KeyCode::KeyR) && state.cave.outcome != Outcome::Playing {
@@ -2275,6 +2292,8 @@ fn render(
     p.dot(cx + 2, cy, color);
     p.dot(cx, cy - 2, color);
     p.dot(cx, cy + 2, color);
+    interact::hand_button(&mut p, game, ox, oy);
+    interact::gate_shimmer(&mut p, game, ox, oy);
     metrics.raster(raster_start.elapsed().as_secs_f32() * 1000.);
 }
 fn text(value: &str, font: &Handle<Font>, size: f32) -> (Text, TextFont, TextColor) {
@@ -2524,7 +2543,7 @@ fn interface(
                     panel.spawn(text(&format!("ПЕЧАТИ {}/3 · ЗОЛОТО {}\n{}\nR — новый мир. Тот же seed — отдельной кнопкой.",state.cave.relics.iter().filter(|v|**v).count(),state.cave.gold,if state.cave.outcome==Outcome::Dead {state.cave.last_damage} else {"Три печати открыли спуск глубже. Снаряжение, золото и здоровье сохранятся."}),&font.0,if short {12.} else {15.}));
                     panel.spawn(text(&state.cave.journey.summary(),&font.0,if short{9.}else{12.}));
                     panel.spawn(text(expedition73::lesson(&state.cave),&font.0,if short{9.}else{12.}));
-                    if state.cave.outcome==Outcome::Escaped {panel.spawn(Node{column_gap:px(6),..default()}).with_children(|row|{small_button(row,&font.0,"ГЛУБЖЕ / ENTER",Action::Descend);small_button(row,&font.0,"ВЕРНУТЬСЯ С ЖУРНАЛОМ",Action::Home);});}
+                    if state.cave.outcome==Outcome::Escaped || state.cave.deep_gate_open() {panel.spawn(Node{column_gap:px(6),..default()}).with_children(|row|{small_button(row,&font.0,"ГЛУБЖЕ / ENTER",Action::Descend);small_button(row,&font.0,"ВЕРНУТЬСЯ С ЖУРНАЛОМ",Action::Home);});}
                     panel.spawn(Node{column_gap:px(6),..default()}).with_children(|row|{small_button(row,&font.0,"ЛЕТОПИСЬ",Action::Book(expedition73::Page::Journal));small_button(row,&font.0,"НОВЫЙ МИР",Action::Restart);small_button(row,&font.0,"ПОВТОР SEED",Action::Retry);});
                 }
             });

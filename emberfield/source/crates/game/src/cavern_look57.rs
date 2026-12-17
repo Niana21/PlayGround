@@ -443,6 +443,21 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                 }
             }
             let above = g.field.get(x, y - 1);
+            // Surface valley: drifting pollen motes over the grass, felt as a
+            // light wind rather than weather. Cosmetic only, world-locked.
+            if y < emberfield_sim::cave_world::GRID_TOP as i32 && z.is_multiple_of(11) {
+                let age = (g.tick.wrapping_add(z) % 83) as i32;
+                let xx = x + glide(age, 31) - 8;
+                let yy = y + ((z >> 6) % 5) as i32 - 2 + glide(age + 29, 13) / 4;
+                if g.field.get(xx, yy) == Matter::Air {
+                    let soft = if age % 33 < 16 {
+                        [168, 178, 122]
+                    } else {
+                        [116, 124, 96]
+                    };
+                    p.dot(xx - ox, yy - oy, soft);
+                }
+            }
             match Biome::at(y as f32) {
                 Biome::Mine => {
                     if !above.solid() || !z.is_multiple_of(7) {
@@ -477,6 +492,24 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                     }
                 }
                 Biome::Cinders => {
+                    // Settling volcanic ash through open air, independent of
+                    // the embers rising from lava below.
+                    if above == Matter::Air && z.is_multiple_of(9) {
+                        let age = (g.tick.wrapping_add(z) % 91) as i32;
+                        let xx = x + ((z >> 9) % 5) as i32 - 2 + glide(age, 23) / 5;
+                        let yy = y + age / 3;
+                        if g.field.get(xx, yy) == Matter::Air {
+                            p.dot(
+                                xx - ox,
+                                yy - oy,
+                                if age % 29 < 15 {
+                                    [96, 92, 90]
+                                } else {
+                                    [62, 60, 60]
+                                },
+                            );
+                        }
+                    }
                     let below = g.field.get(x, y + 1);
                     if (!below.solid() && below != Matter::Lava)
                         || !(below == Matter::Lava || g.field.hot(x, y + 1))
