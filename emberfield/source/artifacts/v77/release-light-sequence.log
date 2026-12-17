@@ -1,8 +1,8 @@
-    Finished `test` profile [unoptimized] target(s) in 0.52s
+    Finished `test` profile [unoptimized] target(s) in 0.54s
      Running unittests src/lib.rs (target/debug/build/emberfield/3c337c07564ddcf3/out/emberfield-3c337c07564ddcf3)
 
 running 1 test
 test cavern::lighting67::tests71::light71_raster_sequence ... ok
 
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 324 filtered out; finished in 1.93s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 324 filtered out; finished in 1.89s
 

@@ -405,3 +405,53 @@ fn frond_debris_burns_without_becoming_wood_cells() {
     assert!(burned, "dry frond debris must burn away");
     assert!(f.cells.iter().all(|c| c.mat != Matter::Wood));
 }
+#[test]
+fn stump_ends_exactly_at_the_cut_not_higher() {
+    let mut a = plant(Species::Fungus);
+    let at = a.plants[0].point(0.6);
+    let cut_y = at.y;
+    assert!(a.hit(at, false, 20.));
+    let p = &a.plants[0];
+    assert_eq!(p.growth, 1.);
+    // The engine cuts at the first stem sample inside the hit radius, so the
+    // stump top may sit up to that radius above the impact point — but never
+    // at the old unconverted height, which overshoots by (1 - growth).
+    assert!(
+        (p.point(1.).y - cut_y).abs() <= 2.4,
+        "stump top must sit at the cut, not above it"
+    );
+}
+#[test]
+fn rested_fungus_debris_sprouts_exactly_one_new_fungus() {
+    let mut f = bed();
+    let mut b = Branch::new(
+        V2::new(60., 116.),
+        V2::new(66., 116.),
+        V2::ZERO,
+        9,
+        BodyKind::Frond,
+    );
+    b.species = Species::Fungus as u8;
+    let mut a = Flora {
+        branches: vec![b],
+        ..Flora::default()
+    };
+    advance(&mut a, &mut f, 600, V2::new(100., 110.), V2::ZERO);
+    assert!(
+        a.branches[0].sprouted,
+        "rested fungal debris must seed once"
+    );
+    let sprouts = a
+        .plants
+        .iter()
+        .filter(|p| p.species == Species::Fungus && p.root.x > 40. && p.root.x < 90.)
+        .count();
+    assert!(sprouts >= 1, "a new fungus must sprout from the debris");
+    let total = a.plants.len();
+    advance(&mut a, &mut f, 600, V2::new(100., 110.), V2::ZERO);
+    assert_eq!(
+        a.plants.len(),
+        total,
+        "the same debris must never sprout twice"
+    );
+}

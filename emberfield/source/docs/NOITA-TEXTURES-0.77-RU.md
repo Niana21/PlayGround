@@ -99,3 +99,10 @@
 | Древний гриб: ствол падает кусками с фиолетовой палитрой складок (как у стоячего ствола), верхний кусок несёт свою шляпку (`crown`) | `sever`, `cavern_biomes.rs::living_flora` | `severed_ancient_trunk_falls_with_its_crown`, `severed_ancient_crown_and_frond_debris_render_as_the_same_plant` |
 | Мягкие растения падают органикой (`BodyKind::Frond`, палитра по виду), а не деревом; горит как сухая флора; не превращается в клетки Wood — лежит как рыхлый обломок | `cave_bodies.rs::BodyKind::Frond`, `Branch.species/ancient/crown` | `frond_debris_burns_without_becoming_wood_cells` |
 | Стрельба по падающим обломкам толкает их (уже существующая ветка веток теперь принимает и органику) | `Flora::hit` | `grass_is_targetable_and_finite` (обновлён) |
+
+## Дополнение: живой цикл грибов — проход 9 (внимательный багфикс)
+
+| Изменение | Код | Тест |
+|---|---|---|
+| Баг высоты пня: `height *= t` при `growth = 1` делал пень длиннее реального среза на долю `(1-growth)` — пень вылезал выше точки среза и перекрывал падающий кусок. Теперь пень заканчивается ровно на срезе (`height = length·t`) | `cave_flora.rs::sever` | `stump_ends_exactly_at_the_cut_not_higher` |
+| Живой цикл: отдохнувший (уснувший на грунте) грибной обломок один раз прорастает спорами — новая маленькая грибница на жизнеспособной почве, без роста сквозь породу, не ближе 6px к другим растениям, в пределах глобального лимита | `cave_flora.rs::sprout_spores`, `Branch.sprouted` | `rested_fungus_debris_sprouts_exactly_one_new_fungus` |

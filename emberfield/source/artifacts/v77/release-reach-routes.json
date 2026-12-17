@@ -9,7 +9,7 @@
         469.7261657714844
       ],
       "goals": 682,
-      "hp": 91.0,
+      "hp": 84.0,
       "outcome": "Escaped",
       "province": "Timber",
       "reach_index": 0,
@@ -23,7 +23,7 @@
         true
       ],
       "seed": 0,
-      "ticks": 9166
+      "ticks": 9222
     },
     {
       "bypass_midpoint": [
@@ -89,7 +89,7 @@
         true
       ],
       "seed": 41,
-      "ticks": 8190
+      "ticks": 7705
     },
     {
       "bypass_midpoint": [

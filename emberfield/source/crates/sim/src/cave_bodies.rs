@@ -25,6 +25,7 @@ pub struct Branch {
     pub species: u8,
     pub ancient: bool,
     pub crown: bool,
+    pub sprouted: bool,
 }
 impl Branch {
     pub fn new(a: V2, b: V2, velocity: V2, variant: u32, kind: BodyKind) -> Self {
@@ -44,6 +45,7 @@ impl Branch {
             species: 0,
             ancient: false,
             crown: false,
+            sprouted: false,
         }
     }
     pub fn point(&self, t: f32) -> V2 {

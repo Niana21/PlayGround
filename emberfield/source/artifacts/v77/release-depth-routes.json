@@ -39,12 +39,12 @@
     },
     {
       "cleared_floor": 2,
-      "gold_carried": 838,
-      "hp_after_gate": 91.0,
+      "gold_carried": 846,
+      "hp_after_gate": 84.0,
       "next_floor": 3,
       "next_seed": 1013904283,
       "run_seed": 41,
-      "ticks": 9534,
+      "ticks": 9864,
       "vessel_exactly_carried": true,
       "wands_exactly_carried": true,
       "world_seed": 2654435810

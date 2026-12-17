@@ -275,7 +275,9 @@ impl Flora {
                 }
                 p.cut = true;
                 p.lost_limbs = u32::MAX;
-                p.height *= t;
+                // The stump must end exactly at the cut: length was
+                // height*growth, so height alone cannot carry the fraction.
+                p.height = p.length() * t;
                 p.growth = 1.;
                 p.bend = 0.;
                 p.speed = 0.;
@@ -582,6 +584,51 @@ impl Flora {
             }
             !b.tick(f, hero, velocity, tick)
         });
+        self.sprout_spores(f, tick);
+    }
+
+    /// One living cycle: a resting fungal frond drops spores that sprout one
+    /// new small fungus on viable soil. Once per body, never through solids,
+    /// and bounded by the global plant cap.
+    fn sprout_spores(&mut self, f: &Field, tick: u32) {
+        if self.plants.len() >= PLANT_CAP {
+            return;
+        }
+        for b in &mut self.branches {
+            if b.sprouted
+                || b.kind != BodyKind::Frond
+                || b.species != Species::Fungus as u8
+                || b.rest < 45
+            {
+                continue;
+            }
+            b.sprouted = true;
+            let v = hash(b.variant ^ tick.wrapping_mul(6151));
+            let x = b.pos.x as i32;
+            let Some(y) = (b.pos.y as i32..b.pos.y as i32 + 16)
+                .find(|&y| f.get(x, y) == Matter::Soil && f.get(x, y - 1) == Matter::Air)
+            else {
+                continue;
+            };
+            let root = V2::new(x as f32, y as f32);
+            if self
+                .plants
+                .iter()
+                .any(|p| (p.root - root).length_sq() < 36.)
+            {
+                continue;
+            }
+            if (1..10).any(|dy| f.get(x, y - dy).solid()) {
+                continue;
+            }
+            let mut p = Plant::new(root, Species::Fungus, v ^ 0x53504f52);
+            p.growth = 0.10;
+            p.moisture = 0.8;
+            self.plants.push(p);
+            if self.plants.len() == PLANT_CAP {
+                break;
+            }
+        }
     }
 }
 #[cfg(test)]
