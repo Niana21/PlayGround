@@ -53,12 +53,12 @@ pub(super) fn setup(commands: &mut Commands) {
             position_type: PositionType::Absolute,
             width: px(46),
             height: px(46),
-            border: UiRect::all(px(1.5)),
             ..default()
         },
-        BorderRadius::MAX,
-        BorderColor::all(Color::srgba(0.85, 0.74, 0.42, 0.55)),
-        BackgroundColor(Color::srgba(0.10, 0.12, 0.09, 0.22)),
+        // Invisible touch target: the single visible ring is the pulsing gold
+        // circle drawn around the hand in the world canvas, so the prompt is
+        // one circle, not two.
+        BackgroundColor(Color::NONE),
         bevy::ui::FocusPolicy::Pass,
         GlobalZIndex(7),
         Action::Resume,

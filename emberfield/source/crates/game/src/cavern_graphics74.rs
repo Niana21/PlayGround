@@ -1,6 +1,7 @@
 //! Original simulation-linked pixel additions. No copied game assets or RNG consumption.
 use super::*;
 /// Title-only ripples and slowly moving mist. Never ticks/reads undiscovered terrain.
+#[cfg(test)]
 pub(super) fn title_motion(data: &mut [u8], frame: u64) {
     let mut p = Paint::new(data);
     p.opacity = 48;

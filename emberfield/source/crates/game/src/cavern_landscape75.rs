@@ -110,6 +110,7 @@ pub(super) fn background(seed: u32, x: i32, y: i32, p: Province) -> [u8; 3] {
 }
 /// Title illustration uses the same ORIGINAL mountain profile as play, but
 /// no world instance/visited state is sampled. It does not reveal a seed's map.
+#[cfg(test)]
 pub(super) fn title(bytes: &mut [u8], seed: u32) {
     for y in 0..HEIGHT as i32 {
         for x in 0..WIDTH as i32 {

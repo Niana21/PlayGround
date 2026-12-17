@@ -32,7 +32,7 @@ mod tests {
                         (hx.round() as i32 - origin.0) as f32,
                         (hy.round() as i32 - origin.1) as f32,
                     );
-                    let scale = (w / 384_f32).min(h / 216_f32);
+                    let scale = (w / 384_f32).max(h / 216_f32);
                     let pad = Vec2::new((w - 384. * scale) / 2., (h - 216. * scale) / 2.);
                     for x in -27..=27 {
                         for y in -27..=27 {

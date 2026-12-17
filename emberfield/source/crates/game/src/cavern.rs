@@ -42,6 +42,8 @@ mod look57;
 #[cfg(test)]
 #[path = "cavern_material70_tests.rs"]
 mod material70_tests;
+#[path = "cavern_menu79.rs"]
+mod menu79;
 #[path = "cavern_metrics.rs"]
 mod metrics;
 #[path = "cavern_motion63.rs"]
@@ -1125,10 +1127,13 @@ fn buttons(
         }
     }
 }
-/// Letterbox mapping shared by aim and renderer. Non-integer resize keeps
-/// nearest sharp, while integer windows have equal physical pixel widths.
+/// Full-screen mapping shared by aim and renderer. The canvas always covers
+/// the whole window: the longer axis fits exactly and the shorter axis is
+/// symmetrically cropped, so no side or letterbox bars are ever visible.
+/// Non-integer resize keeps nearest sharp, while integer windows have equal
+/// physical pixel widths.
 fn fit(w: f32, h: f32) -> (f32, Vec2) {
-    let scale = (w / WIDTH as f32).min(h / HEIGHT as f32).max(0.01);
+    let scale = (w / WIDTH as f32).max(h / HEIGHT as f32).max(0.01);
     (
         scale,
         Vec2::new(
@@ -2158,10 +2163,7 @@ fn render(
         return;
     };
     if state.menu {
-        landscape75::title(bytes, state.seed);
-        if !book.quiet {
-            graphics74::title_motion(bytes, tf);
-        }
+        menu79::title(bytes, state.seed, tf, menu79::current());
         return;
     }
     let game = &state.cave;
@@ -2607,16 +2609,24 @@ mod tests {
         assert_eq!(airborne.len(), 6);
     }
     #[test]
-    fn integer_letterbox() {
+    fn integer_cover_fill() {
         let (s, p) = fit(1536., 864.);
         assert_eq!(s, 4.);
         assert_eq!(p, Vec2::ZERO);
     }
     #[test]
-    fn wide_aspect_centers() {
+    fn wide_aspect_covers_without_bars() {
         let (s, p) = fit(1840., 864.);
-        assert_eq!(s, 4.);
-        assert_eq!(p.x, 152.);
+        assert_eq!(s, 1840. / 384.);
+        assert_eq!(p.x, 0.);
+        assert!(p.y < 0.);
+        let (_, q) = fit(1080., 2400.);
+        assert_eq!(q.y, 0.);
+        assert!(q.x < 0.);
+        let (s2, p2) = fit(1280., 600.);
+        assert_eq!(s2, 1280. / 384.);
+        assert_eq!(p2.x, 0.);
+        assert!(p2.y < 0.);
     }
     #[test]
     fn embedded_sprite_sizes() {

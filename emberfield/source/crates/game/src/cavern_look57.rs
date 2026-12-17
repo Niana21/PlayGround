@@ -406,11 +406,12 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
             // Provincial ambient life: fireflies drift through the timber half
             // of the mine band; fungal spores rise through the mycelium half of
             // the flooded band. Cosmetic only, every pixel verified Air, no
-            // material, heat, damage, sound or light.
-            let province = Province::at(g.world.seed, x, y);
-            if Biome::at(y as f32) == Biome::Mine
-                && province == Province::Timber
-                && z.is_multiple_of(17)
+            // material, heat, damage, sound or light. The province hash is only
+            // paid where the biome band can actually host life.
+            let biome = Biome::at(y as f32);
+            if biome == Biome::Mine
+                && z.is_multiple_of(43)
+                && Province::at(g.world.seed, x, y) == Province::Timber
             {
                 let age = (g.tick.wrapping_add(z) % 97) as i32;
                 let xx = x + (((z >> 4) % 7) as i32 - 3) * glide(age, 11) / 11;
@@ -423,9 +424,9 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                     };
                     p.dot(xx - ox, yy - oy, pulse);
                 }
-            } else if Biome::at(y as f32) == Biome::Cistern
-                && province == Province::Mycelium
-                && z.is_multiple_of(13)
+            } else if biome == Biome::Cistern
+                && z.is_multiple_of(31)
+                && Province::at(g.world.seed, x, y) == Province::Mycelium
             {
                 let age = (g.tick.wrapping_add(z) % 61) as i32;
                 let xx = x + (((z >> 6) % 5) as i32 - 2) * glide(age, 19) / 19;
@@ -445,7 +446,7 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
             let above = g.field.get(x, y - 1);
             // Surface valley: drifting pollen motes over the grass, felt as a
             // light wind rather than weather. Cosmetic only, world-locked.
-            if y < emberfield_sim::cave_world::GRID_TOP as i32 && z.is_multiple_of(11) {
+            if y < emberfield_sim::cave_world::GRID_TOP as i32 && z.is_multiple_of(23) {
                 let age = (g.tick.wrapping_add(z) % 83) as i32;
                 let xx = x + glide(age, 31) - 8;
                 let yy = y + ((z >> 6) % 5) as i32 - 2 + glide(age + 29, 13) / 4;
@@ -458,7 +459,7 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                     p.dot(xx - ox, yy - oy, soft);
                 }
             }
-            match Biome::at(y as f32) {
+            match biome {
                 Biome::Mine => {
                     if !above.solid() || !z.is_multiple_of(7) {
                         continue;

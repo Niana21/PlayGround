@@ -24,20 +24,9 @@ impl Cave {
             .run_seed
             .wrapping_add((depth - 1).wrapping_mul(0x9e3779b9));
         let mut next = Self::new_for(seed, depth);
-        // Descending worlds never start at their entry hall: the arrival is
-        // the deepest-layer room, so the surface is a genuine climb away.
-        let arrival = ((crate::cave_world::LAYER_ROWS * 2) * crate::cave_world::COLS
-            ..crate::cave_world::COUNT)
-            .max_by_key(|&i| {
-                (
-                    next.world.rooms[i].center.y as i32,
-                    -next.world.rooms[i].center.x as i32,
-                )
-            })
-            .expect("bottom layer always has rooms");
-        next.pos = next.world.rooms[arrival].center;
-        next.world.spawn = next.pos;
-        next.world.benches[0] = next.pos;
+        // A descended floor plays like a fresh one: `new_for` arrives at the
+        // surface entry hall, and the way onward is the same descent past
+        // caches, seals and rooms to that floor's own bottom portal.
         next.depth = depth;
         next.run_seed = self.run_seed;
         next.fieldwork = self
@@ -105,16 +94,24 @@ mod tests {
         assert_eq!(c.outcome, Outcome::Playing);
     }
     #[test]
-    fn descent_arrives_in_the_deepest_layer_never_the_entry_hall() {
+    fn descent_arrives_in_the_entry_hall_of_the_new_floor() {
         for seed in [41u32, 7, 123456] {
             let mut c = Cave::new(seed);
             c.pos.y = DEEP_GATE_Y + 12.;
             assert!(c.descend());
+            let entry = c.world.rooms[c.world.start_room].center;
             let floor =
                 (crate::cave_world::GRID_TOP + 2 * crate::cave_world::LAYER_ROWS * 120) as f32;
-            assert!(c.pos.y >= floor, "{seed} {} < {floor}", c.pos.y);
-            let entry = c.world.rooms[c.world.start_room].center;
-            assert!(c.pos != entry);
+            assert!(c.pos.y < floor, "{seed} {} not in the entry band", c.pos.y);
+            assert_eq!(c.pos, c.world.spawn);
+            assert_eq!(c.world.benches[0], c.world.spawn);
+            let bottom = c
+                .world
+                .rooms
+                .iter()
+                .map(|r| r.center.y)
+                .fold(f32::MIN, f32::max);
+            assert!(bottom > entry.y + 200., "{seed} portal below the entry");
         }
     }
     #[test]
