@@ -215,9 +215,14 @@ pub(super) fn draw(game: &Cave, cam: V2, bytes: &mut [u8], cache: &mut Cache) {
             }
             let dx = wx as f32 - game.pos.x;
             let dy = wy as f32 - game.pos.y;
-            let hero = (1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.;
+            let mut hero = ((1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.) as usize;
+            // Mirrored from the 77 solid-light floor: shadow stays in the air.
+            if mat.solid() {
+                let far = ((1. - ((dx * dx + dy * dy) / 64000.).min(1.)) * 22.) as usize;
+                hero = hero.max(far).max(13);
+            }
             let fire = cache.fire[y as usize * WIDTH + x as usize];
-            let level = (hero as usize).max(fire as usize * 31 / 255).min(31);
+            let level = hero.max(fire as usize * 31 / 255).min(31);
             let biome = match Biome::at(wy as f32) {
                 Biome::Mine => 0,
                 Biome::Cistern => 1,

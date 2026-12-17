@@ -384,9 +384,20 @@ pub(super) fn flame_index(x: i32, y: i32, t: u32) -> usize {
 /// drips in the flooded depth, embers rising off hot ground in the ash.
 /// Pixel-only, seeded phases; every lit pixel is verified Air; never emit
 /// material, heat, damage, sound or light.
+///
+/// Anchor grid is world-locked (camera-aligned sampling would re-hash different
+/// world cells every frame while the camera moves, making particles flicker and
+/// appear to multiply). Drift uses triangle waves, so a glint never teleports
+/// back to its anchor at the end of a phase.
+fn glide(age: i32, span: i32) -> i32 {
+    let t = (age * 2).rem_euclid(span * 2);
+    if t >= span { span * 2 - t } else { t }
+}
 pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
-    for y in (oy..oy + HEIGHT as i32).step_by(6) {
-        for x in (ox..ox + WIDTH as i32).step_by(6) {
+    let x0 = ox - ox.rem_euclid(6);
+    let y0 = oy - oy.rem_euclid(6);
+    for y in (y0..oy + HEIGHT as i32).step_by(6) {
+        for x in (x0..ox + WIDTH as i32).step_by(6) {
             if g.field.get(x, y) != Matter::Air {
                 continue;
             }
@@ -399,11 +410,11 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
             let province = Province::at(g.world.seed, x, y);
             if Biome::at(y as f32) == Biome::Mine
                 && province == Province::Timber
-                && z.is_multiple_of(13)
+                && z.is_multiple_of(17)
             {
                 let age = (g.tick.wrapping_add(z) % 97) as i32;
-                let xx = x + (((z >> 4) % 7) as i32 - 3) * (age % 23) / 11;
-                let yy = y + (((z >> 8) % 5) as i32 - 2) * (age % 17) / 9;
+                let xx = x + (((z >> 4) % 7) as i32 - 3) * glide(age, 11) / 11;
+                let yy = y + (((z >> 8) % 5) as i32 - 2) * glide(age + 17, 7) / 7;
                 if g.field.get(xx, yy) == Matter::Air {
                     let pulse = if age % 24 < 12 {
                         [196, 178, 96]
@@ -414,10 +425,10 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                 }
             } else if Biome::at(y as f32) == Biome::Cistern
                 && province == Province::Mycelium
-                && z.is_multiple_of(9)
+                && z.is_multiple_of(13)
             {
                 let age = (g.tick.wrapping_add(z) % 61) as i32;
-                let xx = x + (((z >> 6) % 5) as i32 - 2) * age / 17;
+                let xx = x + (((z >> 6) % 5) as i32 - 2) * glide(age, 19) / 19;
                 let yy = y - age / 3;
                 if g.field.get(xx, yy) == Matter::Air {
                     p.dot(
@@ -434,11 +445,11 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
             let above = g.field.get(x, y - 1);
             match Biome::at(y as f32) {
                 Biome::Mine => {
-                    if !above.solid() || !z.is_multiple_of(5) {
+                    if !above.solid() || !z.is_multiple_of(7) {
                         continue;
                     }
                     let age = (g.tick.wrapping_add(z) % 29) as i32;
-                    let xx = x + (((z >> 5) % 3) as i32 - 1) * age / 9;
+                    let xx = x + (((z >> 5) % 3) as i32 - 1) * glide(age, 9) / 9;
                     let yy = y + age / 2;
                     if g.field.get(xx, yy) == Matter::Air {
                         p.dot(
@@ -469,7 +480,7 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                     let below = g.field.get(x, y + 1);
                     if (!below.solid() && below != Matter::Lava)
                         || !(below == Matter::Lava || g.field.hot(x, y + 1))
-                        || !z.is_multiple_of(6)
+                        || !z.is_multiple_of(7)
                     {
                         continue;
                     }
@@ -477,7 +488,7 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                     if age > 18 {
                         continue;
                     }
-                    let xx = x + (((z >> 7) % 5) as i32 - 2) * age / 8;
+                    let xx = x + (((z >> 7) % 5) as i32 - 2) * glide(age, 8) / 8;
                     let yy = y - (age / 2 + 1);
                     if g.field.get(xx, yy) == Matter::Air {
                         p.dot(
@@ -496,8 +507,10 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
     }
 }
 pub(super) fn wet_glints(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
-    for y in (oy..oy + HEIGHT as i32).step_by(5) {
-        for x in (ox..ox + WIDTH as i32).step_by(5) {
+    let x0 = ox - ox.rem_euclid(5);
+    let y0 = oy - oy.rem_euclid(5);
+    for y in (y0..oy + HEIGHT as i32).step_by(5) {
+        for x in (x0..ox + WIDTH as i32).step_by(5) {
             if g.field.get(x, y) != Matter::Water || g.field.get(x, y + 1) != Matter::Air {
                 continue;
             }

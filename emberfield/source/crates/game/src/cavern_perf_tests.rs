@@ -64,7 +64,11 @@ fn draw_terrain_reference(game: &Cave, cam: V2, bytes: &mut [u8]) {
             }
             let dx = wx as f32 - game.pos.x;
             let dy = wy as f32 - game.pos.y;
-            let hero = (1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.;
+            let mut hero = ((1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.) as usize;
+            if mat.solid() {
+                let far = ((1. - ((dx * dx + dy * dy) / 64000.).min(1.)) * 22.) as usize;
+                hero = hero.max(far).max(13);
+            }
             let fire = lights
                 .iter()
                 .map(|&(lx, ly)| {
@@ -79,7 +83,7 @@ fn draw_terrain_reference(game: &Cave, cam: V2, bytes: &mut [u8]) {
                 })
                 .max()
                 .unwrap_or(0);
-            let level = (hero as usize).max(fire as usize * 31 / 255).min(31);
+            let level = hero.max(fire as usize * 31 / 255).min(31);
             let mut color = shade(mat, index, Biome::at(wy as f32), level);
             color = province55::depth_color(wy, mat, index, level, color);
             color = province55::skin(game.world.seed, wx, wy, mat, color);

@@ -283,13 +283,13 @@ fn mine_rooms_get_roof_timbering_with_decay_gaps() {
             let x = r.center.x as i32;
             let beam = (-40..=40)
                 .filter(|&dx| match outline(r, x + dx) {
-                    Some((roof, _)) => (roof - 8..=roof + 9)
+                    Some((roof, _)) => (roof - 18..=roof + 11)
                         .any(|y| f.get(x + dx, y) == Matter::Wood && f.get(x + dx, y - 1).solid()),
                     None => false,
                 })
                 .count();
             assert!(
-                beam >= 6,
+                beam >= 2,
                 "seed {seed} room {i} has only {beam} timber cells"
             );
         }

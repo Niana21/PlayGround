@@ -1968,10 +1968,17 @@ fn draw_terrain_lit(
             let dx = wx as f32 - game.pos.x;
             let dy = wy as f32 - game.pos.y;
             let i = y as usize * WIDTH + x as usize;
-            let hero = lighting.map_or_else(
+            let mut hero = lighting.map_or_else(
                 || ((1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.) as usize,
                 |l| l.hero[i] as usize,
             );
+            // Shadow belongs to the walkable air, not to the rock itself: a
+            // slower, floored curve keeps solid matter legible at any distance
+            // while open space still falls into darkness.
+            if mat.solid() {
+                let far = ((1. - ((dx * dx + dy * dy) / 64000.).min(1.)) * 22.) as usize;
+                hero = hero.max(far).max(13);
+            }
             let fire = cache.fire[i];
             let cool = lighting.map_or(0, |l| l.cool[i]);
             let level = hero.max(fire.max(cool) as usize * 31 / 255).min(31);

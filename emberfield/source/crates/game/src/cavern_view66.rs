@@ -122,10 +122,12 @@ fn draw_style<'a>(p: &mut Paint<'a>, game: &'a Cave, ox: i32, oy: i32, current: 
         };
         prop(p, project(*at), kind);
     }
-    for cache in &game.world.caches {
+    // One big chest in three stays a chest; the rest of the caches render as
+    // small field stashes, so the caves are not wallpapered with big chests.
+    for (ci, cache) in game.world.caches.iter().enumerate() {
         if !cache.taken && candidate(p, game, cache.pos, (ox, oy)) {
             let (x, y) = project(cache.pos);
-            prop(p, (x, y), 0);
+            prop(p, (x, y), if ci % 3 == 2 { 11 } else { 0 });
         }
     }
     let (ex, ey) = project(game.world.exit);

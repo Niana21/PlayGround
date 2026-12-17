@@ -480,8 +480,28 @@ const RELICS: [V2; 3] = [
 const EXIT: V2 = V2 { x: 851., y: 298. };
 impl Cave {
     pub fn new(seed: u32) -> Self {
-        let world = crate::cave_world::World::plan(seed);
+        let mut world = crate::cave_world::World::plan(seed);
         let field = world.rasterize();
+        // Chests are grounded to the actual carved field, not the authored
+        // outline: pockets, settles and reserve cuts may lower the real floor
+        // below it. Scan down for the first bearing cell, then lift just enough
+        // that the full standing footprint around the chest stays clear.
+        for c in &mut world.caches {
+            let x = c.pos.x.round() as i32;
+            let start = c.pos.y.round() as i32;
+            let ground = (-6..36).map(|dy| start + dy).find(|&y| {
+                field.get(x, y).solid() && field.get(x, y - 1) == crate::cave::Matter::Air
+            });
+            if let Some(y) = ground {
+                let seat = (0..=6).find(|&lift| {
+                    let py = y - 9 - lift;
+                    (-3..=3).all(|dx| (py - 8..=py + 8).all(|yy| !field.get(x + dx, yy).solid()))
+                });
+                if let Some(lift) = seat {
+                    c.pos.y = (y - 9 - lift) as f32;
+                }
+            }
+        }
         let mut flora = flora::Flora::seed(&field, seed);
         if let Some(ancient) = ancient::seed(&world, &field) {
             flora.plants.push(ancient);

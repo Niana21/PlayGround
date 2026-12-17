@@ -462,7 +462,7 @@ fn detail_materials(w: &World, f: &mut Field) {
 /// Mine timbering: a horizontal roof beam on the ceiling line, with a decay
 /// gap, applied after every late carve so no pass can strip the supports.
 /// Wood burns and blasts, so beams stay destructible cover, not indestructible.
-fn timbering(w: &World, f: &mut Field) {
+fn timbering(w: &World, reserve: &Field, f: &mut Field) {
     for r in &w.rooms {
         if r.biome != Biome::Mine || r.refuge || r.variant % 4 != 1 {
             continue;
@@ -470,16 +470,46 @@ fn timbering(w: &World, f: &mut Field) {
         let x = r.center.x as i32;
         let gap = ((r.variant >> 6) % 21) as i32 - 10;
         for xx in x - 40..=x + 40 {
-            if let Some((roof, _)) = outline(r, xx) {
+            if let Some((roof, floor)) = outline(r, xx) {
                 if (xx - x - gap).abs() < 4 {
                     continue;
                 }
                 // Beam follows the actual local ceiling: the first solid cell
-                // with air below, near the authored roof line.
-                let ceiling = (roof - 8..=roof + 8)
+                // with air below, near the authored roof line. Neighbouring
+                // chambers and late cuts may open the roof higher than this
+                // room's own outline, so the search reaches well above it.
+                let ceiling = (roof - 18..=roof + 8)
                     .find(|&y| f.get(xx, y).solid() && f.get(xx, y + 1) == Matter::Air);
                 if let Some(y) = ceiling {
-                    f.put(xx, y + 1, Matter::Wood);
+                    // Timbering runs after every route carve, so no beam or
+                    // prop may occupy a cell of the swept actor reserve.
+                    if reserve.get(xx, y + 1) != Matter::Air {
+                        f.put(xx, y + 1, Matter::Wood);
+                    }
+                    // Props under the beam: every ninth column a post grows
+                    // downward with a diagonal brace foot, visibly carrying
+                    // the roof mass. The reserve check keeps every route,
+                    // cache path and enemy box open.
+                    if (xx - x + gap).rem_euclid(9) < 2 {
+                        let mut reach = 0;
+                        for dy in 2..=((floor - 1).min(y + 29) - y).max(1) {
+                            let yy = y + dy;
+                            if f.get(xx, yy) != Matter::Air || reserve.get(xx, yy) == Matter::Air {
+                                break;
+                            }
+                            f.put(xx, yy, Matter::Wood);
+                            reach = dy;
+                        }
+                        if reach > 2 {
+                            let dir = if xx <= x + gap { 1 } else { -1 };
+                            let fy = y + reach + 1;
+                            if f.get(xx + dir, fy) == Matter::Air
+                                && reserve.get(xx + dir, fy) != Matter::Air
+                            {
+                                f.put(xx + dir, fy, Matter::Wood);
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -688,7 +718,7 @@ pub fn rasterize_base(w: &World) -> Field {
     for (p, _) in &w.enemy_spawns {
         f.rect(p.x as i32 - 7, p.y as i32 - 9, 15, 19, Matter::Air);
     }
-    timbering(w, &mut f);
+    timbering(w, &strict_actor_reserve(w), &mut f);
     // Predict loose overburden BEFORE play. The already excavated swept actor
     // reserve carries its spoil away; it must not be kept open by cementing sand.
     // Static rock/wood/competent soil outside the real cuts stay untouched.
@@ -741,6 +771,52 @@ pub fn actor_reserve(w: &World) -> Field {
     }
 
     clear_actor_path(&mut reserve, &crate::cave::surface::route(w));
+    reserve
+}
+
+/// The exact standing body box (the audit's `blocked` envelope), sampled with
+/// the audits' own segment subdivision, so every audited sample rect is fully
+/// covered. Late props may still occupy the wider carve margin rows.
+pub fn strict_actor_reserve(w: &World) -> Field {
+    let mut reserve = Field::empty();
+    reserve.cells.fill(Cell {
+        mat: Matter::Rock,
+        ..Cell::default()
+    });
+    let mut segments: Vec<Vec<V2>> = Vec::new();
+    for e in &w.edges {
+        for start in [e.a, e.b] {
+            let mut route = vec![w.rooms[start].center];
+            route.extend(edge_route(w, e, start).into_iter().map(|p| p.pos));
+            segments.push(route);
+        }
+    }
+    for (i, _) in w.caches.iter().enumerate() {
+        segments.push(super::reaches::cache_path(w, i));
+    }
+    for s in &w.reaches {
+        segments.push(s.path.clone());
+    }
+    segments.push(crate::cave::surface::route(w));
+    for points in &segments {
+        for pair in points.windows(2) {
+            let d = pair[1] - pair[0];
+            let n = (d.length()).ceil().max(1.) as usize;
+            for k in 0..=n {
+                let p = pair[0] + d * (k as f32 / n as f32);
+                reserve.rect(
+                    p.x.floor() as i32 - 3,
+                    p.y.floor() as i32 - 8,
+                    7,
+                    17,
+                    Matter::Air,
+                );
+            }
+        }
+    }
+    for (p, _) in &w.enemy_spawns {
+        reserve.rect(p.x as i32 - 7, p.y as i32 - 9, 15, 19, Matter::Air);
+    }
     reserve
 }
 
@@ -840,6 +916,20 @@ fn province_features(w: &World, f: &mut Field) {
                 );
                 // A small real catch basin, not a painted waterfall.
                 f.rect(x - 19, floor + 1, 39, 4, Matter::Rock);
+                if r.province == Province::Karst {
+                    // Rimstone dams: stepped travertine shelves holding shallow
+                    // pools, each sill one cell lower than the one behind it.
+                    let count = 2 + (r.variant % 3) as i32;
+                    for j in 0..count {
+                        let dx = -30 + j * 21 + ((r.variant >> (j * 2)) % 7) as i32;
+                        let sill = 1 + ((r.variant >> (j * 3 + 1)) % 3) as i32;
+                        let Some((_, bottom)) = outline(r, cx + dx) else {
+                            continue;
+                        };
+                        f.rect(cx + dx - 5, bottom - sill, 11, sill + 1, Matter::Rock);
+                        f.rect(cx + dx - 4, bottom - sill + 1, 9, 2, Matter::Water);
+                    }
+                }
             }
             Province::Mycelium => {
                 for dx in -22_i32..=22 {
@@ -858,6 +948,22 @@ fn province_features(w: &World, f: &mut Field) {
                         }
                     }
                 }
+                // Fungal pustules: stalked soil caps away from the water line.
+                for j in 0..3 {
+                    let xx = cx - 34 + j * 23 + ((r.variant >> (j % 8)) % 9) as i32;
+                    let Some((_, bottom)) = outline(r, xx) else {
+                        continue;
+                    };
+                    let h = 3 + ((r.variant >> (j + 3)) % 3) as i32;
+                    for dy in 0..h {
+                        if f.get(xx, bottom - dy) == Matter::Air {
+                            f.put(xx, bottom - dy, Matter::Wood);
+                        }
+                    }
+                    if f.get(xx, bottom - h) == Matter::Air {
+                        f.rect(xx - 2, bottom - h, 5, 2, Matter::Soil);
+                    }
+                }
             }
             Province::Basalt => {
                 for dx in [-55, -39, 39, 55] {
@@ -866,6 +972,23 @@ fn province_features(w: &World, f: &mut Field) {
                         let h = 10 + ((r.variant >> ((dx.abs() / 10) % 9)) % 17) as i32;
                         f.rect(xx - 3, bottom - h, 7, h + 6, Matter::Rock);
                         f.rect(xx - 2, bottom - h - 1, 5, 2, Matter::Crystal);
+                    }
+                }
+                // Free-standing crystal druses: self-lit shards rising from the
+                // floor between the wall columns, lighting the dark basalt.
+                for j in 0..3 {
+                    let xx = cx - 14 + j * 27 + ((r.variant >> (j * 5)) % 11) as i32;
+                    let Some((_, bottom)) = outline(r, xx) else {
+                        continue;
+                    };
+                    let h = 4 + ((r.variant >> (j * 4 + 2)) % 6) as i32;
+                    for dy in 0..h {
+                        let w = (h - dy) / 3 + 1;
+                        for dx in -w..=w {
+                            if f.get(xx + dx, bottom - 1 - dy) == Matter::Air {
+                                f.put(xx + dx, bottom - 1 - dy, Matter::Crystal);
+                            }
+                        }
                     }
                 }
             }
