@@ -1,5 +1,4 @@
-   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
-    Finished `release` profile [optimized] target(s) in 4.04s
+    Finished `release` profile [optimized] target(s) in 0.23s
      Running `target/release/examples/reach_route58 artifacts/v77/release-reach-routes.json`
 OPTIONAL_REACH_ROUTE seed0 Timber index0 midpointV2 { x: 353.86115, y: 469.72617 } goals682
 PILOT_POLICY swept_lookahead=false

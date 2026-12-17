@@ -10,16 +10,16 @@ Symbol table '.dynsym' contains 174 entries:
      6: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND memset@LIBC
      7: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND expf@LIBC
      8: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND memcmp@LIBC
-     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND sinf@LIBC
-    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND sincosf@LIBC
-    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND malloc@LIBC
-    12: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_getspecific@LIBC
-    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_setspecific@LIBC
-    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND free@LIBC
-    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND atan2f@LIBC
-    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND cosf@LIBC
-    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND close@LIBC
-    18: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND posix_memalign@LIBC
+     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND malloc@LIBC
+    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_getspecific@LIBC
+    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_setspecific@LIBC
+    12: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND free@LIBC
+    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND sinf@LIBC
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND sincosf@LIBC
+    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND posix_memalign@LIBC
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND atan2f@LIBC
+    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND cosf@LIBC
+    18: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND close@LIBC
     19: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND AInputEvent_getDeviceId
     20: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND AMotionEvent_getAction
     21: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND AKeyEvent_getKeyCode
@@ -170,8 +170,8 @@ Symbol table '.dynsym' contains 174 entries:
    166: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_rwlock_unlock@LIBC
    167: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_rwlock_rdlock@LIBC
    168: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND fwrite@LIBC
-   169: 000000000119e99c    88 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetInsets
-   170: 000000000119e9f4    52 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetRefresh
-   171: 00000000011a5648   172 FUNC    GLOBAL DEFAULT    13 android_main
-   172: 00000000029604bc    60 FUNC    GLOBAL DEFAULT    13 ANativeActivity_onCreate
-   173: 000000000294afe4    24 FUNC    GLOBAL DEFAULT    13 blake3_compress_in_place_portable
+   169: 00000000011cd764    88 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetInsets
+   170: 00000000011cd7bc    52 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetRefresh
+   171: 00000000011d5014   172 FUNC    GLOBAL DEFAULT    13 android_main
+   172: 000000000296d780    60 FUNC    GLOBAL DEFAULT    13 ANativeActivity_onCreate
+   173: 00000000029582a8    24 FUNC    GLOBAL DEFAULT    13 blake3_compress_in_place_portable

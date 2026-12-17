@@ -13,7 +13,7 @@ use emberfield_sim::cave_world::geology::noise;
 use emberfield_sim::{
     V2,
     cave::{self, Cave, Controls, Matter, Outcome, hash},
-    cave_world::{Biome, COLS, ROWS},
+    cave_world::{Biome, COLS, Province, ROWS},
 };
 #[cfg(all(debug_assertions, not(target_os = "android")))]
 #[path = "cavern_access_lab65.rs"]
@@ -2164,6 +2164,7 @@ fn render(
     organic53::rear(&mut p, game, ox, oy);
     regions56::rear(&mut p, game, ox, oy);
     biomes::ambience(&mut p, game, ox, oy);
+    look57::weather(&mut p, game, ox, oy);
     look57::wet_glints(&mut p, game, ox, oy);
     look57::chemical_glints(&mut p, game, ox, oy);
     // Non-colliding shards/fungi are anchored to surviving real terrain.

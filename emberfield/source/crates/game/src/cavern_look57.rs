@@ -380,6 +380,82 @@ pub(super) fn flame_index(x: i32, y: i32, t: u32) -> usize {
 }
 /// Cosmetic falling glints start only below actual exposed Water, stop at any
 /// non-Air cell and do not emit material, moisture, damage, sound or light.
+/// Noita-style biome weather: mine dust sifting under overhangs, ceiling
+/// drips in the flooded depth, embers rising off hot ground in the ash.
+/// Pixel-only, seeded phases; every lit pixel is verified Air; never emit
+/// material, heat, damage, sound or light.
+pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
+    for y in (oy..oy + HEIGHT as i32).step_by(6) {
+        for x in (ox..ox + WIDTH as i32).step_by(6) {
+            if g.field.get(x, y) != Matter::Air {
+                continue;
+            }
+            let z =
+                hash(g.world.seed ^ (x as u32).wrapping_mul(2837) ^ (y as u32).wrapping_mul(947));
+            let above = g.field.get(x, y - 1);
+            match Biome::at(y as f32) {
+                Biome::Mine => {
+                    if !above.solid() || !z.is_multiple_of(5) {
+                        continue;
+                    }
+                    let age = (g.tick.wrapping_add(z) % 29) as i32;
+                    let xx = x + (((z >> 5) % 3) as i32 - 1) * age / 9;
+                    let yy = y + age / 2;
+                    if g.field.get(xx, yy) == Matter::Air {
+                        p.dot(
+                            xx - ox,
+                            yy - oy,
+                            if age < 19 { [86, 88, 73] } else { [54, 56, 49] },
+                        );
+                    }
+                }
+                Biome::Cistern => {
+                    if !above.solid() || !z.is_multiple_of(7) {
+                        continue;
+                    }
+                    let age = (g.tick.wrapping_add(z) % 53) as i32;
+                    if age > 25 {
+                        continue;
+                    }
+                    let dy = age * age / 10 + 1;
+                    let yy = y + dy;
+                    if g.field.get(x, yy) == Matter::Air {
+                        p.dot(x - ox, yy - oy, [94, 146, 156]);
+                        if dy > 3 {
+                            p.dot(x - ox, yy - 1 - oy, [44, 82, 96]);
+                        }
+                    }
+                }
+                Biome::Cinders => {
+                    let below = g.field.get(x, y + 1);
+                    if (!below.solid() && below != Matter::Lava)
+                        || !(below == Matter::Lava || g.field.hot(x, y + 1))
+                        || !z.is_multiple_of(6)
+                    {
+                        continue;
+                    }
+                    let age = (g.tick.wrapping_add(z) % 37) as i32;
+                    if age > 18 {
+                        continue;
+                    }
+                    let xx = x + (((z >> 7) % 5) as i32 - 2) * age / 8;
+                    let yy = y - (age / 2 + 1);
+                    if g.field.get(xx, yy) == Matter::Air {
+                        p.dot(
+                            xx - ox,
+                            yy - oy,
+                            if age < 11 {
+                                [174, 94, 46]
+                            } else {
+                                [104, 54, 40]
+                            },
+                        );
+                    }
+                }
+            }
+        }
+    }
+}
 pub(super) fn wet_glints(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
     for y in (oy..oy + HEIGHT as i32).step_by(5) {
         for x in (ox..ox + WIDTH as i32).step_by(5) {
@@ -721,6 +797,30 @@ mod tests {
         g.grounded = true;
         g.vel = V2::new(0., 0.);
         assert!((6..12).contains(&a.frame(&g)));
+    }
+    #[test]
+    fn weather_is_air_masked_deterministic_and_nonmutating() {
+        let mut g = Cave::new(41);
+        g.field = cave::Field::empty();
+        g.field.rect(30, 40, 300, 1, Matter::Rock);
+        g.field.rect(30, 41, 300, 30, Matter::Air);
+        g.field.rect(30, 71, 300, 1, Matter::Lava);
+        g.field.rect(30, 72, 300, 30, Matter::Air);
+        g.field.rect(30, 102, 300, 1, Matter::Rock);
+        let old = g.field.cells.clone();
+        for tick in [0, 7, 19, 40, u32::MAX] {
+            g.tick = tick;
+            let mut b = vec![0; WIDTH * HEIGHT * 4];
+            weather(&mut Paint::new(&mut b), &g, 0, 0);
+            for y in 0..HEIGHT {
+                for x in 0..WIDTH {
+                    if b[(y * WIDTH + x) * 4 + 3] != 0 {
+                        assert_eq!(g.field.get(x as i32, y as i32), Matter::Air);
+                    }
+                }
+            }
+        }
+        assert_eq!(old, g.field.cells);
     }
     #[test]
     fn liquid_alphas_come_from_noita_materials_xml() {

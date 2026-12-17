@@ -359,10 +359,13 @@ pub(super) fn ambience(p: &mut Paint, game: &Cave, ox: i32, oy: i32) {
         {
             continue;
         }
-        let color = match Biome::at(wy) {
-            Biome::Mine => [73, 76, 62],
-            Biome::Cistern => [53, 83, 81],
-            Biome::Cinders => [87, 61, 65],
+        let color = match Province::at(game.world.seed, wx as i32, wy as i32) {
+            Province::Timber => [73, 76, 62],
+            Province::Shale => [70, 74, 79],
+            Province::Karst => [56, 84, 92],
+            Province::Mycelium => [86, 70, 99],
+            Province::Basalt => [60, 64, 82],
+            Province::Oil => [80, 62, 60],
         };
         p.dot(wx as i32 - ox, wy as i32 - oy, color);
     }

@@ -1,4 +1,4 @@
-    Finished `release` profile [optimized] target(s) in 0.24s
+    Finished `release` profile [optimized] target(s) in 0.25s
      Running `target/release/examples/cave_route 42 123456`
 PILOT_POLICY swept_lookahead=true
 seed42 tick0 goal0/1018 posV2 { x: 594.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 594.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 594.0, y: 149.0 } pilotV2 { x: 594.0, y: 149.0 } groundedfalse idle1
