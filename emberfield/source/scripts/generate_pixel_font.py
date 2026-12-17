@@ -17,16 +17,21 @@ for lang in ['ru','en']:
 chars.update(chr(i) for i in range(32,127));chars.update(chr(i) for i in range(0x410,0x450));chars.update('Ёё→←↑↓×•–—…№')
 chars-=set('\n\t\r')
 source=ImageFont.truetype(str(ROOT/'assets/fonts/DejaVuSans.ttf'),12)
+# 2x supersample: shapes decided at 24px, box-reduced onto the 12px
+# grid, so stems land on whole pixels instead of clipping mid-pixel.
+source_hi=ImageFont.truetype(str(ROOT/'assets/fonts/DejaVuSans.ttf'),24)
 order=['.notdef']+[f'uni{ord(c):04X}' for c in sorted(chars)]
 glyphs={};metrics={};cmap={};unit=64
 for char,name in [(None,'.notdef')]+[(c,f'uni{ord(c):04X}') for c in sorted(chars)]:
- im=Image.new('L',(24,20));d=ImageDraw.Draw(im)
- if char is None:d.rectangle((1,3,6,11),outline=255)
- else:d.text((1,14),char,font=source,fill=255,anchor='ls',stroke_width=0)
- # Below 96 retains fine 1px Cyrillic strokes. Quantization is a build step only.
- im=im.point(lambda p:255 if p>=96 else 0)
- # One-pixel horizontal emboldening keeps small Cyrillic stems readable.
- im=ImageChops.lighter(im,ImageChops.offset(im,1,0))
+ if char is None:
+  im=Image.new('L',(24,20));d=ImageDraw.Draw(im)
+  d.rectangle((1,3,6,11),outline=255)
+ else:
+  hi=Image.new('L',(48,40));d=ImageDraw.Draw(hi)
+  d.text((2,28),char,font=source_hi,fill=255,anchor='ls',stroke_width=0)
+  im=hi.resize((24,20),Image.BOX)
+ # Balanced threshold: 1px Cyrillic strokes without patched weight.
+ im=im.point(lambda p:255 if p>=76 else 0)
  # Trace the UNION boundary, not independent scanline rectangles. Adjacent
  # rectangle contours can leave rasterizer seams at noninteger UI scales.
  edges=set()
@@ -62,7 +67,7 @@ for char,name in [(None,'.notdef')]+[(c,f'uni{ord(c):04X}') for c in sorted(char
  metrics[name]=(max(advance,3*unit),0)
  if char:cmap[ord(char)]=name
 fb=FontBuilder(16*unit,isTTF=True);fb.setupGlyphOrder(order);fb.setupCharacterMap(cmap);fb.setupGlyf(glyphs);fb.setupHorizontalMetrics(metrics);fb.setupHorizontalHeader(ascent=13*unit,descent=-3*unit)
-fb.setupNameTable({'familyName':'Emberfield Pixel','styleName':'Regular','uniqueFontIdentifier':'Emberfield Pixel 0.5','fullName':'Emberfield Pixel Regular','psName':'EmberfieldPixel-Regular','version':'Version 0.5','licenseDescription':'Derivative of DejaVu Sans. See DEJAVU-FONT.txt. Modified font name: Emberfield Pixel.'})
+fb.setupNameTable({'familyName':'Emberfield Pixel','styleName':'Regular','uniqueFontIdentifier':'Emberfield Pixel 0.6','fullName':'Emberfield Pixel Regular','psName':'EmberfieldPixel-Regular','version':'Version 0.6','licenseDescription':'Derivative of DejaVu Sans. See DEJAVU-FONT.txt. Modified font name: Emberfield Pixel.'})
 fb.setupOS2(sTypoAscender=13*unit,sTypoDescender=-3*unit,usWinAscent=14*unit,usWinDescent=4*unit);fb.setupPost();fb.setupMaxp();fb.font['head'].created=fb.font['head'].modified=2082844800
 fb.save(ROOT/'assets/fonts/EmberfieldPixel.ttf')
 print(f'EmberfieldPixel.ttf: {len(cmap)} pixel glyphs; no curves; 1-bit source.')

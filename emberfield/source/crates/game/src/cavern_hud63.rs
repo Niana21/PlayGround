@@ -5,16 +5,85 @@ use super::*;
 pub(super) enum Part {
     Header,
     Dock,
-    Guide,
 }
 #[derive(Component, Clone, Copy)]
 pub(super) enum Label {
-    Wand(usize),
     Fill,
     Pour,
 }
-fn root_node(part: Part, size: Vec2, insets: [f32; 4], menu: bool, touch: bool) -> Node {
-    let [l, t, r, b] = insets;
+#[derive(Component, Clone, Copy)]
+pub(super) struct WandSlot(pub usize);
+#[derive(Component, Clone, Copy)]
+pub(super) struct WandMana(pub usize);
+/// Per-wand accent, matching the in-world wand tip colors.
+fn wand_accent(i: usize) -> Color {
+    match i {
+        1 => Color::srgb(0.88, 0.59, 0.36),
+        2 => Color::srgb(0.73, 0.60, 0.74),
+        _ => Color::srgb(0.64, 0.80, 0.69),
+    }
+}
+fn wand_slot(parent: &mut ChildSpawnerCommands, font: &Handle<Font>, i: usize, state: &Run) {
+    let selected = i == state.wand;
+    let mana = state.cave.wands[i].mana;
+    let max = state.cave.wands[i].maximum.max(1.);
+    parent
+        .spawn((
+            Button,
+            Action::Wand(i),
+            WandSlot(i),
+            Node {
+                width: px(46),
+                height: px(46),
+                border: UiRect::all(px(if selected { 2 } else { 1 })),
+                ..default()
+            },
+            BorderRadius::all(px(5)),
+            BackgroundColor(if selected {
+                Color::srgba(0.09, 0.15, 0.12, 0.85)
+            } else {
+                Color::srgba(0.04, 0.08, 0.10, 0.55)
+            }),
+            BorderColor::all(if selected {
+                Color::srgb(0.85, 0.74, 0.42)
+            } else {
+                wand_accent(i)
+            }),
+        ))
+        .with_children(|slot| {
+            slot.spawn((
+                Node {
+                    width: percent(100),
+                    height: percent(100),
+                    flex_direction: FlexDirection::Column,
+                    align_items: AlignItems::Center,
+                    justify_content: JustifyContent::Center,
+                    row_gap: px(3),
+                    ..default()
+                },
+                bevy::ui::FocusPolicy::Pass,
+            ))
+            .with_children(|inner| {
+                inner.spawn(text(
+                    &(i + 1).to_string(),
+                    font,
+                    if selected { 15. } else { 13. },
+                ));
+                inner.spawn((
+                    WandMana(i),
+                    Node {
+                        width: percent((mana / max * 100.).clamp(0., 100.) as usize),
+                        height: px(3),
+                        ..default()
+                    },
+                    BackgroundColor(wand_accent(i)),
+                    BorderRadius::all(px(2)),
+                ));
+            });
+        });
+}
+fn root_node(part: Part, size: Vec2, insets: [f32; 4], menu: bool, _touch: bool) -> Node {
+    let [l, t, r, _b] = insets;
     let mut n = Node {
         position_type: PositionType::Absolute,
         display: if menu { Display::None } else { Display::Flex },
@@ -35,19 +104,11 @@ fn root_node(part: Part, size: Vec2, insets: [f32; 4], menu: bool, touch: bool) 
             n.align_items = AlignItems::FlexEnd;
             n.flex_direction = FlexDirection::Column;
         }
-        Part::Guide => {
-            n.left = px(l + 14.);
-            n.bottom = px(b + 10.);
-            if touch {
-                n.display = Display::None;
-            }
-        }
     }
     n
 }
 fn label_value(label: Label, state: &Run) -> String {
     match label {
-        Label::Wand(i) => format!("{}{}", i + 1, if i == state.wand { " · ЖЕЗЛ" } else { "" }),
         Label::Fill => String::from(if state.flask_mode == cave::flask::Action::Fill {
             "> НАБОР"
         } else {
@@ -95,10 +156,12 @@ pub(super) fn update(
     window: Single<&Window, With<PrimaryWindow>>,
     mut initialized: Local<bool>,
     mut elapsed: Local<f32>,
-    mut roots: Query<(&Part, &mut Node)>,
+    mut roots: Query<(&Part, &mut Node), Without<WandMana>>,
     mut hud: Query<(&mut Text, &mut TextFont), (With<Hud>, Without<FlaskHud>, Without<Label>)>,
     mut flask: Query<(&mut Text, &mut TextFont), (With<FlaskHud>, Without<Hud>, Without<Label>)>,
     mut labels: Query<(&Label, &mut Text), (Without<Hud>, Without<FlaskHud>)>,
+    mut slots: Query<(&WandSlot, &mut BorderColor, &mut BackgroundColor), Without<WandMana>>,
+    mut bars: Query<(&WandMana, &mut Node), (Without<WandSlot>, Without<Part>)>,
 ) {
     let size = Vec2::new(window.width(), window.height());
     let insets = safe_layout(&window);
@@ -133,17 +196,8 @@ pub(super) fn update(
                     ..default()
                 })
                 .with_children(|row| {
-                    small_button(row, &font.0, "КАРТА", Action::Chart);
-                    small_button(row, &font.0, "РУНЫ", Action::Workshop);
-                    small_button(row, &font.0, "ПАУЗА", Action::Pause);
-                });
-                dock.spawn(Node {
-                    column_gap: px(5),
-                    ..default()
-                })
-                .with_children(|row| {
                     for i in 0..3 {
-                        mode_button(row, &font.0, Label::Wand(i), &state, Action::Wand(i));
+                        wand_slot(row, &font.0, i, &state);
                     }
                 });
                 dock.spawn(Node {
@@ -151,6 +205,17 @@ pub(super) fn update(
                     ..default()
                 })
                 .with_children(|row| {
+                    small_button(row, &font.0, "КАРТА", Action::Chart);
+                    small_button(row, &font.0, "РУНЫ", Action::Workshop);
+                    small_button(row, &font.0, "МЕНЮ", Action::Pause);
+                });
+                dock.spawn(Node {
+                    column_gap: px(5),
+                    ..default()
+                })
+                .with_children(|row| {
+                    small_button(row, &font.0, "ТОЛЧОК", Action::Kick);
+                    small_button(row, &font.0, "ПРОБА", Action::Probe);
                     mode_button(
                         row,
                         &font.0,
@@ -166,32 +231,6 @@ pub(super) fn update(
                         Action::Flask(cave::flask::Action::Pour),
                     );
                 });
-                dock.spawn(Node {
-                    column_gap: px(5),
-                    ..default()
-                })
-                .with_children(|row| {
-                    small_button(
-                        row,
-                        &font.0,
-                        "СОСУД",
-                        Action::Book(expedition73::Page::Vessel),
-                    );
-                    small_button(
-                        row,
-                        &font.0,
-                        "ПОЛЕ",
-                        Action::Book(expedition73::Page::Field),
-                    );
-                });
-                dock.spawn(Node {
-                    column_gap: px(5),
-                    ..default()
-                })
-                .with_children(|row| {
-                    small_button(row, &font.0, "ТОЛЧОК", Action::Kick);
-                    small_button(row, &font.0, "ПРОБА", Action::Probe);
-                });
                 dock.spawn((
                     text(
                         &flask_hud_text(&state.cave.flask, state.flask_mode),
@@ -206,16 +245,6 @@ pub(super) fn update(
                     TextLayout::new_with_justify(Justify::Right),
                 ));
             });
-        commands.spawn((
-            Part::Guide,
-            root_node(Part::Guide, size, insets, state.menu, touch.0),
-            text(
-                "A/D · ШАГ  SPACE · ПОЛЁТ  G · НАБОР  F · ЛИТЬ  1–3 · ЖЕЗЛ",
-                &font.0,
-                10.,
-            ),
-            bevy::ui::FocusPolicy::Pass,
-        ));
         return;
     }
     for (part, mut n) in &mut roots {
@@ -243,6 +272,30 @@ pub(super) fn update(
     if state.dirty {
         for (label, mut t) in &mut labels {
             t.set_if_neq(Text::new(label_value(*label, &state)));
+        }
+    }
+    if refresh {
+        for (slot, mut border, mut bg) in &mut slots {
+            let selected = slot.0 == state.wand;
+            border.set_if_neq(BorderColor::all(if selected {
+                Color::srgb(0.85, 0.74, 0.42)
+            } else {
+                wand_accent(slot.0)
+            }));
+            bg.set_if_neq(BackgroundColor(if selected {
+                Color::srgba(0.09, 0.15, 0.12, 0.85)
+            } else {
+                Color::srgba(0.04, 0.08, 0.10, 0.55)
+            }));
+        }
+        for (bar, mut node) in &mut bars {
+            let w = &state.cave.wands[bar.0];
+            let next = Node {
+                width: percent(((w.mana / w.maximum.max(1.)) * 100.).clamp(0., 100.) as usize),
+                height: px(3),
+                ..default()
+            };
+            node.set_if_neq(next);
         }
     }
 }
@@ -490,10 +543,14 @@ mod tests {
             let fill = r.flask_mode == cave::flask::Action::Fill;
             for (l, t) in w.query::<(&Label, &Text)>().iter(w) {
                 match l {
-                    Label::Wand(i) => assert_eq!(t.0.contains("ЖЕЗЛ"), *i == wand),
                     Label::Fill => assert_eq!(t.0.starts_with('>'), fill),
                     Label::Pour => assert_eq!(t.0.starts_with('>'), !fill),
                 }
+            }
+            let w = a.world_mut();
+            for (slot, border) in w.query::<(&WandSlot, &BorderColor)>().iter(w) {
+                let selected = slot.0 == wand;
+                assert_eq!(border.top == Color::srgb(0.85, 0.74, 0.42), selected);
             }
         }
     }
