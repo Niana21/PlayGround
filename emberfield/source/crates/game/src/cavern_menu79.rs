@@ -7,7 +7,7 @@ use super::*;
 /// Three compositions of the same brief. The build ships the default; the
 /// environment override exists so previews and QA can render each variant.
 pub(super) const VARIANTS: u8 = 3;
-pub(super) const DEFAULT_VARIANT: u8 = 0;
+pub(super) const DEFAULT_VARIANT: u8 = 2;
 
 pub(super) fn current() -> u8 {
     std::env::var("EMBERFIELD_MENU_VARIANT")
@@ -132,28 +132,28 @@ struct DevilPalette {
     fang: [u8; 3],
     metal: [u8; 3],
     metal_dark: [u8; 3],
-    hoof: [u8; 3],
 }
 
+/// The cave foes' own palette: the purple bank with the ink outline, gold
+/// horns and amber eyes taken straight from the enemy sprite sheets.
 const RED_DEVIL: DevilPalette = DevilPalette {
-    membrane: [52, 11, 20],
-    rib: [30, 5, 12],
-    body: [138, 30, 40],
-    shade: [96, 16, 28],
-    light: [172, 52, 58],
-    horn: [216, 198, 170],
-    horn_dark: [150, 132, 110],
-    eye: [255, 210, 74],
-    mouth: [40, 5, 10],
-    fang: [226, 214, 192],
-    metal: [170, 170, 186],
-    metal_dark: [102, 102, 120],
-    hoof: [44, 8, 16],
+    membrane: [42, 40, 62],
+    rib: [74, 68, 100],
+    body: [101, 77, 120],
+    shade: [62, 46, 80],
+    light: [148, 114, 172],
+    horn: [219, 176, 98],
+    horn_dark: [160, 120, 60],
+    eye: [244, 218, 148],
+    mouth: [20, 23, 34],
+    fang: [235, 225, 205],
+    metal: [182, 184, 196],
+    metal_dark: [116, 118, 132],
 };
 
 const SILHOUETTE_DEVIL: DevilPalette = DevilPalette {
     membrane: [12, 7, 18],
-    rib: [7, 4, 12],
+    rib: [26, 16, 34],
     body: [24, 12, 26],
     shade: [16, 8, 18],
     light: [46, 22, 52],
@@ -164,161 +164,80 @@ const SILHOUETTE_DEVIL: DevilPalette = DevilPalette {
     fang: [120, 90, 110],
     metal: [70, 62, 92],
     metal_dark: [46, 40, 62],
-    hoof: [10, 5, 12],
 };
 
-/// The Morning Star himself, drawn upward from the feet at (cx, feet). One
-/// art unit is `s` canvas pixels; the full figure stands about 30 units tall.
-fn satan(p: &mut Paint, cx: f32, feet: f32, s: f32, d: &DevilPalette) {
-    let x = |u: f32| cx + u * s;
-    let y = |v: f32| feet - v * s;
-    // Wings behind everything: two membrane fans with ribs, kept below the
-    // horns so the silhouette reads devil, not sail.
-    for side in [-1., 1.] {
-        tri(
-            p,
-            (x(side * 3.0), y(15.8)),
-            (x(side * 11.5), y(23.5)),
-            (x(side * 7.5), y(14.5)),
-            d.membrane,
-        );
-        tri(
-            p,
-            (x(side * 7.5), y(14.5)),
-            (x(side * 9.8), y(10.8)),
-            (x(side * 3.0), y(11.6)),
-            d.membrane,
-        );
-        thick(
-            p,
-            (x(side * 3.0), y(15.6)),
-            (x(side * 11.2), y(23.2)),
-            0.4,
-            d.rib,
-        );
-        thick(
-            p,
-            (x(side * 3.0), y(15.4)),
-            (x(side * 9.6), y(11.0)),
-            0.4,
-            d.rib,
-        );
-    }
-    // Legs and hooves.
-    for side in [-1., 1.] {
-        span(
-            p,
-            x(side * 2.1) - s * 0.85,
-            x(side * 2.1) + s * 0.85,
-            y(0.) as i32 - 1,
-            d.hoof,
-        );
-        for v in 1..((7.5 * s) as i32) {
-            let vv = v as f32 / s;
-            let w = 0.85 - vv * 0.03;
-            span(
-                p,
-                x(side * 2.1) - w * s,
-                x(side * 2.1) + w * s,
-                y(vv) as i32,
-                d.shade,
-            );
-        }
-    }
-    // Tail curling out to the right, spade tip joined to the curve end.
-    thick(p, (x(2.4), y(7.8)), (x(6.2), y(10.2)), 0.7, d.shade);
-    thick(p, (x(6.2), y(10.2)), (x(8.2), y(14.6)), 0.7, d.shade);
-    tri(
-        p,
-        (x(8.2), y(14.6)),
-        (x(9.4), y(13.4)),
-        (x(7.2), y(13.2)),
-        d.light,
-    );
-    // Torso: a tapering column with a lit left edge, a shaded right edge and
-    // a belt to break the robe read.
-    for step in 0..((18. - 7.) * s) as i32 {
-        let v = 7. + step as f32 / s;
-        let t = (v - 7.) / 11.;
-        let hw = 4.6 - 2.0 * t;
-        span(p, x(-hw), x(hw), y(v) as i32, d.body);
-        span(p, x(-hw), x(-hw + 1.1), y(v) as i32, d.light);
-        span(p, x(hw - 1.1), x(hw), y(v) as i32, d.shade);
-        if (11.5..12.3).contains(&v) {
-            span(p, x(-hw), x(hw), y(v) as i32, d.shade);
-        }
-    }
-    // Arms down-out from the shoulders; the left grips the trident staff.
-    for side in [-1., 1.] {
-        thick(
-            p,
-            (x(side * 4.3), y(16.2)),
-            (x(side * 7.0), y(9.8)),
-            1.2,
-            d.body,
-        );
-        span(
-            p,
-            x(side * 7.0) - s * 0.6,
-            x(side * 7.0) + s * 0.6,
-            y(9.8) as i32,
-            d.shade,
-        );
-    }
-    // Head, ears, brows, eyes, mouth with fangs.
-    ellipse(p, x(0.), y(21.2), 3.1 * s, 2.5 * s, d.body);
-    span(p, x(-1.6), x(1.6), y(19.4) as i32, d.body);
-    span(p, x(-2.5), x(2.5), y(22.1) as i32, d.shade);
-    for side in [-1., 1.] {
-        tri(
-            p,
-            (x(side * 2.6), y(21.4)),
-            (x(side * 3.9), y(21.9)),
-            (x(side * 2.6), y(20.4)),
-            d.body,
-        );
-        span(
-            p,
-            x(side * 1.35) - s * 0.55,
-            x(side * 1.35) + s * 0.55,
-            y(21.7) as i32,
-            d.eye,
-        );
-    }
-    span(p, x(-1.15), x(1.15), y(19.9) as i32, d.mouth);
-    p.dot(x(-0.85) as i32, y(19.75) as i32, d.fang);
-    p.dot(x(0.9) as i32, y(19.75) as i32, d.fang);
-    // Horns curving up-out from the crown.
-    for side in [-1., 1.] {
-        thick(
-            p,
-            (x(side * 1.7), y(23.4)),
-            (x(side * 3.1), y(26.4)),
-            1.0,
-            d.horn,
-        );
-        thick(
-            p,
-            (x(side * 3.1), y(26.4)),
-            (x(side * 4.5), y(29.8)),
-            0.8,
-            d.horn,
-        );
-        p.dot(x(side * 4.5) as i32, y(29.8) as i32, d.horn_dark);
-    }
-    // Trident held in the left hand: solid shaft, crossbar, three prongs.
-    for v in 2..((26. * s) as i32) {
-        let vv = v as f32 / s;
-        span(p, x(-7.6), x(-6.9), y(vv) as i32, d.metal);
-        span(p, x(-7.6), x(-7.35), y(vv) as i32, d.metal_dark);
-    }
-    span(p, x(-8.8), x(-5.7), y(26.) as i32, d.metal);
-    thick(p, (x(-7.25), y(26.)), (x(-7.25), y(30.2)), 0.9, d.metal);
-    thick(p, (x(-8.6), y(26.)), (x(-8.1), y(29.2)), 0.8, d.metal);
-    thick(p, (x(-5.9), y(26.)), (x(-6.4), y(29.2)), 0.8, d.metal);
-    p.dot(x(-7.25) as i32, y(30.2) as i32, d.metal_dark);
-}
+const SATAN_ART: [&str; 40] = [
+    ".......kgkgk.............kgkgk......",
+    "k..k..k.kgggkk.........kkgggk.......",
+    "tkktkktk.kggggk.......kggggk........",
+    "tkktkktk..kggggk.....kggggk.........",
+    "tkktkktk..kgggggkkkkkgggggk.........",
+    "tkktkktkk..kggggmmlmmggggk..k.......",
+    "tkktkktkrk..kggglllllgggk..krkk.....",
+    "tkktkktwwrkkmlllllllllllmkkrwwwkk..k",
+    "tbktwwtwwrrmlllllllllllllmrrwwwwwkkb",
+    "ttttttttwwmmlllllllllllllmmwwwwwwwrb",
+    "kkrttwwwwwmmlllllllllllllmmwwwwwrrrk",
+    ".krttrrwwwmllllgllllllglllmwwwrrwrrk",
+    "..kttwwrrmmmlllelllllleelmmmrrwwrrk.",
+    "..kttrwwwwmmlllelllllleelmmwwwwrrrk.",
+    "..kttwrwwwmmlllllllllllllmmwwwrwrrk.",
+    "..kttwwrwwmmmlllllllllllmmmwwrwwrk..",
+    "..kttrwwrwwmmmmlklllklmmmmwwrwwrrk..",
+    "..kttwrwwwwwmmmkfkkkfkmmmwwwwwrwrk..",
+    "..kttwrwrwwwmdmmlllllmmdmwwwrwrwk...",
+    "..kttkrwwrwdmmdddddddddmmdwrwwrk....",
+    "..kttkkrwwdmmmmlllllllmmmmdwwrkk....",
+    "..kttk.krwdmmmlllllllllmmmdwrkkkk...",
+    "..kttk.krddrmmlllggglllmmrddmdkmmk..",
+    "..kttk.kddkwrmlllggglllmrwmddmdmmmk.",
+    "..kttk.kdk.kkmmllgggllmmkkmddmdmmdmk",
+    "..kttk.kek..kmmlllllllmmkmdkekmmdmmm",
+    "..kttkkddk..kmmmlllllmmmkmdkddmmmmmk",
+    "..kttk.kk....kmmmlllmmmkmdk.kkkmmmk.",
+    "..kttk.......kdddddddddkmdk...kmmk..",
+    "..kttk........kdddddddk.kk....kkk...",
+    "..kttk.......kdddddddddk.......k....",
+    "..kttk.......kdddkkkdddk............",
+    "..kttk.......kdddk.kdddk............",
+    "..kttk.......kkdkk.kkdkk............",
+    "...kk.........kkk...kkk.............",
+    "....................................",
+    "....................................",
+    "....................................",
+    "....................................",
+    "....................................",
+];
 
+/// The Morning Star himself, drawn upward from the feet at (cx, feet). One
+/// art unit is `s` canvas pixels; the sprite stands 40 units tall.
+fn satan(p: &mut Paint, cx: f32, feet: f32, s: i32, d: &DevilPalette) {
+    let (w, h) = (36i32, 40i32);
+    let x0 = (cx - w as f32 * s as f32 / 2.) as i32;
+    let y0 = feet as i32 - h * s;
+    for (row, line) in SATAN_ART.iter().enumerate() {
+        for (col, ch) in line.chars().enumerate() {
+            let c = match ch {
+                'k' => d.mouth,
+                'd' => d.shade,
+                'm' => d.body,
+                'l' => d.light,
+                'e' => d.eye,
+                'g' => d.horn,
+                't' => d.metal,
+                'w' => d.membrane,
+                'r' | 'b' => d.rib,
+                'f' => d.fang,
+                _ => continue,
+            };
+            let px = x0 + col as i32 * s;
+            let py = y0 + row as i32 * s;
+            for dy in 0..s {
+                span(p, px as f32, (px + s) as f32 - 1., py + dy, c);
+            }
+        }
+    }
+}
 fn vault_top(seed: u32, x: i32) -> i32 {
     22 + noise(seed ^ 0x41443031, x, 0, 97, 1) / 26
 }
@@ -469,20 +388,20 @@ pub(super) fn title(bytes: &mut [u8], seed: u32, frame: u64, variant: u8) {
     let angle = frame as f32 * 0.03;
     match variant {
         1 => {
-            pentagram(&mut p, cx as f32 - 10., 108., 66., -angle, true);
+            pentagram(&mut p, cx as f32, 140., 76., -angle, true);
             ledge(&mut p, seed, cx, variant);
-            satan(&mut p, cx as f32, feet as f32, 4., d);
+            satan(&mut p, cx as f32, feet as f32, 3, d);
         }
         2 => {
-            pentagram(&mut p, cx as f32, 156., 60., angle, false);
-            pentagram(&mut p, cx as f32, 143., 30., -angle * 1.6, true);
+            pentagram(&mut p, cx as f32, 140., 80., angle, false);
+            pentagram(&mut p, cx as f32, 140., 90., -angle * 1.6, true);
             ledge(&mut p, seed, cx, variant);
-            satan(&mut p, cx as f32, feet as f32, 4., d);
+            satan(&mut p, cx as f32, feet as f32, 3, d);
         }
         _ => {
-            pentagram(&mut p, cx as f32, 152., 58., angle, false);
+            pentagram(&mut p, cx as f32, 140., 78., angle, false);
             ledge(&mut p, seed, cx, variant);
-            satan(&mut p, cx as f32, feet as f32, 4., d);
+            satan(&mut p, cx as f32, feet as f32, 3, d);
         }
     }
     embers(&mut p, seed, frame, variant);
