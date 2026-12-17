@@ -4,7 +4,7 @@
 pub mod ruins;
 #[path = "cave_sites.rs"]
 mod sites;
-use super::{Biome, Edge, Room, RoutePoint, Scene, World, geology, roll};
+use super::{Biome, Edge, Province, Room, RoutePoint, Scene, World, geology, roll};
 use crate::{
     V2,
     cave::{Cell, Field, H, Matter, W},
@@ -415,10 +415,18 @@ fn detail_materials(w: &World, f: &mut Field) {
         let y = d.pos.y as i32;
         if d.kind == 4 {
             if f.get(x, y).solid() && !f.get(x, y + 1).solid() {
-                let length = 4 + (d.variant % 11) as i32;
+                // Hanging roots curve with depth; timber/mycelium provinces grow
+                // the longest strands. Only Air is filled, never materials.
+                let long = matches!(
+                    Province::at(w.seed, x, y),
+                    Province::Timber | Province::Mycelium
+                );
+                let length = (4 + (d.variant % 11) as i32) * if long { 2 } else { 1 };
+                let dir = if d.variant & 1 == 0 { 1 } else { -1 };
                 for j in 1..length {
-                    if f.get(x + j / 6, y + j) == Matter::Air {
-                        f.put(x + j / 6, y + j, Matter::Wood);
+                    let sway = j * j / 14 * dir;
+                    if f.get(x + sway, y + j) == Matter::Air {
+                        f.put(x + sway, y + j, Matter::Wood);
                     }
                 }
             }
@@ -448,6 +456,32 @@ fn detail_materials(w: &World, f: &mut Field) {
                 Matter::Rock,
             ),
             _ => {}
+        }
+    }
+}
+/// Mine timbering: a horizontal roof beam on the ceiling line, with a decay
+/// gap, applied after every late carve so no pass can strip the supports.
+/// Wood burns and blasts, so beams stay destructible cover, not indestructible.
+fn timbering(w: &World, f: &mut Field) {
+    for r in &w.rooms {
+        if r.biome != Biome::Mine || r.refuge || r.variant % 4 != 1 {
+            continue;
+        }
+        let x = r.center.x as i32;
+        let gap = ((r.variant >> 6) % 21) as i32 - 10;
+        for xx in x - 40..=x + 40 {
+            if let Some((roof, _)) = outline(r, xx) {
+                if (xx - x - gap).abs() < 4 {
+                    continue;
+                }
+                // Beam follows the actual local ceiling: the first solid cell
+                // with air below, near the authored roof line.
+                let ceiling = (roof - 8..=roof + 8)
+                    .find(|&y| f.get(xx, y).solid() && f.get(xx, y + 1) == Matter::Air);
+                if let Some(y) = ceiling {
+                    f.put(xx, y + 1, Matter::Wood);
+                }
+            }
         }
     }
 }
@@ -654,6 +688,7 @@ pub fn rasterize_base(w: &World) -> Field {
     for (p, _) in &w.enemy_spawns {
         f.rect(p.x as i32 - 7, p.y as i32 - 9, 15, 19, Matter::Air);
     }
+    timbering(w, &mut f);
     // Predict loose overburden BEFORE play. The already excavated swept actor
     // reserve carries its spoil away; it must not be kept open by cementing sand.
     // Static rock/wood/competent soil outside the real cuts stay untouched.

@@ -1,9 +1,9 @@
 {
   "all_attempts": [
     {
-      "approach_hp": 79.0,
-      "approach_tick": 4020,
-      "end_hp": 91.0,
+      "approach_hp": 91.0,
+      "approach_tick": 4051,
+      "end_hp": 93.0,
       "index": 2,
       "natural_arrival": true,
       "passed": true,
@@ -13,21 +13,21 @@
           1038.0,
           1379.0
         ],
-        "away_landed_and_recharged_tick": 75,
-        "end_fuel": 98.6664810180664,
-        "end_hp": 91.0,
+        "away_landed_and_recharged_tick": 83,
+        "end_fuel": 98.6666259765625,
+        "end_hp": 93.0,
         "end_phase": 5,
         "end_position": [
           986.0008544921875,
-          1393.9033203125
+          1393.9615478515625
         ],
         "grounded_firing_ticks": 1,
         "home": [
           986.0,
           1393.0
         ],
-        "home_landed_and_recharged_tick": 117,
-        "open_tick": 39,
+        "home_landed_and_recharged_tick": 125,
+        "open_tick": 43,
         "passed": true,
         "passed_in_legacy_1500_budget": true,
         "pilot_policy": "Original far-lip pilot first1500ticks unchanged; remaining1500 retry nearest real blocking cell using same stock resources; no reset/teleport/heal",
@@ -39,11 +39,11 @@
         ],
         "seed": 0,
         "start_right": false,
-        "ticks": 117
+        "ticks": 125
       },
       "seed": 0,
       "start_right": false,
-      "ticks": 4137
+      "ticks": 4176
     },
     {
       "approach_hp": 100.0,
@@ -182,7 +182,7 @@
     },
     {
       "approach_hp": 100.0,
-      "approach_tick": 3024,
+      "approach_tick": 3172,
       "end_hp": 100.0,
       "index": 1,
       "natural_arrival": true,
@@ -198,16 +198,16 @@
         "end_hp": 100.0,
         "end_phase": 5,
         "end_position": [
-          242.00021362304688,
-          1065.9207763671875
+          242.0001983642578,
+          1065.8983154296875
         ],
         "grounded_firing_ticks": 11,
         "home": [
           242.0,
           1065.0
         ],
-        "home_landed_and_recharged_tick": 1883,
-        "open_tick": 1518,
+        "home_landed_and_recharged_tick": 1882,
+        "open_tick": 1548,
         "passed": true,
         "passed_in_legacy_1500_budget": false,
         "pilot_policy": "Original far-lip pilot first1500ticks unchanged; remaining1500 retry nearest real blocking cell using same stock resources; no reset/teleport/heal",
@@ -219,11 +219,11 @@
         ],
         "seed": 778,
         "start_right": false,
-        "ticks": 1883
+        "ticks": 1882
       },
       "seed": 778,
       "start_right": false,
-      "ticks": 4907
+      "ticks": 5054
     },
     {
       "approach_hp": 82.0,

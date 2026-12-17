@@ -3,24 +3,24 @@
   "floors": [
     {
       "cleared_floor": 1,
-      "gold_carried": 486,
-      "hp_after_gate": 93.0,
+      "gold_carried": 484,
+      "hp_after_gate": 70.0,
       "next_floor": 2,
       "next_seed": 2654435769,
       "run_seed": 0,
-      "ticks": 8648,
+      "ticks": 9442,
       "vessel_exactly_carried": true,
       "wands_exactly_carried": true,
       "world_seed": 0
     },
     {
       "cleared_floor": 2,
-      "gold_carried": 1006,
-      "hp_after_gate": 93.0,
+      "gold_carried": 1004,
+      "hp_after_gate": 100.0,
       "next_floor": 3,
       "next_seed": 1013904242,
       "run_seed": 0,
-      "ticks": 9180,
+      "ticks": 8735,
       "vessel_exactly_carried": true,
       "wands_exactly_carried": true,
       "world_seed": 2654435769

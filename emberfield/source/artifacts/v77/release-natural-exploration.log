@@ -1,17 +1,16 @@
-   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
-    Finished `release` profile [optimized] target(s) in 3.90s
+    Finished `release` profile [optimized] target(s) in 0.24s
      Running `target/release/examples/seam_explore65 artifacts/v77/release-natural-exploration.json`
 NATURAL_START seed0 Oil rightfalse homeV2 { x: 986.0, y: 1393.0 } goals327
 PILOT_POLICY swept_lookahead=true
 seed0 tick0 goal0/327 posV2 { x: 306.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 306.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 306.0, y: 149.0 } pilotV2 { x: 306.0, y: 149.0 } groundedfalse idle1
 seed0 tick600 goal39/327 posV2 { x: 353.0085, y: 384.29462 } targetRoutePoint { pos: V2 { x: 345.25, y: 399.94974 }, rest: false } hp100 fuel98.666664 rawV2 { x: 345.25, y: 399.94974 } pilotV2 { x: 345.25, y: 399.94974 } groundedfalse idle6
-seed0 tick1200 goal85/327 posV2 { x: 515.2351, y: 534.90063 } targetRoutePoint { pos: V2 { x: 523.0, y: 547.0 }, rest: true } hp100 fuel98.666664 rawV2 { x: 523.0, y: 547.0 } pilotV2 { x: 523.0, y: 547.0 } groundedfalse idle6
-seed0 tick1800 goal146/327 posV2 { x: 320.21692, y: 755.851 } targetRoutePoint { pos: V2 { x: 298.75, y: 756.8816 }, rest: false } hp91 fuel70.66651 rawV2 { x: 298.75, y: 756.8816 } pilotV2 { x: 298.75, y: 756.8816 } groundedfalse idle1
-seed0 tick2400 goal192/327 posV2 { x: 140.39494, y: 883.1055 } targetRoutePoint { pos: V2 { x: 140.9059, y: 906.875 }, rest: false } hp91 fuel69.333275 rawV2 { x: 140.9059, y: 906.875 } pilotV2 { x: 140.9059, y: 906.875 } groundedfalse idle2
-seed0 tick3000 goal236/327 posV2 { x: 632.0442, y: 1009.94104 } targetRoutePoint { pos: V2 { x: 643.375, y: 1013.84546 }, rest: false } hp70 fuel23.99996 rawV2 { x: 643.375, y: 1013.84546 } pilotV2 { x: 643.375, y: 1013.84546 } groundedfalse idle5
-seed0 tick3600 goal288/327 posV2 { x: 634.4888, y: 1262.5537 } targetRoutePoint { pos: V2 { x: 633.5, y: 1270.5099 }, rest: false } hp76 fuel87.99998 rawV2 { x: 633.5, y: 1270.5099 } pilotV2 { x: 633.5, y: 1270.5099 } groundedfalse idle2
-seed0 Oil rightfalse passtrue phase5 openSome(39) awaySome(75) posV2 { x: 986.00085, y: 1393.9033 } hp91 fuel98.66648
-NATURAL_RESULT seed0 arrivedtrue roundtriptrue hp91 tick4137
+seed0 tick1200 goal84/327 posV2 { x: 495.30658, y: 542.9491 } targetRoutePoint { pos: V2 { x: 505.75, y: 541.82324 }, rest: false } hp91 fuel97.33333 rawV2 { x: 505.75, y: 541.82324 } pilotV2 { x: 501.784, y: 540.40466 } groundedfalse idle60
+seed0 tick1800 goal144/327 posV2 { x: 347.41687, y: 753.92834 } targetRoutePoint { pos: V2 { x: 337.25, y: 756.596 }, rest: false } hp91 fuel81.333206 rawV2 { x: 337.25, y: 756.596 } pilotV2 { x: 337.25, y: 756.596 } groundedfalse idle6
+seed0 tick2400 goal195/327 posV2 { x: 135.16914, y: 943.2913 } targetRoutePoint { pos: V2 { x: 135.11397, y: 959.75 }, rest: false } hp91 fuel25.333294 rawV2 { x: 135.11397, y: 959.75 } pilotV2 { x: 135.11397, y: 959.75 } groundedfalse idle8
+seed0 tick3000 goal237/327 posV2 { x: 662.5987, y: 1020.9429 } targetRoutePoint { pos: V2 { x: 662.0, y: 1017.0 }, rest: true } hp76 fuel10.666667 rawV2 { x: 662.0, y: 1019.0 } pilotV2 { x: 662.0, y: 1019.0 } groundedtrue idle14
+seed0 tick3600 goal298/327 posV2 { x: 632.489, y: 1292.4122 } targetRoutePoint { pos: V2 { x: 630.71234, y: 1309.625 }, rest: false } hp88 fuel58.666607 rawV2 { x: 630.71234, y: 1309.625 } pilotV2 { x: 630.71234, y: 1309.625 } groundedfalse idle1
+seed0 Oil rightfalse passtrue phase5 openSome(43) awaySome(83) posV2 { x: 986.00085, y: 1393.9615 } hp93 fuel98.666626
+NATURAL_RESULT seed0 arrivedtrue roundtriptrue hp93 tick4176
 NATURAL_START seed1 Oil rightfalse homeV2 { x: 550.0, y: 1411.0 } goals303
 PILOT_POLICY swept_lookahead=true
 seed1 tick0 goal0/303 posV2 { x: 615.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 615.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 615.0, y: 149.0 } pilotV2 { x: 615.0, y: 149.0 } groundedfalse idle1
@@ -45,12 +44,12 @@ NATURAL_START seed778 Karst rightfalse homeV2 { x: 242.0, y: 1065.0 } goals239
 PILOT_POLICY swept_lookahead=true
 seed778 tick0 goal0/239 posV2 { x: 597.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 597.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 597.0, y: 149.0 } pilotV2 { x: 597.0, y: 149.0 } groundedfalse idle1
 seed778 tick600 goal32/239 posV2 { x: 752.12695, y: 386.53442 } targetRoutePoint { pos: V2 { x: 739.375, y: 404.71234 }, rest: false } hp100 fuel23.99996 rawV2 { x: 739.375, y: 404.71234 } pilotV2 { x: 752.12695, y: 394.39554 } groundedfalse idle92
-seed778 tick1200 goal70/239 posV2 { x: 279.30756, y: 422.2923 } targetRoutePoint { pos: V2 { x: 278.91623, y: 433.75 }, rest: false } hp100 fuel98.666664 rawV2 { x: 278.91623, y: 433.75 } pilotV2 { x: 278.91623, y: 433.75 } groundedfalse idle4
-seed778 tick1800 goal129/239 posV2 { x: 335.00427, y: 683.5752 } targetRoutePoint { pos: V2 { x: 335.0, y: 696.0 }, rest: false } hp100 fuel59.99994 rawV2 { x: 335.0, y: 696.0 } pilotV2 { x: 335.0, y: 696.0 } groundedfalse idle6
-seed778 tick2400 goal181/239 posV2 { x: 370.00003, y: 908.97455 } targetRoutePoint { pos: V2 { x: 370.0, y: 907.0 }, rest: true } hp94 fuel86.66661 rawV2 { x: 370.0, y: 907.0 } pilotV2 { x: 370.0, y: 907.0 } groundedtrue idle34
-seed778 tick3000 goal238/239 posV2 { x: 241.19453, y: 1062.9437 } targetRoutePoint { pos: V2 { x: 242.0, y: 1065.0 }, rest: true } hp100 fuel50.666615 rawV2 { x: 242.0, y: 1065.0 } pilotV2 { x: 242.0, y: 1065.0 } groundedfalse idle86
-seed778 Karst rightfalse passtrue phase5 openSome(1518) awaySome(1699) posV2 { x: 242.00021, y: 1065.9208 } hp100 fuel98.66662
-NATURAL_RESULT seed778 arrivedtrue roundtriptrue hp100 tick4907
+seed778 tick1200 goal73/239 posV2 { x: 282.27835, y: 451.98383 } targetRoutePoint { pos: V2 { x: 282.0, y: 472.0 }, rest: false } hp100 fuel78.666626 rawV2 { x: 282.0, y: 472.0 } pilotV2 { x: 282.0, y: 472.0 } groundedfalse idle0
+seed778 tick1800 goal131/239 posV2 { x: 334.14383, y: 701.9784 } targetRoutePoint { pos: V2 { x: 333.9142, y: 721.0 }, rest: false } hp100 fuel37.333294 rawV2 { x: 333.9142, y: 721.0 } pilotV2 { x: 333.9142, y: 721.0 } groundedfalse idle0
+seed778 tick2400 goal185/239 posV2 { x: 351.5717, y: 896.9222 } targetRoutePoint { pos: V2 { x: 351.5, y: 911.0 }, rest: false } hp100 fuel98.666664 rawV2 { x: 351.5, y: 911.0 } pilotV2 { x: 351.5, y: 911.0 } groundedfalse idle8
+seed778 tick3000 goal234/239 posV2 { x: 292.90048, y: 1112.4784 } targetRoutePoint { pos: V2 { x: 276.5, y: 1124.6737 }, rest: false } hp94 fuel77.33329 rawV2 { x: 276.5, y: 1124.6737 } pilotV2 { x: 276.5, y: 1124.6737 } groundedfalse idle0
+seed778 Karst rightfalse passtrue phase5 openSome(1548) awaySome(1699) posV2 { x: 242.0002, y: 1065.8983 } hp100 fuel98.66662
+NATURAL_RESULT seed778 arrivedtrue roundtriptrue hp100 tick5054
 NATURAL_START seed123456 Mycelium rightfalse homeV2 { x: 898.0, y: 1105.0 } goals287
 PILOT_POLICY swept_lookahead=true
 seed123456 tick0 goal0/287 posV2 { x: 452.0, y: 149.16112 } targetRoutePoint { pos: V2 { x: 452.0, y: 149.0 }, rest: true } hp100 fuel100 rawV2 { x: 452.0, y: 149.0 } pilotV2 { x: 452.0, y: 149.0 } groundedfalse idle1

@@ -392,6 +392,45 @@ pub(super) fn weather(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
             }
             let z =
                 hash(g.world.seed ^ (x as u32).wrapping_mul(2837) ^ (y as u32).wrapping_mul(947));
+            // Provincial ambient life: fireflies drift through the timber half
+            // of the mine band; fungal spores rise through the mycelium half of
+            // the flooded band. Cosmetic only, every pixel verified Air, no
+            // material, heat, damage, sound or light.
+            let province = Province::at(g.world.seed, x, y);
+            if Biome::at(y as f32) == Biome::Mine
+                && province == Province::Timber
+                && z.is_multiple_of(13)
+            {
+                let age = (g.tick.wrapping_add(z) % 97) as i32;
+                let xx = x + (((z >> 4) % 7) as i32 - 3) * (age % 23) / 11;
+                let yy = y + (((z >> 8) % 5) as i32 - 2) * (age % 17) / 9;
+                if g.field.get(xx, yy) == Matter::Air {
+                    let pulse = if age % 24 < 12 {
+                        [196, 178, 96]
+                    } else {
+                        [96, 88, 54]
+                    };
+                    p.dot(xx - ox, yy - oy, pulse);
+                }
+            } else if Biome::at(y as f32) == Biome::Cistern
+                && province == Province::Mycelium
+                && z.is_multiple_of(9)
+            {
+                let age = (g.tick.wrapping_add(z) % 61) as i32;
+                let xx = x + (((z >> 6) % 5) as i32 - 2) * age / 17;
+                let yy = y - age / 3;
+                if g.field.get(xx, yy) == Matter::Air {
+                    p.dot(
+                        xx - ox,
+                        yy - oy,
+                        if age < 40 {
+                            [142, 122, 168]
+                        } else {
+                            [86, 74, 104]
+                        },
+                    );
+                }
+            }
             let above = g.field.get(x, y - 1);
             match Biome::at(y as f32) {
                 Biome::Mine => {
@@ -821,6 +860,65 @@ mod tests {
             }
         }
         assert_eq!(old, g.field.cells);
+    }
+    #[test]
+    fn provincial_ambient_life_stays_in_its_province_and_air_masked() {
+        let mut g = Cave::new(41);
+        g.field = cave::Field::empty();
+        g.field.rect(6, 241, cave::W as i32 - 12, 1, Matter::Rock);
+        g.field.rect(6, 725, cave::W as i32 - 12, 1, Matter::Rock);
+        let scan = |g: &Cave, ox: i32, oy: i32| {
+            let mut fireflies = std::collections::BTreeSet::new();
+            let mut spores = std::collections::BTreeSet::new();
+            let mut gg = {
+                let mut c = Cave::new(g.world.seed);
+                c.field = g.field.clone();
+                c
+            };
+            for tick in 0..97u32 {
+                gg.tick = tick;
+                let mut b = vec![0; WIDTH * HEIGHT * 4];
+                weather(&mut Paint::new(&mut b), &gg, ox, oy);
+                for y in 0..HEIGHT {
+                    for x in 0..WIDTH {
+                        let i = (y * WIDTH + x) * 4;
+                        if b[i + 3] == 0 {
+                            continue;
+                        }
+                        let (wx, wy) = (x as i32 + ox, y as i32 + oy);
+                        assert_eq!(g.field.get(wx, wy), Matter::Air);
+                        let c = [b[i], b[i + 1], b[i + 2]];
+                        if c == [196, 178, 96] || c == [96, 88, 54] {
+                            assert_eq!(
+                                Province::at(g.world.seed, wx, wy),
+                                Province::Timber,
+                                "firefly outside timber province at {wx},{wy}"
+                            );
+                            fireflies.insert(c);
+                        }
+                        if c == [142, 122, 168] || c == [86, 74, 104] {
+                            assert_eq!(
+                                Province::at(g.world.seed, wx, wy),
+                                Province::Mycelium,
+                                "spore outside mycelium province at {wx},{wy}"
+                            );
+                            spores.insert(c);
+                        }
+                    }
+                }
+            }
+            (fireflies, spores)
+        };
+        let (fireflies, _) = scan(&g, 768, 216);
+        assert!(
+            !fireflies.is_empty(),
+            "timber half of the mine band must glow with fireflies"
+        );
+        let (_, spores) = scan(&g, 0, 700);
+        assert!(
+            !spores.is_empty(),
+            "mycelium half of the flooded band must release spores"
+        );
     }
     #[test]
     fn liquid_alphas_come_from_noita_materials_xml() {

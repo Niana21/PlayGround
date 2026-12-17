@@ -9,7 +9,7 @@
         469.7261657714844
       ],
       "goals": 682,
-      "hp": 82.0,
+      "hp": 91.0,
       "outcome": "Escaped",
       "province": "Timber",
       "reach_index": 0,
@@ -23,7 +23,7 @@
         true
       ],
       "seed": 0,
-      "ticks": 9058
+      "ticks": 9166
     },
     {
       "bypass_midpoint": [
@@ -45,7 +45,7 @@
         true
       ],
       "seed": 42,
-      "ticks": 13759
+      "ticks": 13747
     },
     {
       "bypass_midpoint": [
@@ -67,7 +67,7 @@
         true
       ],
       "seed": 0,
-      "ticks": 8979
+      "ticks": 9496
     },
     {
       "bypass_midpoint": [
@@ -89,7 +89,7 @@
         true
       ],
       "seed": 41,
-      "ticks": 7781
+      "ticks": 8190
     },
     {
       "bypass_midpoint": [
@@ -119,7 +119,7 @@
         1268.750244140625
       ],
       "goals": 698,
-      "hp": 75.0,
+      "hp": 45.0,
       "outcome": "Escaped",
       "province": "Oil",
       "reach_index": 9,
@@ -133,7 +133,7 @@
         true
       ],
       "seed": 0,
-      "ticks": 8836
+      "ticks": 9549
     }
   ],
   "status": "PASS",

@@ -291,6 +291,8 @@ fn combat_text(state: &Run) -> String {
         format!("ВЛАЖНО {:.0}%", g.wetness * 100.)
     } else if g.oil_coat >= cave::combat_materials::ACTIVE {
         format!("МАСЛО {:.0}%", g.oil_coat * 100.)
+    } else if g.blood_coat >= cave::combat_materials::ACTIVE {
+        format!("КРОВЬ {:.0}%", g.blood_coat * 100.)
     } else {
         String::new()
     };
@@ -615,6 +617,38 @@ mod tests {
         assert_eq!(
             root_node(Part::Header, Vec2::new(768., 432.), [0.; 4], true, true).display,
             Display::None
+        );
+    }
+    #[test]
+    fn combat_text_reports_blood_coating_after_wet_and_oil() {
+        let mut a = app();
+        {
+            let mut r = a.world_mut().resource_mut::<Run>();
+            r.cave.wetness = 0.;
+            r.cave.oil_coat = 0.;
+            r.cave.blood_coat = 1.;
+        }
+        let t = combat_text(a.world().resource::<Run>());
+        assert!(t.contains("КРОВЬ 100%"), "status was: {t}");
+        {
+            let mut r = a.world_mut().resource_mut::<Run>();
+            r.cave.wetness = 0.;
+            r.cave.oil_coat = 1.;
+            r.cave.blood_coat = 1.;
+        }
+        assert!(
+            combat_text(a.world().resource::<Run>()).contains("МАСЛО"),
+            "oil keeps priority over blood"
+        );
+        {
+            let mut r = a.world_mut().resource_mut::<Run>();
+            r.cave.wetness = 1.;
+            r.cave.oil_coat = 0.;
+            r.cave.blood_coat = 1.;
+        }
+        assert!(
+            combat_text(a.world().resource::<Run>()).contains("ВЛАЖНО"),
+            "wet keeps priority over blood"
         );
     }
 }

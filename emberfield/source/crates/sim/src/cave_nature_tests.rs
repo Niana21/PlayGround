@@ -269,3 +269,66 @@ fn all_five_chamber_profiles_are_represented() {
     let modes: std::collections::BTreeSet<_> = w.rooms.iter().map(|r| r.variant % 5).collect();
     assert_eq!(modes.len(), 5);
 }
+#[test]
+fn mine_rooms_get_roof_timbering_with_decay_gaps() {
+    let mut found = 0;
+    for seed in 0..24u32 {
+        let w = World::plan(seed);
+        let f = rasterize(&w);
+        for (i, r) in w.rooms.iter().enumerate() {
+            if r.biome != Biome::Mine || r.refuge || r.variant % 4 != 1 {
+                continue;
+            }
+            found += 1;
+            let x = r.center.x as i32;
+            let beam = (-40..=40)
+                .filter(|&dx| match outline(r, x + dx) {
+                    Some((roof, _)) => (roof - 8..=roof + 9)
+                        .any(|y| f.get(x + dx, y) == Matter::Wood && f.get(x + dx, y - 1).solid()),
+                    None => false,
+                })
+                .count();
+            assert!(
+                beam >= 6,
+                "seed {seed} room {i} has only {beam} timber cells"
+            );
+        }
+    }
+    assert!(found > 0, "some seed must roll timbered mine rooms");
+}
+#[test]
+fn hanging_roots_curve_with_depth_and_fill_only_air() {
+    let mut f = Field::empty();
+    for x in 90..110 {
+        f.put(x, 100, Matter::Rock);
+    }
+    let mut w = World::plan(7);
+    w.details = vec![Detail {
+        pos: V2::new(100., 100.),
+        kind: 4,
+        variant: 4,
+    }];
+    detail_materials(&w, &mut f);
+    assert_eq!(f.get(100, 101), Matter::Wood);
+    assert_eq!(f.get(100, 103), Matter::Wood);
+    assert_eq!(f.get(101, 104), Matter::Wood, "sway must start at j=4");
+    assert_eq!(f.get(100, 104), Matter::Air);
+    assert_eq!(f.get(101, 103), Matter::Air);
+}
+#[test]
+fn root_sway_side_follows_the_variant_bit() {
+    for (variant, dx) in [(5, -1), (4, 1)] {
+        let mut f = Field::empty();
+        for x in 90..110 {
+            f.put(x, 100, Matter::Rock);
+        }
+        let mut w = World::plan(7);
+        w.details = vec![Detail {
+            pos: V2::new(100., 100.),
+            kind: 4,
+            variant,
+        }];
+        detail_materials(&w, &mut f);
+        assert_eq!(f.get(100 + dx, 104), Matter::Wood, "variant {variant}");
+    }
+}
