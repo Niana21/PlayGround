@@ -87,8 +87,10 @@ fn grass_is_targetable_and_finite() {
     let mut a = plant(Species::Grass);
     let at = a.plants[0].point(0.5);
     assert!(a.hit(at, false, 5.));
-    assert!(!a.plants[0].alive);
-    assert!(!a.hit(at, false, 5.));
+    // Cut flora no longer vanishes: a stump stays rooted or the blade falls
+    // as physical debris of the same plant.
+    assert!(a.plants[0].alive || !a.branches.is_empty());
+    assert!(a.hit(at, false, 5.));
 }
 #[test]
 fn fire_consumes_finite_fuel_and_heats_ground() {
@@ -335,4 +337,71 @@ fn colony_dies_after_anchor_is_removed() {
     f.put(100, 100, Matter::Air);
     a.tick(&mut f, V2::new(100., 90.), V2::ZERO, 30);
     assert!(!a.colonies[0].alive);
+}
+#[test]
+fn cut_mushroom_keeps_a_living_stump_and_falls_as_frond() {
+    let mut a = plant(Species::Fungus);
+    let at = a.plants[0].point(0.6);
+    assert!(a.hit(at, false, 20.));
+    let p = &a.plants[0];
+    assert!(p.cut, "the plant must be cut, not erased");
+    assert!(p.height < 7.5, "stump must end at the cut");
+    assert!(p.alive, "a tall stump stays rooted");
+    let frond = a
+        .branches
+        .iter()
+        .find(|b| b.kind == BodyKind::Frond)
+        .expect("cut upper part must fall as organic frond");
+    assert_eq!(frond.species, Species::Fungus as u8);
+}
+#[test]
+fn low_cut_mushroom_is_fully_harvested_without_vanishing_debris() {
+    let mut a = plant(Species::Fungus);
+    let at = a.plants[0].point(0.05);
+    assert!(a.hit(at, false, 20.));
+    assert!(!a.plants[0].alive, "a cut at the root leaves no stump");
+    let frond = a
+        .branches
+        .iter()
+        .find(|b| b.kind == BodyKind::Frond)
+        .expect("the whole plant falls as one piece instead of vanishing");
+    assert_eq!(frond.species, Species::Fungus as u8);
+}
+#[test]
+fn severed_ancient_trunk_falls_with_its_crown() {
+    let mut a = plant(Species::Tree);
+    a.plants[0].ancient = true;
+    a.plants[0].height = 60.;
+    let at = a.plants[0].point(0.5);
+    assert!(a.hit(at, false, 30.));
+    assert!(a.plants[0].alive && a.plants[0].cut);
+    let trunks: Vec<_> = a.branches.iter().filter(|b| b.ancient).collect();
+    assert!(!trunks.is_empty(), "the trunk must fall, not vanish");
+    assert!(trunks.iter().all(|b| b.kind == BodyKind::Wood));
+    assert_eq!(
+        trunks.iter().filter(|b| b.crown).count(),
+        1,
+        "only the top piece carries the cap"
+    );
+}
+#[test]
+fn frond_debris_burns_without_becoming_wood_cells() {
+    let mut f = Field::empty();
+    let mut b = Branch::new(
+        V2::new(50., 50.),
+        V2::new(56., 44.),
+        V2::ZERO,
+        7,
+        BodyKind::Frond,
+    );
+    b.heat = 400.;
+    let mut burned = false;
+    for t in 0..400u32 {
+        if b.tick(&mut f, V2::new(900., 900.), V2::ZERO, t) {
+            burned = true;
+            break;
+        }
+    }
+    assert!(burned, "dry frond debris must burn away");
+    assert!(f.cells.iter().all(|c| c.mat != Matter::Wood));
 }

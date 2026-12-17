@@ -296,20 +296,73 @@ pub(super) fn living_flora(p: &mut Paint, game: &Cave, ox: i32, oy: i32) {
     for b in &game.flora.branches {
         let (x, y) = project(b.point(0.));
         let (xx, yy) = project(b.point(1.));
-        let color = if b.kind == BodyKind::Bone {
-            [151, 142, 115]
-        } else if b.heat > 280. {
+        if b.kind == BodyKind::Bone {
+            organic53::bone(p, (x, y), (xx, yy), 0);
+            continue;
+        }
+        if b.ancient {
+            // A severed ancient trunk keeps the standing fungal fold palette,
+            // and its crown falls with the top piece: still the same mushroom.
+            let scorch = b.heat > 280.;
+            for dx in -2_i32..=2 {
+                let fold = (dx + 1).rem_euclid(4);
+                let col = match fold {
+                    0 => [43, 44, 55],
+                    1 => [76, 66, 83],
+                    2 => [102, 80, 105],
+                    _ => [61, 56, 72],
+                };
+                p.line(
+                    x + dx,
+                    y,
+                    xx + dx,
+                    yy,
+                    if scorch { [83, 55, 42] } else { col },
+                );
+            }
+            if b.crown {
+                organic53::crown(p, (xx, yy), 14, b.variant, [65, 133, 145]);
+            }
+            continue;
+        }
+        if b.kind == BodyKind::Frond {
+            // The cut-off part stays the same plant: organic flesh palette by
+            // species, not wood sticks.
+            let col = match b.species {
+                1 => [84, 140, 70],
+                2 => [98, 128, 66],
+                3 => [150, 152, 74],
+                4 => [172, 150, 166],
+                _ => [96, 138, 62],
+            };
+            let col = if b.heat > 180. {
+                [157, 91, 43]
+            } else if b.fuel < 0.5 {
+                [66, 55, 48]
+            } else {
+                col
+            };
+            p.line(x, y, xx, yy, col);
+            p.line(x, y + 1, xx, yy + 1, [col[0] / 2, col[1] / 2, col[2] / 2]);
+            p.dot(
+                xx,
+                yy,
+                [
+                    col[0].saturating_add(18),
+                    col[1].saturating_add(18),
+                    col[2].saturating_add(10),
+                ],
+            );
+            continue;
+        }
+        let color = if b.heat > 280. {
             [83, 55, 42]
         } else {
             [118, 84, 49]
         };
-        if b.kind == BodyKind::Bone {
-            organic53::bone(p, (x, y), (xx, yy), 0);
-        } else {
-            p.line(x, y, xx, yy, color);
-            p.line(x + 1, y, xx + 1, yy, [52, 45, 40]);
-            p.dot(x, y, [146, 116, 78]);
-        }
+        p.line(x, y, xx, yy, color);
+        p.line(x + 1, y, xx + 1, yy, [52, 45, 40]);
+        p.dot(x, y, [146, 116, 78]);
     }
 }
 pub(super) fn remnants(p: &mut Paint, game: &Cave, ox: i32, oy: i32) {
@@ -524,6 +577,50 @@ mod tests {
         let mut bytes = vec![0; WIDTH * HEIGHT * 4];
         living_flora(&mut Paint::new(&mut bytes), &g, ox, oy);
         assert!(bytes.iter().any(|b| *b > 0));
+    }
+    #[test]
+    fn severed_ancient_crown_and_frond_debris_render_as_the_same_plant() {
+        use cave::flora::{BodyKind, Branch, Species};
+        let mut g = Cave::new(41);
+        let a = g.flora.plants.iter().find(|p| p.ancient).unwrap().clone();
+        let ox = a.root.x as i32 - 60;
+        let oy = a.root.y as i32 - 220;
+        let tip = a.point(0.9);
+        let mut crown = Branch::new(a.point(0.6), tip, V2::ZERO, a.variant, BodyKind::Wood);
+        crown.ancient = true;
+        crown.crown = true;
+        let mut frond = Branch::new(
+            V2::new(a.root.x, a.root.y - 20.),
+            V2::new(a.root.x + 4., a.root.y - 26.),
+            V2::ZERO,
+            7,
+            BodyKind::Frond,
+        );
+        frond.species = Species::Fungus as u8;
+        g.flora.plants.clear();
+        g.flora.branches = vec![crown, frond];
+        let mut bytes = vec![0; WIDTH * HEIGHT * 4];
+        living_flora(&mut Paint::new(&mut bytes), &g, ox, oy);
+        let at = |x: f32, y: f32| {
+            let (px, py) = (x as i32 - ox, y as i32 - oy);
+            assert!((0..WIDTH as i32).contains(&px), "px {px}");
+            assert!((0..HEIGHT as i32).contains(&py), "py {py}");
+            let i = (py * WIDTH as i32 + px) as usize * 4;
+            [bytes[i], bytes[i + 1], bytes[i + 2]]
+        };
+        // The falling crown keeps its teal cap at the piece tip.
+        let cap = at(tip.x, tip.y);
+        assert!(
+            cap[1] > cap[2] / 2 && cap[1] > 60,
+            "crown cap missing at {tip:?}: {cap:?}"
+        );
+        // The falling soft piece carries the fungal flesh palette, not wood.
+        let mid = g.flora.branches[1].point(0.5);
+        let flesh = at(mid.x, mid.y);
+        assert!(
+            flesh == [172, 150, 166] || flesh == [86, 75, 83],
+            "frond flesh color {flesh:?}"
+        );
     }
     #[test]
     fn real_flora_renderer_covers_all_species_biomes_and_varied_pigments() {

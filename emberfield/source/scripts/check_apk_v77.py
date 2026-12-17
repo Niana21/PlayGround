@@ -43,7 +43,7 @@ pins=json.loads((A/'compiled-inputs.json').read_text())
 for n,h in pins.items():assert sha((R/n).read_bytes())==h,n
 log=(A/'release-tests-all.log').read_text();assert 'FAILED' not in log and 'test result: ok.' in log
 count=sum(map(int,re.findall(r'test result: ok\. (\d+) passed',log)))
-assert count==1447,count
+assert count==1452,count
 assert 'Finished `dev`' in (A/'release-clippy.log').read_text() and 'error:' not in (A/'release-clippy.log').read_text()
 assert (A/'release-fmt.log').read_text()==''
 assert len(re.findall(r'OUTCOME Escaped', (A/'release-routes.log').read_text()+(A/'release-routes-safe.log').read_text()))==8

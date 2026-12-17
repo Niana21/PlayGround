@@ -236,41 +236,57 @@ impl Flora {
         if !p.alive {
             return;
         }
-        if p.species == Species::Tree
-            && self.branches.len() < DEBRIS_CAP
-            && p.fuel > 0.
-            && p.length() * (1. - t) > 3.
-        {
-            let pieces = ((p.length() * (1. - t) / 36.).ceil() as usize).max(1);
-            if self.branches.len() + pieces > DEBRIS_CAP {
+        // Every species is cut at the impact point: the upper part falls as
+        // physical bodies of the SAME plant (frond flesh for soft flora, wood
+        // only for trunks), and a living stump stays rooted below the cut.
+        let piece_len = p.length() * (1. - t);
+        if self.branches.len() < DEBRIS_CAP && p.fuel > 0. && piece_len > 3. {
+            let ancient = p.ancient;
+            let kind = if p.species == Species::Tree {
+                BodyKind::Wood
+            } else {
+                BodyKind::Frond
+            };
+            let span = if ancient {
+                36.
+            } else if p.species == Species::Tree {
+                24.
+            } else {
+                9.
+            };
+            let pieces = ((piece_len / span).ceil() as usize).max(1);
+            if self.branches.len() + pieces <= DEBRIS_CAP {
+                for j in 0..pieces {
+                    let a = t + (1. - t) * j as f32 / pieces as f32;
+                    let b = t + (1. - t) * (j + 1) as f32 / pieces as f32;
+                    let mut body = Branch::new(
+                        p.point(a),
+                        p.point(b),
+                        V2::new(impulse.clamp(-90., 90.), -12.),
+                        p.variant ^ (j as u32),
+                        kind,
+                    );
+                    body.heat = p.heat;
+                    body.fuel = p.fuel;
+                    body.species = p.species as u8;
+                    body.ancient = ancient;
+                    body.crown = ancient && j + 1 == pieces;
+                    self.branches.push(body);
+                }
+                p.cut = true;
+                p.lost_limbs = u32::MAX;
+                p.height *= t;
+                p.growth = 1.;
+                p.bend = 0.;
+                p.speed = 0.;
+                let stump = if p.species == Species::Tree { 3. } else { 1.5 };
+                if p.height < stump {
+                    p.alive = false;
+                }
                 return;
             }
-            for j in 0..pieces {
-                let a = t + (1. - t) * j as f32 / pieces as f32;
-                let b = t + (1. - t) * (j + 1) as f32 / pieces as f32;
-                let mut body = Branch::new(
-                    p.point(a),
-                    p.point(b),
-                    V2::new(impulse.clamp(-90., 90.), -12.),
-                    p.variant ^ (j as u32),
-                    BodyKind::Wood,
-                );
-                body.heat = p.heat;
-                body.fuel = p.fuel;
-                self.branches.push(body);
-            }
-            p.cut = true;
-            p.lost_limbs = u32::MAX;
-            p.height *= t;
-            p.growth = 1.;
-            p.bend = 0.;
-            p.speed = 0.;
-            if p.height < 3. {
-                p.alive = false;
-            }
-        } else {
-            p.alive = false;
         }
+        p.alive = false;
     }
     /// Called for each <=0.4-cell projectile substep AFTER terrain occlusion.
     pub fn hit(&mut self, at: V2, hot: bool, impulse: f32) -> bool {

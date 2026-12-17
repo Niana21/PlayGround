@@ -85,3 +85,17 @@
 | Свисающие корни изгибаются квадратичной дугой (`j²/14`), сторона изгиба из бита варианта; в Timber/Mycelium вдвое длиннее | `cave_nature.rs::detail_materials` kind 4 | `hanging_roots_curve_with_depth_and_fill_only_air`, `root_sway_side_follows_the_variant_bit` |
 | Провинциальная жизнь: светлячки в Timber (пульсирующие, дрейф у потолка), споры в Mycelium (медленный подъём с покачиванием); только Air-маска, не излучают материал/тепло/свет | `cavern_look57.rs::weather` | `provincial_ambient_life_stays_in_its_province_and_air_masked` |
 | Баг: HUD героя не показывал покрытие кровью (проход 6) — добавлен статус «КРОВЬ n%» с тем же приоритетом, что и в Coating::name | `cavern_hud63.rs::combat_text` | `combat_text_reports_blood_coating_after_wet_and_oil` |
+
+## Дополнение: срез растений — проход 8 (багфикс разрушения флоры)
+
+Баг: при выстреле огромный гриб (древний древовидный экземпляр) распадался на
+деревянные палки, а все мягкие растения просто исчезали (`alive=false`). По
+наблюдениям Noita срезанное растение падает как то же самое растение. Внесено:
+
+| Изменение | Код | Тест |
+|---|---|---|
+| Любое растение срезается в точке попадания: живой пень остаётся под срезом, срезанная часть падает физическим телом | `cave_flora.rs::sever` | `cut_mushroom_keeps_a_living_stump_and_falls_as_frond` |
+| Срез у корня: растение целиком падает одним куском вместо исчезновения | `sever` | `low_cut_mushroom_is_fully_harvested_without_vanishing_debris` |
+| Древний гриб: ствол падает кусками с фиолетовой палитрой складок (как у стоячего ствола), верхний кусок несёт свою шляпку (`crown`) | `sever`, `cavern_biomes.rs::living_flora` | `severed_ancient_trunk_falls_with_its_crown`, `severed_ancient_crown_and_frond_debris_render_as_the_same_plant` |
+| Мягкие растения падают органикой (`BodyKind::Frond`, палитра по виду), а не деревом; горит как сухая флора; не превращается в клетки Wood — лежит как рыхлый обломок | `cave_bodies.rs::BodyKind::Frond`, `Branch.species/ancient/crown` | `frond_debris_burns_without_becoming_wood_cells` |
+| Стрельба по падающим обломкам толкает их (уже существующая ветка веток теперь принимает и органику) | `Flora::hit` | `grass_is_targetable_and_finite` (обновлён) |

@@ -5,6 +5,7 @@ use super::*;
 pub enum BodyKind {
     Wood,
     Bone,
+    Frond,
 }
 #[derive(Clone, Debug)]
 pub struct Branch {
@@ -19,6 +20,11 @@ pub struct Branch {
     pub kind: BodyKind,
     pub rest: u16,
     pub fuel: f32,
+    /// Source flora species for organic falling pieces, so the cut-off part
+    /// stays the same plant it was severed from.
+    pub species: u8,
+    pub ancient: bool,
+    pub crown: bool,
 }
 impl Branch {
     pub fn new(a: V2, b: V2, velocity: V2, variant: u32, kind: BodyKind) -> Self {
@@ -35,16 +41,19 @@ impl Branch {
             kind,
             rest: 0,
             fuel: 1.,
+            species: 0,
+            ancient: false,
+            crown: false,
         }
     }
     pub fn point(&self, t: f32) -> V2 {
         self.pos + V2::new(self.angle.sin(), -self.angle.cos()) * (self.length * (t - 0.5))
     }
     pub fn density(&self) -> f32 {
-        if self.kind == BodyKind::Wood {
-            0.55
-        } else {
-            1.65
+        match self.kind {
+            BodyKind::Wood => 0.55,
+            BodyKind::Frond => 0.38,
+            BodyKind::Bone => 1.65,
         }
     }
     pub fn mass(&self) -> f32 {
@@ -122,7 +131,10 @@ impl Branch {
         if fraction > 0.2 {
             self.heat = (self.heat - 35. * fraction).max(0.);
         }
-        if self.kind == BodyKind::Wood && self.heat > 310. && fraction < 0.2 {
+        if matches!(self.kind, BodyKind::Wood | BodyKind::Frond)
+            && self.heat > 310.
+            && fraction < 0.2
+        {
             self.heat = self.heat.max(500.);
             self.fuel = (self.fuel - 0.009).max(0.);
             let at = self.point(0.6);
@@ -177,7 +189,7 @@ impl Branch {
                     let tangent = V2::new(-normal.y, normal.x);
                     let vt = relative.x * tangent.x + relative.y * tangent.y;
                     let ct = arm.x * tangent.y - arm.y * tangent.x;
-                    let friction = if self.kind == BodyKind::Wood {
+                    let friction = if matches!(self.kind, BodyKind::Wood | BodyKind::Frond) {
                         0.65
                     } else {
                         0.42
@@ -240,6 +252,8 @@ impl Branch {
             self.vel = V2::ZERO;
             self.spin = 0.;
             if self.kind == BodyKind::Wood {
+                // Frond pieces keep lying as loose organic bodies; only wood
+                // bedded into the field becomes permanent Matter::Wood.
                 for k in 0..=self.length.ceil() as usize {
                     let at = self.point(k as f32 / self.length.ceil().max(1.));
                     let (x, y) = (at.x.floor() as i32, at.y.floor() as i32);

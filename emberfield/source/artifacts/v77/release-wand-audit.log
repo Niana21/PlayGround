@@ -1,4 +1,4 @@
    Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
-    Finished `release` profile [optimized] target(s) in 2.87s
+    Finished `release` profile [optimized] target(s) in 3.00s
      Running `target/release/examples/wand_audit62 artifacts/v77/release-wand-audit.json`
 PASS1978368mana/deck/cursorstates:queueoracle/commit/capacity;14recipes
