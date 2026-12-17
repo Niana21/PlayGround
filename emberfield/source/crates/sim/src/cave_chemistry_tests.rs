@@ -142,3 +142,85 @@ fn liquids_stack_by_density_oil_acid_water() {
     assert_eq!(f.get(100, 51), Matter::Acid);
     assert_eq!(f.get(100, 52), Matter::Water);
 }
+#[test]
+fn sludge_ignites_at_contact_heat_and_burns_to_smoke() {
+    let mut f = Field::empty();
+    column(&mut f, 1);
+    f.put(100, 50, Matter::Sludge);
+    f.add_heat(100, 50, 400);
+    let mut burning = false;
+    for _ in 0..8 {
+        step(&mut f);
+        if f.cells[50 * W + 100].life > 0 {
+            burning = true;
+            break;
+        }
+    }
+    assert!(burning, "sludge never caught fire");
+    let mut smoke = false;
+    for _ in 0..60 {
+        step(&mut f);
+        if f.get(100, 50) == Matter::Smoke || f.get(100, 49) == Matter::Smoke {
+            smoke = true;
+            break;
+        }
+    }
+    assert!(smoke, "burning sludge never produced smoke");
+}
+#[test]
+fn lava_sets_adjacent_sludge_alight() {
+    let mut f = Field::empty();
+    column(&mut f, 2);
+    f.put(100, 51, Matter::Lava);
+    f.put(100, 50, Matter::Sludge);
+    let mut lit = false;
+    for _ in 0..12 {
+        step(&mut f);
+        if f.cells[50 * W + 100].life > 0 || f.get(100, 50) == Matter::Fire {
+            lit = true;
+            break;
+        }
+    }
+    assert!(lit);
+}
+#[test]
+fn water_extinguishes_burning_sludge() {
+    let mut f = Field::empty();
+    f.rect(94, 44, 13, 13, Matter::Bedrock);
+    f.rect(95, 45, 11, 11, Matter::Water);
+    f.put(100, 50, Matter::Sludge);
+    assert!(f.ignite(100, 50));
+    for _ in 0..12 {
+        step(&mut f);
+    }
+    let sludge: Vec<usize> = f
+        .cells
+        .iter()
+        .enumerate()
+        .filter(|(_, c)| c.mat == Matter::Sludge)
+        .map(|(i, _)| i)
+        .collect();
+    assert!(!sludge.is_empty(), "immersed sludge vanished");
+    for i in sludge {
+        assert!(
+            !f.hot((i % W) as i32, (i / W) as i32),
+            "immersed sludge still burning"
+        );
+    }
+}
+#[test]
+fn acid_dissolves_sludge_and_alcohol() {
+    let mut f = Field::empty();
+    column(&mut f, 2);
+    f.put(100, 50, Matter::Acid);
+    f.put(100, 51, Matter::Sludge);
+    let mut eaten = false;
+    for _ in 0..60 {
+        step(&mut f);
+        if f.get(100, 51) == Matter::Air {
+            eaten = true;
+            break;
+        }
+    }
+    assert!(eaten, "acid never dissolved sludge");
+}

@@ -112,7 +112,7 @@ impl Contact {
                 out.alcohol |= c.mat == Matter::Alcohol;
                 out.ignites |= c.mat == Matter::Fire
                     || c.mat == Matter::Lava
-                    || matches!(c.mat, Matter::Oil | Matter::Wood) && c.life > 0
+                    || matches!(c.mat, Matter::Oil | Matter::Wood | Matter::Sludge) && c.life > 0
                     || c.heat >= thermal::CONTACT
                         && !matches!(c.mat, Matter::Water | Matter::Steam);
             }

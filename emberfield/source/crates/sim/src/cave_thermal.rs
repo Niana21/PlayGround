@@ -46,6 +46,7 @@ impl Matter {
             Self::Wood => Some(240),
             Self::Oil => Some(180),
             Self::Alcohol => Some(ALCOHOL_HEAT),
+            Self::Sludge => Some(300),
             _ => None,
         }
     }
@@ -75,7 +76,11 @@ impl Field {
             return;
         }
         let wetted = |x: Matter, y: Matter| {
-            x == Matter::Water && matches!(y, Matter::Fire | Matter::Wood | Matter::Oil)
+            x == Matter::Water
+                && matches!(
+                    y,
+                    Matter::Fire | Matter::Wood | Matter::Oil | Matter::Sludge
+                )
         };
         let k = if wetted(ca.mat, cb.mat) || wetted(cb.mat, ca.mat) {
             16

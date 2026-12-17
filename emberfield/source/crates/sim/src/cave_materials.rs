@@ -18,7 +18,7 @@ impl Field {
         let c = self.cells[y as usize * W + x as usize];
         c.mat == Matter::Fire
             || c.mat == Matter::Lava
-            || (matches!(c.mat, Matter::Wood | Matter::Oil) && c.life > 0)
+            || (matches!(c.mat, Matter::Wood | Matter::Oil | Matter::Sludge) && c.life > 0)
     }
     /// Scalding depends on heat, not age; thresholds are game units, not degrees.
     pub fn scalding(&self, x: i32, y: i32) -> bool {
@@ -36,14 +36,17 @@ impl Field {
         let i = y as usize * W + x as usize;
         if matches!(
             self.cells[i].mat,
-            Matter::Wood | Matter::Oil | Matter::Alcohol
+            Matter::Wood | Matter::Oil | Matter::Alcohol | Matter::Sludge
         ) && self.cells[i].life == 0
-            && (self.cells[i].fuel > 0 || self.cells[i].mat == Matter::Alcohol)
+            && (self.cells[i].fuel > 0
+                || matches!(self.cells[i].mat, Matter::Alcohol | Matter::Sludge))
         {
             self.cells[i].life = if self.cells[i].fuel > 0 {
                 self.cells[i].fuel
-            } else {
+            } else if self.cells[i].mat == Matter::Alcohol {
                 tempo::ALCOHOL_LIFE
+            } else {
+                tempo::SLUDGE_LIFE
             };
             let threshold = self.cells[i].mat.ignition_heat().unwrap_or(240);
             self.cells[i].heat = self.cells[i].heat.max(threshold);
@@ -171,7 +174,7 @@ impl Field {
                 if SPARSE
                     && c.heat == 0
                     && !matches!(c.mat, Matter::Fire | Matter::Steam | Matter::Smoke)
-                    && !(matches!(c.mat, Matter::Wood | Matter::Oil) && c.life > 0)
+                    && !(matches!(c.mat, Matter::Wood | Matter::Oil | Matter::Sludge) && c.life > 0)
                 {
                     continue;
                 }
@@ -183,12 +186,15 @@ impl Field {
                 let m = self.cells[i].mat;
                 if m.ignition_heat().is_some_and(|t| self.cells[i].heat >= t)
                     && self.cells[i].life == 0
-                    && (self.cells[i].fuel > 0 || self.cells[i].mat == Matter::Alcohol)
+                    && (self.cells[i].fuel > 0
+                        || matches!(self.cells[i].mat, Matter::Alcohol | Matter::Sludge))
                 {
                     self.cells[i].life = if self.cells[i].fuel > 0 {
                         self.cells[i].fuel
-                    } else {
+                    } else if self.cells[i].mat == Matter::Alcohol {
                         tempo::ALCOHOL_LIFE
+                    } else {
+                        tempo::SLUDGE_LIFE
                     };
                 }
                 if m == Matter::Lava {
@@ -290,7 +296,7 @@ impl Field {
                         return;
                     }
                 }
-                Matter::Alcohol => {
+                Matter::Alcohol | Matter::Sludge => {
                     if self.ignite(x + dx, y + dy) {
                         return;
                     }
@@ -308,8 +314,8 @@ impl Field {
             let chance = match self.get(x + dx, y + dy) {
                 Matter::Soil | Matter::Sand => 5u32,
                 Matter::Gunpowder => 4,
-                Matter::Wood => 3,
-                Matter::Crystal => 2,
+                Matter::Wood | Matter::Sludge => 3,
+                Matter::Crystal | Matter::Alcohol => 2,
                 Matter::Rock => 1,
                 _ => continue,
             };

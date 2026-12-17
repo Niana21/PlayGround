@@ -170,8 +170,8 @@ Symbol table '.dynsym' contains 174 entries:
    166: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_rwlock_unlock@LIBC
    167: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND pthread_rwlock_rdlock@LIBC
    168: 0000000000000000     0 FUNC    GLOBAL DEFAULT   UND fwrite@LIBC
-   169: 00000000011cd764    88 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetInsets
-   170: 00000000011cd7bc    52 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetRefresh
-   171: 00000000011d5014   172 FUNC    GLOBAL DEFAULT    13 android_main
-   172: 000000000296d780    60 FUNC    GLOBAL DEFAULT    13 ANativeActivity_onCreate
-   173: 00000000029582a8    24 FUNC    GLOBAL DEFAULT    13 blake3_compress_in_place_portable
+   169: 00000000011cd7ec    88 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetInsets
+   170: 00000000011cd844    52 FUNC    GLOBAL DEFAULT    13 Java_org_emberfield_prototype_remains_GameActivity_nativeSetRefresh
+   171: 00000000011d509c   172 FUNC    GLOBAL DEFAULT    13 android_main
+   172: 000000000296d994    60 FUNC    GLOBAL DEFAULT    13 ANativeActivity_onCreate
+   173: 00000000029584bc    24 FUNC    GLOBAL DEFAULT    13 blake3_compress_in_place_portable

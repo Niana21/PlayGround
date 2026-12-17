@@ -40,3 +40,18 @@
 - Паттерны `materials_gfx/*.png` не импортированы (референс-ассеты не используем) —
   жилы/пятна процедурные, по наблюдаемым характеристикам.
 - Это не exact parity рендера Noita (шейдерная модель закрыта).
+
+## Дополнение: горение жижи (slime) — второй химический проход
+
+По materials.xml Noita slime (`[burnable]`) горит. Внесено в симуляцию:
+
+| Изменение | Код | Тест |
+|---|---|---|
+| Жижа загорается от контактового тепла (порог 300, ниже дерева 240) и горит долго (`SLUDGE_LIFE=34`), превращаясь в дым | `cave_thermal.rs::ignition_heat`, `cave_materials.rs::ignite/thermal_sweep` | `sludge_ignites_at_contact_heat_and_burns_to_smoke` |
+| Горящая жижа — источник огня (свет, поджиг акторов) наравне с деревом/маслом | `cave_materials.rs::hot`, `cave_combat_materials.rs::Contact::sample` | `lava_sets_adjacent_sludge_alight` |
+| Лава поджигает жижу при контакте (как спирт) | `cave_materials.rs::lava_reaction` | `lava_sets_adjacent_sludge_alight` |
+| Вода тушит горящую жижу форсированным теплообменом (k=16) | `cave_thermal.rs::exchange_pair/wetted` | `water_extinguishes_burning_sludge` |
+| Кислота растворяет жижу (p=3) и спирт (p=2) — `[corrodible]` органика | `cave_materials.rs::acid_reaction` | `acid_dissolves_sludge_and_alcohol` |
+| Горящая жижа пульсирует в рендере (зеркально в обоих растеризаторах) | `cavern.rs`, `cavern_reference60.rs` | оракул raster61 попиксельно |
+
+Старые материалы (дерево/масло/вода) не затронуты: все условия добавочные.

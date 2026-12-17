@@ -255,7 +255,7 @@ fn material_finish(game: &Cave, x: i32, y: i32, mat: Matter, mut color: [u8; 3])
         color[1] = color[1].saturating_add(glow / 4);
         color[2] = color[2].saturating_sub(glow / 5);
     }
-    if matches!(mat, Matter::Wood | Matter::Oil) && game.field.hot(x, y) {
+    if matches!(mat, Matter::Wood | Matter::Oil | Matter::Sludge) && game.field.hot(x, y) {
         let pulse = if (x + y + game.tick as i32 / 4).rem_euclid(5) < 2 {
             35
         } else {
