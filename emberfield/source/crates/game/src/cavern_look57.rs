@@ -138,9 +138,107 @@ pub(super) fn forest(seed: u32, x: i32, y: i32, mut c: [u8; 3]) -> [u8; 3] {
     }
     c
 }
+/// Noita-style per-material surface animation for the new chemical liquids.
+/// Deterministic per (tick, x, y); the frozen-era liquids fall through to the
+/// historical water/oil logic unchanged.
+fn new_liquid_surface(g: &Cave, x: i32, m: Matter) -> Option<usize> {
+    let t = (g.tick / 4) as i32;
+    Some(match m {
+        // Glowing cracks drifting slowly over a darker crust.
+        Matter::Lava => {
+            let drift = (x + t / 2).rem_euclid(53);
+            if drift < 4 && hash((x as u32) ^ (t as u32) ^ 0x1a7a) & 3 < 2 {
+                4
+            } else if drift < 4 {
+                3
+            } else {
+                2
+            }
+        }
+        // Fast acid fizz.
+        Matter::Acid => {
+            let fizz = (x * 5 + t * 3).rem_euclid(17);
+            if fizz < 2 {
+                4
+            } else if fizz < 6 {
+                3
+            } else {
+                2
+            }
+        }
+        // Slow dark ripples.
+        Matter::Blood => {
+            let ripple = (x + t).rem_euclid(31);
+            if ripple < 2 { 3 } else { 1 }
+        }
+        // Murk: mostly flat with rare slow swirls.
+        Matter::Sludge => {
+            let murk = (x / 2 + t / 3).rem_euclid(23);
+            if murk < 2 { 2 } else { 1 }
+        }
+        // Clear and quicker than water.
+        Matter::Alcohol => {
+            let q = (x + t * 2).rem_euclid(19);
+            if q < 2 { 4 } else { 3 }
+        }
+        _ => return None,
+    })
+}
+/// Noita-style body animation for the new chemical liquids: lava convection
+/// hotspots, acid bubbles, murk swirls. Frozen-era liquids return None.
+fn new_liquid_body(g: &Cave, x: i32, y: i32, m: Matter) -> Option<usize> {
+    let t = (g.tick / 4) as i32;
+    Some(match m {
+        Matter::Lava => {
+            let blob = (x / 7 + y / 5 - t / 2).rem_euclid(11);
+            if blob < 2 {
+                3
+            } else if blob < 4 {
+                2
+            } else {
+                1
+            }
+        }
+        Matter::Acid => {
+            let fizz = hash((x as u32) ^ ((y as u32) << 8) ^ ((t as u32).wrapping_mul(7))) % 23;
+            if fizz < 2 {
+                4
+            } else if fizz < 6 {
+                3
+            } else {
+                2
+            }
+        }
+        Matter::Blood => {
+            if (x + y).rem_euclid(17) < 2 && t % 3 == 0 {
+                2
+            } else {
+                1
+            }
+        }
+        Matter::Sludge => {
+            if (x / 3 - y + t / 4).rem_euclid(19) < 2 {
+                2
+            } else {
+                1
+            }
+        }
+        Matter::Alcohol => {
+            if (x + t).rem_euclid(13) < 2 {
+                3
+            } else {
+                2
+            }
+        }
+        _ => return None,
+    })
+}
 pub(super) fn liquid_index(g: &Cave, x: i32, y: i32, m: Matter, top: bool) -> usize {
     let tick = (g.tick / 4) as i32;
     if top {
+        if let Some(i) = new_liquid_surface(g, x, m) {
+            return i;
+        }
         let q = (x + tick).rem_euclid(if m == Matter::Water { 29 } else { 47 });
         return if q < 3 {
             4
@@ -149,6 +247,9 @@ pub(super) fn liquid_index(g: &Cave, x: i32, y: i32, m: Matter, top: bool) -> us
         } else {
             3
         };
+    }
+    if let Some(i) = new_liquid_body(g, x, y, m) {
+        return i;
     }
     if m == Matter::Water && g.field.get(x - 2, y) != m && g.field.get(x + 2, y) != m {
         return if (y - tick * 2 + x.rem_euclid(3)).rem_euclid(13) < 3 {
@@ -208,6 +309,56 @@ pub(super) fn wet_glints(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
                 if dy > 2 {
                     p.dot(x - ox, y + dy - 1 - oy, [32, 65, 81]);
                 }
+            }
+        }
+    }
+}
+/// Cosmetic embers above exposed Lava and fizz bubbles above exposed Acid.
+/// Pixel-only, seeded phases; never emit material, heat, damage, sound or
+/// light, and every lit pixel is verified Air, like wet_glints.
+pub(super) fn chemical_glints(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
+    for y in (oy..oy + HEIGHT as i32).step_by(4) {
+        for x in (ox..ox + WIDTH as i32).step_by(4) {
+            let m = g.field.get(x, y);
+            if !matches!(m, Matter::Lava | Matter::Acid) || g.field.get(x, y + 1) != Matter::Air {
+                continue;
+            }
+            let z =
+                hash(g.world.seed ^ (x as u32).wrapping_mul(1913) ^ (y as u32).wrapping_mul(733));
+            if !z.is_multiple_of(3) {
+                continue;
+            }
+            let rising = m == Matter::Lava;
+            let span: i32 = if rising { 23 } else { 9 };
+            let age = (g.tick.wrapping_add(z) % (span as u32 + 7)) as i32;
+            if age > span {
+                continue;
+            }
+            let dy = if rising {
+                age * age / 12 + 1
+            } else {
+                age / 2 + 1
+            };
+            let mut clear = true;
+            for yy in y + 1..=y + dy {
+                if g.field.get(x, yy) != Matter::Air {
+                    clear = false;
+                    break;
+                }
+            }
+            if !clear {
+                continue;
+            }
+            let color = if rising {
+                let r = (248 - dy * 8).max(120);
+                let gr = (132 - dy * 4).max(36);
+                [r as u8, gr as u8, 26]
+            } else {
+                [96, 190, 70]
+            };
+            p.dot(x - ox, y + dy - oy, color);
+            if rising && dy > 3 {
+                p.dot(x - ox, y + dy - 1 - oy, [96, 42, 18]);
             }
         }
     }
@@ -401,6 +552,31 @@ mod tests {
                 }
             }
         }
+        assert_eq!(old, g.field.cells);
+    }
+    #[test]
+    fn chemical_glints_are_air_masked_and_nonmutating() {
+        let mut g = Cave::new(41);
+        g.field = cave::Field::empty();
+        g.field.rect(40, 40, 130, 1, Matter::Lava);
+        g.field.rect(170, 40, 130, 1, Matter::Acid);
+        g.field.rect(40, 49, 260, 4, Matter::Rock);
+        let old = g.field.cells.clone();
+        let mut any = false;
+        for tick in [0, 5, 12, 28, 40, u32::MAX] {
+            g.tick = tick;
+            let mut b = vec![0; WIDTH * HEIGHT * 4];
+            chemical_glints(&mut Paint::new(&mut b), &g, 0, 0);
+            for y in 0..HEIGHT {
+                for x in 0..WIDTH {
+                    if b[(y * WIDTH + x) * 4 + 3] != 0 {
+                        any = true;
+                        assert_eq!(g.field.get(x as i32, y as i32), Matter::Air);
+                    }
+                }
+            }
+        }
+        assert!(any, "glints should render somewhere over the liquids");
         assert_eq!(old, g.field.cells);
     }
     #[test]

@@ -1533,18 +1533,21 @@ fn palette(m: Matter) -> [[u8; 3]; 5] {
 fn shade(m: Matter, index: usize, biome: Biome, level: usize) -> [u8; 3] {
     let level = (level / 4 * 4).min(31);
     let mut c = palette(m)[index];
-    if m == Matter::Rock {
+    if matches!(m, Matter::Rock | Matter::Soil | Matter::Sand) {
+        let deep = m == Matter::Rock;
         match biome {
             Biome::Mine => {}
             Biome::Cistern => {
-                c[0] = c[0].saturating_sub(9);
-                c[1] = c[1].saturating_add(6);
-                c[2] = c[2].saturating_add(20);
+                // Flooded cool tint: strong for rock, softer for loose ground.
+                c[0] = c[0].saturating_sub(if deep { 9 } else { 5 });
+                c[1] = c[1].saturating_add(if deep { 6 } else { 3 });
+                c[2] = c[2].saturating_add(if deep { 20 } else { 12 });
             }
             Biome::Cinders => {
-                c[0] = c[0].saturating_add(18);
-                c[1] = c[1].saturating_sub(7);
-                c[2] = c[2].saturating_add(15);
+                // Warm ash-and-ember tint.
+                c[0] = c[0].saturating_add(if deep { 18 } else { 10 });
+                c[1] = c[1].saturating_sub(if deep { 7 } else { 4 });
+                c[2] = c[2].saturating_add(if deep { 15 } else { 8 });
             }
         }
     }
@@ -2159,6 +2162,7 @@ fn render(
     regions56::rear(&mut p, game, ox, oy);
     biomes::ambience(&mut p, game, ox, oy);
     look57::wet_glints(&mut p, game, ox, oy);
+    look57::chemical_glints(&mut p, game, ox, oy);
     // Non-colliding shards/fungi are anchored to surviving real terrain.
     // Wood branches/roots and rubble are physical cells, not these sprites.
     for detail in &game.world.details {
