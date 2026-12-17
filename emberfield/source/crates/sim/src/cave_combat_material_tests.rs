@@ -101,6 +101,7 @@ fn water_immediately_extinguishes_without_extra_damage() {
     let mut s = Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 3.,
     };
     assert_eq!(s.tick(water(), 0), 0.);
@@ -112,6 +113,7 @@ fn water_washes_oil_over_time_not_an_infinite_flag() {
     let mut s = Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 0.,
     };
     for _ in 0..12 {
@@ -138,6 +140,7 @@ fn continuous_water_wins_over_adjacent_oil_and_fire() {
     let mut s = Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 3.,
     };
     let c = Contact {
@@ -156,6 +159,7 @@ fn coatings_dry_in_bounded_active_time() {
     let mut s = Coating {
         wet: 1.,
         oil: 1.,
+        blood: 0.,
         burning: 0.,
     };
     for _ in 0..400 {
@@ -169,6 +173,7 @@ fn no_double_damage_standing_in_fire() {
         let mut s = Coating {
             wet: 0.,
             oil: 1.,
+            blood: 0.,
             burning: 0.,
         };
         for _ in 0..120 {
@@ -181,6 +186,7 @@ fn scald_is_not_ignition_and_is_not_negated_by_wetness() {
     let mut s = Coating {
         wet: 1.,
         oil: 0.,
+        blood: 0.,
         burning: 0.,
     };
     let d = s.tick(
@@ -199,6 +205,7 @@ fn mineral_guard_has_no_persistent_combustion_but_takes_old_contact_damage() {
     let mut s = Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 3.,
     };
     assert_eq!(s.tick(fire(), 4), 8. * STEP);
@@ -257,6 +264,7 @@ fn invalid_coordinates_and_coatings_remain_bounded() {
     let mut s = Coating {
         wet: f32::NAN,
         oil: f32::INFINITY,
+        blood: 0.,
         burning: f32::NAN,
     };
     s.tick(Contact::default(), 0);
@@ -267,6 +275,7 @@ fn buried_actor_takes_only_previous_crushing_damage() {
     let mut s = Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 3.,
     };
     assert_eq!(
@@ -337,6 +346,7 @@ fn distant_sleep_freezes_status_as_well_as_previous_enemy_clock() {
     c.foes[0].coating = Coating {
         wet: 0.5,
         oil: 0.8,
+        blood: 0.,
         burning: 1.,
     };
     let before = c.foes[0];
@@ -374,6 +384,7 @@ fn single_hot_spell_does_not_erase_full_wet_protection() {
     let mut s = Coating {
         wet: 1.,
         oil: 0.,
+        blood: 0.,
         burning: 0.,
     };
     s.heat_hit(0, 1.);
@@ -453,4 +464,58 @@ fn hot_blast_uses_existing_shield_map_for_status_too() {
     c.blast(V2::new(110., 100.), 10, true);
     assert!(c.foes[0].coating.on_fire());
     assert!(c.foes[0].hp < 100.);
+}
+#[test]
+fn blood_contact_coats_slowly_dries_and_water_washes_it() {
+    let mut f = Field::empty();
+    f.rect(90, 120, 12, 2, Matter::Blood);
+    let c = Contact::body(&f, V2::new(95., 118.), 4);
+    assert!(c.blood);
+    let mut s = Coating::default();
+    s.surface_tick(c, 0);
+    assert_eq!(s.blood, 1.);
+    assert_eq!(s.name(), "В КРОВИ");
+    let mut dried = s;
+    for _ in 0..400 {
+        dried.surface_tick(Contact::default(), 0);
+    }
+    assert!(dried.blood < ACTIVE);
+    assert_eq!(dried.name(), "");
+    s.surface_tick(water(), 0);
+    for _ in 0..40 {
+        s.surface_tick(water(), 0);
+    }
+    assert!(s.blood < ACTIVE);
+    assert_eq!(s.name(), "МОКРЫЙ");
+}
+#[test]
+fn blood_coating_is_inert_fuel_wise() {
+    let mut s = Coating::default();
+    s.surface_tick(
+        Contact {
+            blood: true,
+            ..Default::default()
+        },
+        0,
+    );
+    assert_eq!(s.blood, 1.);
+    for _ in 0..100 {
+        assert_eq!(s.tick(Contact::default(), 0), 0.);
+        assert!(!s.on_fire());
+    }
+}
+#[test]
+fn blood_coating_never_hides_simultaneous_oil_status() {
+    let mut s = Coating::default();
+    s.surface_tick(
+        Contact {
+            blood: true,
+            oil: true,
+            ..Default::default()
+        },
+        0,
+    );
+    assert_eq!(s.oil, 1.);
+    assert_eq!(s.blood, 1.);
+    assert_eq!(s.name(), "В МАСЛЕ");
 }

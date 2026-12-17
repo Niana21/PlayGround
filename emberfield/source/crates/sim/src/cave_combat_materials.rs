@@ -28,6 +28,7 @@ pub fn submerged(f: &Field, p: V2, half_height: i32) -> bool {
 pub struct Coating {
     pub wet: f32,
     pub oil: f32,
+    pub blood: f32,
     pub burning: f32,
 }
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -42,6 +43,7 @@ pub struct Contact {
     pub acid: bool,
     pub sludge: bool,
     pub alcohol: bool,
+    pub blood: bool,
 }
 impl Contact {
     /// Exact actor footprint. A solid burial cannot be used as permission to wash through a wall.
@@ -69,6 +71,7 @@ impl Contact {
                     Matter::Acid => out.acid = true,
                     Matter::Sludge => out.sludge = true,
                     Matter::Alcohol => out.alcohol = true,
+                    Matter::Blood => out.blood = true,
                     m if m.solid() => {
                         return Self {
                             buried: true,
@@ -110,6 +113,7 @@ impl Contact {
                 out.acid |= c.mat == Matter::Acid;
                 out.sludge |= c.mat == Matter::Sludge;
                 out.alcohol |= c.mat == Matter::Alcohol;
+                out.blood |= c.mat == Matter::Blood;
                 out.ignites |= c.mat == Matter::Fire
                     || c.mat == Matter::Lava
                     || matches!(c.mat, Matter::Oil | Matter::Wood | Matter::Sludge) && c.life > 0
@@ -131,6 +135,8 @@ impl Coating {
             "МОКРЫЙ"
         } else if self.oil >= ACTIVE {
             "В МАСЛЕ"
+        } else if self.blood >= ACTIVE {
+            "В КРОВИ"
         } else {
             ""
         }
@@ -155,12 +161,18 @@ impl Coating {
         let clean = |v: f32, max: f32| if v.is_finite() { v.clamp(0., max) } else { 0. };
         self.wet = (clean(self.wet, 1.) - STEP * 0.16).max(0.);
         self.oil = (clean(self.oil, 1.) - STEP * 0.10).max(0.);
+        self.blood = (clean(self.blood, 1.) - STEP * 0.08).max(0.);
         self.burning = clean(self.burning, tempo::OILY_BURN);
         if c.water {
             self.wet = 1.;
             self.oil = (self.oil - STEP * 3.).max(0.);
+            self.blood = (self.blood - STEP * 3.).max(0.);
             self.burning = 0.;
         } else {
+            if c.blood {
+                // Noita liquid_stains: blood coats the body and dries slowly.
+                self.blood = 1.;
+            }
             if c.oil {
                 self.oil = 1.;
                 self.wet = (self.wet - STEP).max(0.);

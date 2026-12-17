@@ -441,6 +441,7 @@ pub struct Cave {
     pub exchange: Option<(V2, Wand)>,
     pub wetness: f32,
     pub oil_coat: f32,
+    pub blood_coat: f32,
     pub burning: f32,
     pub burn_tick: f32,
     pub last_damage: &'static str,
@@ -529,6 +530,7 @@ impl Cave {
             flask: flask::Flask::default(),
             wetness: 0.,
             oil_coat: 0.,
+            blood_coat: 0.,
             burning: 0.,
             burn_tick: 0.,
             last_damage: "",
@@ -864,6 +866,7 @@ impl Cave {
         let mut coating = combat_materials::Coating {
             wet: self.wetness,
             oil: self.oil_coat,
+            blood: self.blood_coat,
             burning: self.burning,
         };
         coating.surface_tick(
@@ -876,6 +879,7 @@ impl Cave {
                 acid: surface_contact.acid,
                 sludge: surface_contact.sludge,
                 alcohol: surface_contact.alcohol,
+                blood: surface_contact.blood,
                 ..Default::default()
             },
             0,
@@ -888,6 +892,7 @@ impl Cave {
         }
         self.wetness = coating.wet;
         self.oil_coat = coating.oil;
+        self.blood_coat = coating.blood;
         self.burning = coating.burning;
         // Noita-style chemical contact: lava always ignites and burns hard,
         // acid corrodes, toxic sludge poisons. Water washes all coatings.
@@ -1248,6 +1253,7 @@ impl Cave {
                 self.fieldwork.defeated[foe.kind.min(4) as usize].saturating_add(1);
             self.gold = self.gold.saturating_add(8);
             self.spark(foe.pos, 4, 10);
+            self.spawn_blood(foe.pos, 4);
         }
         let seals = self.world.seals;
         for (i, r) in seals.iter().enumerate() {
@@ -1663,6 +1669,25 @@ mod tests {
         c.step(Controls::default());
         assert!(c.foes.is_empty());
         assert!(c.shots.is_empty());
+    }
+    #[test]
+    fn defeated_foes_splash_blood_into_open_air() {
+        let mut c = Cave::fixture(41);
+        let mut f = c.foes[1];
+        f.pos = V2::new(85., 112.);
+        f.origin = f.pos;
+        f.hp = 0.1;
+        f.warning = 0.01;
+        f.locked_aim = V2::new(-1., 0.);
+        c.foes = vec![f];
+        c.field.put(85, 112, Matter::Fire);
+        c.step(Controls::default());
+        assert!(c.foes.is_empty());
+        assert!(
+            (-2..=2)
+                .any(|dx| { (-2..=1).any(|dy| c.field.get(85 + dx, 112 + dy) == Matter::Blood) }),
+            "a defeated foe must splash liquid blood"
+        );
     }
     #[test]
     fn ignored_hits_do_not_overwrite_fatal_damage_cause() {

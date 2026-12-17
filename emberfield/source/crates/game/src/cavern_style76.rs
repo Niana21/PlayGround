@@ -86,10 +86,10 @@ fn coat(
     size: (usize, usize),
     at: (i32, i32),
     flip: bool,
-    wet: f32,
-    oil: f32,
+    stains: (f32, f32, f32),
 ) {
-    if wet < 0.01 && oil < 0.01 {
+    let (wet, oil, blood) = stains;
+    if wet < 0.01 && oil < 0.01 && blood < 0.01 {
         return;
     }
     let (w, h) = size;
@@ -100,22 +100,26 @@ fn coat(
             if a == 0 {
                 continue;
             }
-            // Independent interleaved clusters: simultaneous oil remains legible.
+            // Independent interleaved clusters: simultaneous coatings remain legible.
             let water = (x + 2 * y) % 7 == 0 && wet >= 0.01;
             let oily = (2 * x + y) % 9 == 2 && oil >= 0.01;
-            if water || oily {
-                let (c, strength) = if oily {
-                    ([119, 84, 127], oil)
-                } else {
-                    ([79, 143, 156], wet)
-                };
-                p.write_coverage(
-                    at.0 + x as i32,
-                    at.1 + y as i32,
-                    c,
-                    (a as f32 * 155. / 255. * strength.clamp(0., 1.)).round() as u8,
-                );
-            }
+            let bloodied = (3 * x + y) % 11 == 4 && blood >= 0.01;
+            let (c, strength) = if oily {
+                ([119, 84, 127], oil)
+            } else if water {
+                ([79, 143, 156], wet)
+            } else if bloodied {
+                // Noita blood wang aa830000.
+                ([131, 0, 0], blood)
+            } else {
+                continue;
+            };
+            p.write_coverage(
+                at.0 + x as i32,
+                at.1 + y as i32,
+                c,
+                (a as f32 * 155. / 255. * strength.clamp(0., 1.)).round() as u8,
+            );
         }
     }
 }
@@ -128,7 +132,14 @@ pub(super) fn hero(p: &mut Paint, g: &Cave, at: (i32, i32), walking: usize) {
         None
     };
     sprite(p, top, (16, 24), raw, g.facing_left, tint);
-    coat(p, raw, (16, 24), top, g.facing_left, g.wetness, g.oil_coat);
+    coat(
+        p,
+        raw,
+        (16, 24),
+        top,
+        g.facing_left,
+        (g.wetness, g.oil_coat, g.blood_coat),
+    );
 }
 pub(super) fn enemy(p: &mut Paint, g: &Cave, f: &cave::Foe, at: (i32, i32)) {
     let clock = look57::enemy_clock(f, g.tick, g.world.seed);
@@ -159,8 +170,7 @@ pub(super) fn enemy(p: &mut Paint, g: &Cave, f: &cave::Foe, at: (i32, i32)) {
         (24, 24),
         (at.0 - 12, at.1 - 12),
         flip,
-        f.coating.wet,
-        f.coating.oil,
+        (f.coating.wet, f.coating.oil, f.coating.blood),
     );
     // Shared individual clock avoids synchronized appendages on idle foes.
     graphics74::anatomy(p, f, at, clock);
@@ -546,6 +556,22 @@ mod tests {
         let mut a = canvas();
         hero(&mut Paint::new(&mut a), &g, (90, 90), 0);
         g.wetness = 1.;
+        let mut b = canvas();
+        hero(&mut Paint::new(&mut b), &g, (90, 90), 0);
+        assert!(a != b);
+        assert!(
+            a.chunks_exact(4)
+                .zip(b.chunks_exact(4))
+                .all(|(a, b)| a[3] == b[3])
+        );
+    }
+    #[test]
+    fn blood_coating_does_not_create_rectangular_or_floating_pixels() {
+        let mut g = lab();
+        g.invuln = 0.;
+        let mut a = canvas();
+        hero(&mut Paint::new(&mut a), &g, (90, 90), 0);
+        g.blood_coat = 1.;
         let mut b = canvas();
         hero(&mut Paint::new(&mut b), &g, (90, 90), 0);
         assert!(a != b);

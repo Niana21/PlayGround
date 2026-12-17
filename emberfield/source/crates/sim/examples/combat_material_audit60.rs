@@ -67,6 +67,7 @@ fn main() {
         let mut s = Coating {
             wet: 0.,
             oil: 1.,
+            blood: 0.,
             burning: 3.5,
         };
         for _ in 0..30 {

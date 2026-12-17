@@ -97,6 +97,7 @@ fn mixed_wet_oil_only_burns_while_in_fire() {
     let mut w = combat_materials::Coating {
         wet: 1.,
         oil: 1.,
+        blood: 0.,
         burning: 0.,
     };
     w.tick(contact_fire(), 0);
@@ -109,6 +110,7 @@ fn submersion_wins_over_oily_surface_and_heat() {
     let mut w = combat_materials::Coating {
         wet: 0.,
         oil: 1.,
+        blood: 0.,
         burning: 4.,
     };
     w.surface_tick(

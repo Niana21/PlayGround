@@ -3,7 +3,7 @@ Verifying alignment of /workspace/game/EMBERFIELD-0.77.0.apk (4)...
      180 classes.dex (OK - compressed)
      944 classes2.dex (OK - compressed)
    16384 lib/arm64-v8a/libemberfield.so (OK)
-49672681 AndroidManifest.xml (OK - compressed)
-49673984 res/drawable/icon.png (OK)
-49675912 resources.arsc (OK)
+49673065 AndroidManifest.xml (OK - compressed)
+49674368 res/drawable/icon.png (OK)
+49676296 resources.arsc (OK)
 Verification successful
