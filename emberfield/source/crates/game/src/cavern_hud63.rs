@@ -23,7 +23,7 @@ fn wand_accent(i: usize) -> Color {
         _ => Color::srgb(0.64, 0.80, 0.69),
     }
 }
-fn wand_slot(parent: &mut ChildSpawnerCommands, font: &Handle<Font>, i: usize, state: &Run) {
+fn wand_slot(parent: &mut ChildSpawnerCommands, icons: &icons::Icons, i: usize, state: &Run) {
     let selected = i == state.wand;
     let mana = state.cave.wands[i].mana;
     let max = state.cave.wands[i].maximum.max(1.);
@@ -64,10 +64,18 @@ fn wand_slot(parent: &mut ChildSpawnerCommands, font: &Handle<Font>, i: usize, s
                 bevy::ui::FocusPolicy::Pass,
             ))
             .with_children(|inner| {
-                inner.spawn(text(
-                    &(i + 1).to_string(),
-                    font,
-                    if selected { 15. } else { 13. },
+                inner.spawn((
+                    ImageNode {
+                        image: icons.wand[i].clone(),
+                        color: Color::WHITE,
+                        ..default()
+                    },
+                    Node {
+                        width: px(30),
+                        height: px(30),
+                        ..default()
+                    },
+                    bevy::ui::FocusPolicy::Pass,
                 ));
                 inner.spawn((
                     WandMana(i),
@@ -80,6 +88,71 @@ fn wand_slot(parent: &mut ChildSpawnerCommands, font: &Handle<Font>, i: usize, s
                     BorderRadius::all(px(2)),
                 ));
             });
+        });
+}
+
+/// Dock face: gradient plate + pixel icon + label. One tap fires the action.
+fn dock_button(
+    parent: &mut ChildSpawnerCommands,
+    font: &Handle<Font>,
+    icons: &icons::Icons,
+    icon: Handle<Image>,
+    label: &str,
+    tag: Option<Label>,
+    action: Action,
+) {
+    parent
+        .spawn((
+            Button,
+            action,
+            Node {
+                padding: UiRect::axes(px(9), px(7)),
+                min_height: px(44),
+                min_width: px(44),
+                column_gap: px(6),
+                align_items: AlignItems::Center,
+                border: UiRect::all(px(1)),
+                ..default()
+            },
+            BorderRadius::all(px(7)),
+            BackgroundColor(Color::srgb(0.13, 0.20, 0.23)),
+            BorderColor::all(Color::srgb(0.45, 0.55, 0.48)),
+        ))
+        .with_children(|p| {
+            p.spawn((
+                ImageNode {
+                    image: icons.plate.clone(),
+                    color: Color::srgb(0.32, 0.46, 0.44),
+                    ..default()
+                },
+                Node {
+                    position_type: PositionType::Absolute,
+                    left: px(0),
+                    right: px(0),
+                    top: px(0),
+                    bottom: px(0),
+                    ..default()
+                },
+                BorderRadius::all(px(7)),
+                bevy::ui::FocusPolicy::Pass,
+            ));
+            p.spawn((
+                ImageNode {
+                    image: icon,
+                    color: Color::WHITE,
+                    ..default()
+                },
+                Node {
+                    width: px(22),
+                    height: px(22),
+                    ..default()
+                },
+                bevy::ui::FocusPolicy::Pass,
+            ));
+            match tag {
+                Some(l) => p.spawn((text(label, font, 12.), l)),
+                None => p.spawn(text(label, font, 12.)),
+            };
         });
 }
 fn root_node(part: Part, size: Vec2, insets: [f32; 4], menu: bool, _touch: bool) -> Node {
@@ -121,36 +194,12 @@ fn label_value(label: Label, state: &Run) -> String {
         }),
     }
 }
-fn mode_button(
-    parent: &mut ChildSpawnerCommands,
-    font: &Handle<Font>,
-    label: Label,
-    state: &Run,
-    action: Action,
-) {
-    parent
-        .spawn((
-            Button,
-            action,
-            Node {
-                padding: UiRect::axes(px(9), px(7)),
-                min_height: px(44),
-                min_width: px(44),
-                border: UiRect::all(px(1)),
-                ..default()
-            },
-            BackgroundColor(Color::srgb(0.13, 0.20, 0.23)),
-            BorderColor::all(Color::srgb(0.45, 0.55, 0.48)),
-        ))
-        .with_children(|p| {
-            p.spawn((text(&label_value(label, state), font, 12.), label));
-        });
-}
 #[allow(clippy::too_many_arguments, clippy::type_complexity)]
 pub(super) fn update(
     mut commands: Commands,
     state: Res<Run>,
     font: Res<Typeface>,
+    icons: Res<icons::Icons>,
     touch: Res<touch_ui::Enabled>,
     time: Res<Time>,
     window: Single<&Window, With<PrimaryWindow>>,
@@ -197,7 +246,7 @@ pub(super) fn update(
                 })
                 .with_children(|row| {
                     for i in 0..3 {
-                        wand_slot(row, &font.0, i, &state);
+                        wand_slot(row, &icons, i, &state);
                     }
                 });
                 dock.spawn(Node {
@@ -205,29 +254,73 @@ pub(super) fn update(
                     ..default()
                 })
                 .with_children(|row| {
-                    small_button(row, &font.0, "КАРТА", Action::Chart);
-                    small_button(row, &font.0, "РУНЫ", Action::Workshop);
-                    small_button(row, &font.0, "МЕНЮ", Action::Pause);
+                    dock_button(
+                        row,
+                        &font.0,
+                        &icons,
+                        icons.chart.clone(),
+                        "КАРТА",
+                        None,
+                        Action::Chart,
+                    );
+                    dock_button(
+                        row,
+                        &font.0,
+                        &icons,
+                        icons.runes.clone(),
+                        "РУНЫ",
+                        None,
+                        Action::Workshop,
+                    );
+                    dock_button(
+                        row,
+                        &font.0,
+                        &icons,
+                        icons.menu.clone(),
+                        "МЕНЮ",
+                        None,
+                        Action::Pause,
+                    );
                 });
                 dock.spawn(Node {
                     column_gap: px(5),
                     ..default()
                 })
                 .with_children(|row| {
-                    small_button(row, &font.0, "ТОЛЧОК", Action::Kick);
-                    small_button(row, &font.0, "ПРОБА", Action::Probe);
-                    mode_button(
+                    dock_button(
                         row,
                         &font.0,
-                        Label::Fill,
-                        &state,
+                        &icons,
+                        icons.kick.clone(),
+                        "ТОЛЧОК",
+                        None,
+                        Action::Kick,
+                    );
+                    dock_button(
+                        row,
+                        &font.0,
+                        &icons,
+                        icons.probe.clone(),
+                        "ПРОБА",
+                        None,
+                        Action::Probe,
+                    );
+                    dock_button(
+                        row,
+                        &font.0,
+                        &icons,
+                        icons.fill.clone(),
+                        &label_value(Label::Fill, &state),
+                        Some(Label::Fill),
                         Action::Flask(cave::flask::Action::Fill),
                     );
-                    mode_button(
+                    dock_button(
                         row,
                         &font.0,
-                        Label::Pour,
-                        &state,
+                        &icons,
+                        icons.pour.clone(),
+                        &label_value(Label::Pour, &state),
+                        Some(Label::Pour),
                         Action::Flask(cave::flask::Action::Pour),
                     );
                 });
@@ -465,6 +558,10 @@ mod tests {
             previous_pos,
         })
         .insert_resource(Typeface(Handle::default()))
+        .insert_resource({
+            let mut images = Assets::<Image>::default();
+            icons::setup(&mut images)
+        })
         .insert_resource(touch_ui::Enabled(true))
         .insert_resource(Time::<()>::default())
         .init_resource::<expedition73::Book>()
@@ -548,6 +645,31 @@ mod tests {
                 assert_eq!(border.top == Color::srgb(0.85, 0.74, 0.42), selected);
             }
         }
+    }
+    #[test]
+    fn dock_slots_carry_wand_icons_and_plate_faces() {
+        let mut a = app();
+        a.update();
+        let w = a.world_mut();
+        let wand_ids: Vec<_> = w
+            .resource::<icons::Icons>()
+            .wand
+            .iter()
+            .map(|h| h.id())
+            .collect();
+        let plate_id = w.resource::<icons::Icons>().plate.id();
+        let mut wand_icons = 0;
+        let mut plates = 0;
+        for n in w.query::<&ImageNode>().iter(w) {
+            if wand_ids.contains(&n.image.id()) {
+                wand_icons += 1;
+            }
+            if n.image.id() == plate_id {
+                plates += 1;
+            }
+        }
+        assert_eq!(wand_icons, 3);
+        assert!(plates >= 7, "dock buttons must face the gradient plate");
     }
     #[test]
     fn dirty_selection_refreshes_text_without_waiting_a_tenth_second() {

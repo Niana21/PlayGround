@@ -31,6 +31,8 @@ mod cover_lab66;
 mod flask_lab59;
 #[path = "cavern_hud63.rs"]
 mod hud63;
+#[path = "cavern_icons.rs"]
+mod icons;
 #[path = "cavern_landscape75.rs"]
 mod landscape75;
 #[path = "cavern_lighting67.rs"]
@@ -841,6 +843,7 @@ fn setup(
     interact::setup(&mut commands);
     vitals::setup(&mut commands);
     commands.insert_resource(Typeface(font));
+    commands.insert_resource(icons::setup(&mut images));
 }
 #[allow(clippy::too_many_arguments)]
 fn buttons(

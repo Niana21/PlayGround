@@ -1,4 +1,3 @@
-   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
-    Finished `release` profile [optimized] target(s) in 2.69s
+    Finished `release` profile [optimized] target(s) in 0.21s
      Running `target/release/examples/flask_audit59 artifacts/v77/release-flask-audit.json`
 PASS2x720finite_roundtrip_ticks+360water/firecontrolcomparison/oilfuelconserved

@@ -102,7 +102,7 @@
  "assets/sprites/atlas.png": "4f4709a3e732d22499bcd61249cbba9cf1e5e34952e0559782051646a47473b5",
  "assets/sprites/ui-frame.png": "66c9491973fe79f1b980bbe38b5412293ee36312361f20f46b396a9f53a44517",
  "crates/game/Cargo.toml": "7e764fdb4d9967bfecb88bba032eac074f67d7146d634e646aa6f58b8d0567b3",
- "crates/game/src/cavern.rs": "b3e2527f8f06cf6ba13bc2f88392c61c0fdd38d91551b1621fe9b2673be8a178",
+ "crates/game/src/cavern.rs": "6658f5c4d482468307dfc6ed1004ba95db70c5ce469a32179c4ba36751cbe5e2",
  "crates/game/src/cavern_access_lab65.rs": "1b04dce846ad874be083d633d23c4416df5b7785948ed851d32405959c782401",
  "crates/game/src/cavern_art52.rs": "496265bffb8b84aba0448348bf54437c76f9a51ee736eed887726b32768bb917",
  "crates/game/src/cavern_biomes.rs": "99eb830e8387ab4f34666c0cc784f295626ac1debdb62873090bfdd4cfdfd130",
@@ -119,7 +119,8 @@
  "crates/game/src/cavern_forecast74.rs": "2c00d554343d2347e1cbc9a01885aebacf9e008b07631efafe72f6c5c4995dec",
  "crates/game/src/cavern_graphics73.rs": "c4f633ed1a90a727894cda9be7455960a346c47e8ec19bf1fc616fd5d8e89bad",
  "crates/game/src/cavern_graphics74.rs": "1469dd842d9c53c741c29721999a332c410f060895558a2e0e24c297a7aed171",
- "crates/game/src/cavern_hud63.rs": "552f1597dc048381d04122d6e122084a14e98add143b87fb9d1485f13f94246a",
+ "crates/game/src/cavern_hud63.rs": "e587a29424808b6a2032b45346e1db3e56611676ed9a630483b5355fdbb60250",
+ "crates/game/src/cavern_icons.rs": "45867830b37773e0b585b41176aa595f4d60d49c99c06903721389614f5e56d3",
  "crates/game/src/cavern_interact.rs": "178a8f590556142f6eaabaaeb26647f0a98a237147bd8fff253a49f265a6a816",
  "crates/game/src/cavern_landscape75.rs": "425f91fc77b5c0238a7ec9ec1c37f74b6aeb677064840905d080bd413249e0f6",
  "crates/game/src/cavern_light71_tests.rs": "98ddd1bfebf170a4ab18d4c5ab5d607a116ebbdc3c274ca74257087b2419973b",
@@ -330,5 +331,5 @@
  "crates/sim/tests/treasure_capacity.rs": "e10cb424312518ddd1046cca086838d38aeb09943b9f88b0566d1615bac6da2d",
  "crates/sim/tests/treasure_readability.rs": "dd318bc78971fc811858224e77ff88dc2aa430d272b5d9b41bdec127fbf8f1d0",
  "crates/sim/tests/vows.rs": "ee29d58cbfd12ca51939267a4c912234ab95dba2ce9e1e48521821010cdda24c",
- "scripts/check_apk_v77.py": "a3a4680efba1c157f22dc9388689b4dd60b70bdf4c11fdbad1809dc3e64f5418"
+ "scripts/check_apk_v77.py": "b7fa727df26d758dc7145b52ef6f918c93aacfe4c1659ee964264f9b2a61facf"
 }
