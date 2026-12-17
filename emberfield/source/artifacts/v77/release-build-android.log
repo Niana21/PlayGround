@@ -1,5 +1,6 @@
+   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
    Compiling emberfield v0.77.0 (/workspace/game/source/crates/game)
-    Finished `android` profile [optimized] target(s) in 7.36s
+    Finished `android` profile [optimized] target(s) in 11.13s
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 Observed package id 'platform-tools' in inconsistent location '/opt/android/sdk/platform-tools-2' (Expected '/opt/android/sdk/platform-tools')

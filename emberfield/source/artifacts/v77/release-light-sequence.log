@@ -1,4 +1,4 @@
-    Finished `test` profile [unoptimized] target(s) in 0.55s
+    Finished `test` profile [unoptimized] target(s) in 0.53s
      Running unittests src/lib.rs (target/debug/build/emberfield/3c337c07564ddcf3/out/emberfield-3c337c07564ddcf3)
 
 running 1 test

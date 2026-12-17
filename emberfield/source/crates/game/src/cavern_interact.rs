@@ -15,7 +15,7 @@ pub(super) enum Spot {
 }
 
 /// Nearest reachable interaction right now: a wand find beats reclaiming the
-/// retained previous wand; the bottom gate appears only with every seal.
+/// retained previous wand; the bottom portal is open without seals.
 pub(super) fn spot(game: &Cave) -> Option<(Spot, V2)> {
     if game.outcome != Outcome::Playing {
         return None;

@@ -2528,7 +2528,7 @@ fn interface(
                 } else if state.editor {
                     workshop_panel72(panel,&font.0,&state,short);
                 } else if state.menu {
-                    panel.spawn(text("0.77 / ПОСЛЕДНЯЯ СМЕНА\n\nНайди три печати в трёх слоях.\nОткрой врата внизу — спустись глубже.\n\nТайники хранят жезлы и золото.\nУбежища дают передышку и выбор.\n\nРастения растут в почве.\nДеревья можно срубить и поджечь.\n\nЗабег пока не сохраняется.",&font.0,if short {11.}else{14.}));
+                    panel.spawn(text("0.77 / ПОСЛЕДНЯЯ СМЕНА\n\nПортал вниз стоит на дне карты и открыт сразу.\nСпускайся глубже без сборов.\n\nТайники хранят жезлы и золото.\nУбежища дают передышку и выбор.\n\nРастения растут в почве.\nДеревья можно срубить и поджечь.\n\nЗабег пока не сохраняется.",&font.0,if short {11.}else{14.}));
                     button(panel,&font.0,"СПУСТИТЬСЯ / ENTER",Action::Start);
                 } else if state.paused {
                     panel.spawn(text("МИР ОСТАНОВЛЕН · ФИТИЛИ НА ПАУЗЕ",&font.0,if short{10.}else{13.}));
@@ -2540,7 +2540,7 @@ fn interface(
                     ] {panel.spawn(Node{column_gap:px(5),..default()}).with_children(|row|{for (label,action) in pair {small_button(row,&font.0,label,action);}});}
                     small_button(panel,&font.0,if metrics.enabled{"МЕТРИКИ: ВКЛ"}else{"МЕТРИКИ: ВЫКЛ"},Action::Metrics);
                 } else {
-                    panel.spawn(text(&format!("ПЕЧАТИ {}/3 · ЗОЛОТО {}\n{}\nR — новый мир. Тот же seed — отдельной кнопкой.",state.cave.relics.iter().filter(|v|**v).count(),state.cave.gold,if state.cave.outcome==Outcome::Dead {state.cave.last_damage} else {"Три печати открыли спуск глубже. Снаряжение, золото и здоровье сохранятся."}),&font.0,if short {12.} else {15.}));
+                    panel.spawn(text(&format!("ПЕЧАТИ {}/3 · ЗОЛОТО {}\n{}\nR — новый мир. Тот же seed — отдельной кнопкой.",state.cave.relics.iter().filter(|v|**v).count(),state.cave.gold,if state.cave.outcome==Outcome::Dead {state.cave.last_damage} else {"Портал на дне ведёт глубже. Снаряжение, золото и здоровье сохранятся."}),&font.0,if short {12.} else {15.}));
                     panel.spawn(text(&state.cave.journey.summary(),&font.0,if short{9.}else{12.}));
                     panel.spawn(text(expedition73::lesson(&state.cave),&font.0,if short{9.}else{12.}));
                     if state.cave.outcome==Outcome::Escaped || state.cave.deep_gate_open() {panel.spawn(Node{column_gap:px(6),..default()}).with_children(|row|{small_button(row,&font.0,"ГЛУБЖЕ / ENTER",Action::Descend);small_button(row,&font.0,"ВЕРНУТЬСЯ С ЖУРНАЛОМ",Action::Home);});}

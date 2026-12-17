@@ -334,12 +334,7 @@ fn combat_text(state: &Run) -> String {
     } else if g.breath < 80. {
         format!("ВОЗДУХ {:.0}%", g.breath)
     } else if g.pos.y >= cave::depth::DEEP_GATE_Y {
-        let carried = g.relics.iter().filter(|v| **v).count();
-        if carried == 3 {
-            String::from("ВРАТА ВНИЗ ОТКРЫТЫ · РУКА → ГЛУБЖЕ")
-        } else {
-            format!("ДНО ГЛУБИН · ВРАТА ЗАПЕЧАТАНЫ · ПЕЧАТИ {}/3", carried)
-        }
+        String::from("ПОРТАЛ ВНИЗ ОТКРЫТ · РУКА → ГЛУБЖЕ")
     } else if g
         .offers
         .iter()
