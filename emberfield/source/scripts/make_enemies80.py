@@ -85,6 +85,7 @@ def main():
                 output.extend(dst.tobytes())
                 preview.paste(dst, ((frame % 6) * W, (province_index * KINDS + kind) * H))
     OUTPUT.write_bytes(output)
+    preview = preview.resize((preview.width * 2, preview.height * 2), Image.Resampling.NEAREST)
     preview.save(PREVIEW)
     manifest = {
         "version": "0.80.0",
