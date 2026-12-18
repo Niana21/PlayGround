@@ -1,0 +1,49 @@
+name: Emberfield verify-only (compile + tests + clippy)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/133f0f40-playground
+
+permissions:
+  contents: read
+
+concurrency:
+  group: emberfield-verify-only-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Rust compile, clippy and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: emberfield/source
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.90.0
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: emberfield/source -> target
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Run Clippy with warnings denied
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Run all Rust tests
+        run: cargo test --locked --workspace --all-targets
+      - name: Validate pixel-art and localization assets
+        run: python scripts/check_assets.py
+      - name: Stress-check world graph and raster generation
+        run: cargo run --locked -p emberfield-sim --example world_audit -- "${RUNNER_TEMP}/ember-world-audit"
+      - name: Audit biome populations and finite material stocks
+        run: cargo run --locked -p emberfield-sim --example biome_audit46 -- "${RUNNER_TEMP}/biome-audit.json"
+      - name: Audit six provinces and vessel interactions
+        run: cargo run --locked -p emberfield-sim --example province_audit55 -- "${RUNNER_TEMP}/province-audit.json"
