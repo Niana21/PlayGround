@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets" / "cave"
 SOURCE = ASSETS / "enemies52.rgba"
 OUTPUT = ASSETS / "enemies80.rgba"
-PREVIEW = ASSETS / "enemies80.png"
+PREVIEW = ASSETS / "enemies80-preview.png"
 MANIFEST = ASSETS / "art80-manifest.json"
 
 W = H = 24
