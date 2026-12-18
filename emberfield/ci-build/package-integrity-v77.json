@@ -1,0 +1,31 @@
+{
+  "version": "0.77.0",
+  "version_code": 78,
+  "orientation": "sensorLandscape",
+  "application_id": "org.emberfield.prototype.remains",
+  "launcher_label": "Emberfield Expedition 0.77",
+  "apk_bytes": 51298444,
+  "aab_bytes": 15679674,
+  "apk_sha256": "6e228914a39296188dd425a07db6aea644dd178a5e5f3adbff8708784dafc4dd",
+  "aab_sha256": "d360405b010def55e8990950abb8ec1796037409fc7580ee5a564b41ca6b8849",
+  "native_sha256": "fc03640cfd18e964be41f524da6dda7e0b08d8a93d91a333ebe1b08a710642f3",
+  "native_identical_in_apk_and_aab": true,
+  "embedded_pixel_assets_match_source": true,
+  "zip_crc_ok": true,
+  "apk_signature_valid": true,
+  "apk_16k_zipalign": true,
+  "elf_load_alignments": [
+    "0x4000",
+    "0x4000",
+    "0x4000",
+    "0x4000"
+  ],
+  "debug_hooks_absent": true,
+  "aab_unsigned": true,
+  "certificate_sha256": "37029cb8dee5410ef81b39992ddbb3570dc5249947bc96676f842f5e0a64000c",
+  "expected_certificate_pinned": false,
+  "launcher_icon_pixels_match_source": true,
+  "immersive_activity_dex_and_jni_present": true,
+  "resizeable_activity": true,
+  "physical_android_tested": false
+}
