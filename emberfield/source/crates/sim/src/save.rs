@@ -213,11 +213,9 @@ mod tests {
     #[test]
     fn supported_intermediate_versions_migrate_to_current_version() {
         for version in [2, 3] {
-            let profile = Profile::decode(&encoded_with(
-                "version",
-                serde_json::Value::from(version),
-            ))
-            .unwrap();
+            let profile =
+                Profile::decode(&encoded_with("version", serde_json::Value::from(version)))
+                    .unwrap();
             assert_eq!(profile.version, 4);
         }
     }
@@ -225,22 +223,17 @@ mod tests {
     #[test]
     fn decoder_rejects_unsupported_versions_and_invalid_settings() {
         for version in [0, 5] {
-            assert!(Profile::decode(&encoded_with(
-                "version",
-                serde_json::Value::from(version),
-            ))
-            .is_err());
+            assert!(
+                Profile::decode(&encoded_with("version", serde_json::Value::from(version),))
+                    .is_err()
+            );
         }
 
         let mut talents = serde_json::to_value(Profile::default()).unwrap();
         talents["talents"][3] = serde_json::Value::from(6);
         assert!(Profile::decode(&talents.to_string()).is_err());
 
-        assert!(Profile::decode(&encoded_with(
-            "fps_limit",
-            serde_json::Value::from(45),
-        ))
-        .is_err());
+        assert!(Profile::decode(&encoded_with("fps_limit", serde_json::Value::from(45),)).is_err());
     }
 
     #[test]
