@@ -4,7 +4,29 @@ use thermal::*;
 fn energy(f: &Field) -> u64 {
     f.cells.iter().map(|c| c.enthalpy() as u64).sum()
 }
-fn mats() -> [Matter; 12] {
+fn mats() -> [Matter; 18] {
+    [
+        Matter::Air,
+        Matter::Rock,
+        Matter::Soil,
+        Matter::Sand,
+        Matter::Water,
+        Matter::Oil,
+        Matter::Wood,
+        Matter::Fire,
+        Matter::Steam,
+        Matter::Smoke,
+        Matter::Crystal,
+        Matter::Bedrock,
+        Matter::Lava,
+        Matter::Acid,
+        Matter::Sludge,
+        Matter::Blood,
+        Matter::Alcohol,
+        Matter::Gunpowder,
+    ]
+}
+fn mixed_reaction_mats() -> [Matter; 12] {
     [
         Matter::Air,
         Matter::Rock,
@@ -497,7 +519,8 @@ fn mixed_ticks_do_not_refill_chemical_fuel_or_create_unbudgeted_heat() {
     for y in 41..59 {
         for x in 91..109 {
             let h = hash((y * W + x) as u32);
-            let mat = mats()[h as usize % 12];
+            let mixed_mats = mixed_reaction_mats();
+            let mat = mixed_mats[h as usize % mixed_mats.len()];
             f.put(x as i32, y as i32, mat);
             f.add_heat(x as i32, y as i32, (h % 900) as u16);
         }
