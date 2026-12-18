@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   # Isolate each commit so a newer PR update cannot silently cancel a useful build.
-  group: emberfield-source-081-${{ github.event.pull_request.number || github.ref }}-${{ github.event.pull_request.head.sha || github.sha }}
+  group: emberfield-source-081-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: false
 
 jobs:
