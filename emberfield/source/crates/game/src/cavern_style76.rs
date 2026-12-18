@@ -143,7 +143,8 @@ pub(super) fn hero(p: &mut Paint, g: &Cave, at: (i32, i32), walking: usize) {
 }
 pub(super) fn enemy(p: &mut Paint, g: &Cave, f: &cave::Foe, at: (i32, i32)) {
     let clock = look57::enemy_clock(f, g.tick, g.world.seed);
-    let frame = (biome_index(Biome::at(f.origin.y)) * 5 + f.kind.min(4) as usize) * 6
+    let province = Province::at(g.world.seed, f.origin.x as i32, f.origin.y as i32);
+    let frame = (province as usize * 5 + f.kind.min(4) as usize) * 6
         + (clock as usize / 4) % 6;
     let i = frame * 2304;
     let raw = &art52::ENEMIES[i..i + 2304];
