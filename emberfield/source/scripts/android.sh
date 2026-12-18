@@ -37,6 +37,6 @@ if [[ "${GRADLE_OFFLINE:-0}" == 1 ]]; then GRADLE_ARGS+=(--offline); fi
 export JAVA_OPTS="${JAVA_OPTS:--Xms16m -Xmx64m -XX:+UseSerialGC -XX:ReservedCodeCacheSize=32m}"
 (cd android && ./gradlew "${GRADLE_ARGS[@]}" --no-daemon clean assembleDebug)
 (cd android && ./gradlew "${GRADLE_ARGS[@]}" --no-daemon bundleRelease)
-cp android/app/build/outputs/apk/debug/app-debug.apk artifacts/emberfield-0.26.0-arm64-debug.apk
-cp android/app/build/outputs/bundle/release/app-release.aab artifacts/emberfield-0.26.0-arm64-unsigned.aab
+cp android/app/build/outputs/apk/debug/app-debug.apk artifacts/emberfield-0.77.0-arm64-debug.apk
+cp android/app/build/outputs/bundle/release/app-release.aab artifacts/emberfield-0.77.0-arm64-unsigned.aab
 echo 'Debug APK is for testing. AAB is unsigned and NOT ready for store upload.'
