@@ -158,13 +158,14 @@ fn scanline_hoisting_preserves_pixels_at_biome_boundaries() {
     let layer = emberfield_sim::cave_world::LAYER_HEIGHT as i32;
     for kind in 0..4 {
         let (mut g, base) = fixture(kind);
+        let observer_x = g.pos.x + 0.375;
         for boundary in [grid_top, grid_top + layer, grid_top + 2 * layer] {
             for delta in [-1, 0, 1] {
                 let origin_y = boundary + delta;
                 let cam = V2::new(base.x, (origin_y + HEIGHT as i32 / 2) as f32);
                 // Fractional observer coordinates exercise the exact same
                 // floating-point light curve before and after row hoisting.
-                g.pos = V2::new(g.pos.x + 0.375, boundary as f32 + 0.25);
+                g.pos = V2::new(observer_x, boundary as f32 + 0.25);
                 g.tick = 17;
                 let mut reference = vec![0; WIDTH * HEIGHT * 4];
                 let mut optimized = reference.clone();
