@@ -1,9 +1,9 @@
 //! Original authored sprite families and bounded, terrain-occluded emissive cues.
 use super::*;
-pub(super) const ENEMIES: &[u8] = include_bytes!("../../../assets/cave/enemies52.rgba");
+pub(super) const ENEMIES: &[u8] = include_bytes!("../../../assets/cave/enemies80.rgba");
 pub(super) const PROPS: &[u8] = include_bytes!("../../../assets/cave/props54.rgba");
-pub(super) fn enemy(p: &mut Paint, at: (i32, i32), kind: u8, tick: u32, biome: Biome, flash: bool) {
-    let frame = (biome_index(biome) * 5 + kind.min(4) as usize) * 6 + (tick as usize / 4) % 6;
+pub(super) fn enemy(p: &mut Paint, at: (i32, i32), kind: u8, tick: u32, province: Province, flash: bool) {
+    let frame = (province as usize * 5 + kind.min(4) as usize) * 6 + (tick as usize / 4) % 6;
     let i = frame * 24 * 24 * 4;
     p.sprite_tint(
         (at.0 - 12, at.1 - 12),
@@ -116,11 +116,31 @@ mod tests {
     use super::*;
     #[test]
     fn every_authored_enemy_frame_is_bounded_binary_alpha_and_nonempty() {
-        assert_eq!(ENEMIES.len(), 3 * 5 * 6 * 24 * 24 * 4);
+        assert_eq!(ENEMIES.len(), 6 * 5 * 6 * 24 * 24 * 4);
         for f in ENEMIES.chunks_exact(2304) {
             let n = f.chunks_exact(4).filter(|p| p[3] > 0).count();
             assert!((25..300).contains(&n), "{n}");
             assert!(f.chunks_exact(4).all(|p| p[3] == 0 || p[3] == 255));
+        }
+    }
+    #[test]
+    fn province_enemy_skins_preserve_source_alpha_and_have_six_distinct_looks() {
+        const SOURCE: &[u8] = include_bytes!("../../../assets/cave/enemies52.rgba");
+        const SOURCE_BIOME: [usize; 6] = [0, 0, 1, 1, 2, 2];
+        for kind in 0..5 {
+            for frame in 0..6 {
+                let mut skins = std::collections::BTreeSet::new();
+                for province in 0..6 {
+                    let output_index = (province * 5 + kind) * 6 + frame;
+                    let source_index = (SOURCE_BIOME[province] * 5 + kind) * 6 + frame;
+                    let out = &ENEMIES[output_index * 2304..(output_index + 1) * 2304];
+                    let src = &SOURCE[source_index * 2304..(source_index + 1) * 2304];
+                    assert!(skins.insert(out.to_vec()), "duplicate province skin {province}/{kind}/{frame}");
+                    for (dst, original) in out.chunks_exact(4).zip(src.chunks_exact(4)) {
+                        assert_eq!(dst[3], original[3], "alpha/collision silhouette changed");
+                    }
+                }
+            }
         }
     }
     #[test]
