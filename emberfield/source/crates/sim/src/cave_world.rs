@@ -446,6 +446,7 @@ mod tests {
         assert_eq!(w.route(w.start_room, w.start_room), vec![w.start_room]);
 
         let mut malformed = w.clone();
+        malformed.edges.clear();
         malformed.edges.push(Edge {
             a: malformed.start_room,
             b: COUNT,
