@@ -1,0 +1,31 @@
+{
+  "version": "0.80.0",
+  "source": "enemies52.rgba",
+  "source_sha256": "e7fa5c6f463ebd6cd7634cff8b444ea7540b62005880f3c2140d07783888c8a6",
+  "file": "enemies80.rgba",
+  "frames": 180,
+  "frame_size": [
+    24,
+    24
+  ],
+  "layout": "province-major, enemy-kind, animation-frame",
+  "provinces": [
+    "Timber",
+    "Shale",
+    "Karst",
+    "Mycelium",
+    "Basalt",
+    "Oil"
+  ],
+  "enemy_kinds": [
+    "burrow-bat",
+    "armoured-marksman",
+    "spore-bell",
+    "bronze-moth",
+    "mineral-sentinel"
+  ],
+  "sha256": "6cb2b47195974401cc51cda12d83d8f612fd543173cb629e960756db291db6a5",
+  "alpha_masks": "copied from source frames exactly; binary alpha",
+  "collision_changed": false,
+  "origin": "original Emberfield sprite family, recoloured and surface-detailed; no Noita/reference pixels imported"
+}
