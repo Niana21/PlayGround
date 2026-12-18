@@ -3,11 +3,11 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 if [[ -n "${JAVA_HOME:-}" && ! -x "$JAVA_HOME/bin/javac" ]]; then
-  echo 'JAVA_HOME must point to a full JDK21, not a JRE (bin/javac is required).' >&2
+  echo 'JAVA_HOME must point to a full JDK, not a JRE (bin/javac is required).' >&2
   exit 2
 fi
 if ! command -v javac >/dev/null; then
-  echo 'Install a full JDK21 and set JAVA_HOME/PATH before building Android.' >&2
+  echo 'Install a full JDK compatible with the Android Gradle Plugin and set JAVA_HOME/PATH before building Android.' >&2
   exit 2
 fi
 : "${ANDROID_HOME:?Set ANDROID_HOME to the Android SDK directory}"
