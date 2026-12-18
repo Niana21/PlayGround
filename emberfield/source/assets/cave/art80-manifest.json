@@ -27,5 +27,6 @@
   "sha256": "6cb2b47195974401cc51cda12d83d8f612fd543173cb629e960756db291db6a5",
   "alpha_masks": "copied from source frames exactly; binary alpha",
   "collision_changed": false,
-  "origin": "original Emberfield sprite family, recoloured and surface-detailed; no Noita/reference pixels imported"
+  "origin": "original Emberfield sprite family, recoloured and surface-detailed; no Noita/reference pixels imported",
+  "preview": "enemies80-preview.png"
 }
