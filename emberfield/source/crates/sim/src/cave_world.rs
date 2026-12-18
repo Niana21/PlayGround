@@ -329,9 +329,30 @@ impl World {
         let row = (((p.y - GRID_TOP as f32).max(0.) as usize) / 120).min(ROWS - 1);
         row * COLS + col
     }
+    /// Resolve only positions inside the finite world. The legacy room_at()
+    /// remains clamped for UI queries; discovery must never reveal an edge room
+    /// because an invalid/non-finite actor position was supplied.
+    pub fn room_at_checked(&self, p: V2) -> Option<usize> {
+        if !p.x.is_finite()
+            || !p.y.is_finite()
+            || p.x < 0.0
+            || p.y < 0.0
+            || p.x >= crate::cave::W as f32
+            || p.y >= crate::cave::H as f32
+        {
+            return None;
+        }
+        if p.y < crate::cave::surface::HEIGHT as f32 {
+            return Some(self.start_room);
+        }
+        let col = (((p.x - 16.0).max(0.0) as usize) / 144).min(COLS - 1);
+        let row = (((p.y - GRID_TOP as f32).max(0.0) as usize) / 120).min(ROWS - 1);
+        Some(row * COLS + col)
+    }
     pub fn discover(&mut self, p: V2) {
-        let i = self.room_at(p);
-        self.visited[i] = true;
+        if let Some(i) = self.room_at_checked(p) {
+            self.visited[i] = true;
+        }
     }
     /// Public chart contains only discovered rooms; no unreached seal/reward reveal.
     pub fn chart(&self) -> Vec<Option<(Biome, bool)>> {
@@ -548,6 +569,24 @@ mod tests {
                 }
             }
         }
+    }
+    #[test]
+    fn invalid_positions_cannot_reveal_edge_rooms() {
+        let mut w = World::plan(71);
+        let before = w.chart().iter().flatten().count();
+        for p in [
+            V2::new(-1.0, 300.0),
+            V2::new(crate::cave::W as f32, 300.0),
+            V2::new(300.0, -1.0),
+            V2::new(300.0, crate::cave::H as f32),
+            V2::new(f32::NAN, 300.0),
+            V2::new(300.0, f32::INFINITY),
+        ] {
+            assert_eq!(w.room_at_checked(p), None);
+            w.discover(p);
+        }
+        assert_eq!(w.chart().iter().flatten().count(), before);
+        assert_eq!(w.room_at_checked(w.spawn), Some(w.start_room));
     }
     #[test]
     fn chart_does_not_leak_unexplored_rooms() {
