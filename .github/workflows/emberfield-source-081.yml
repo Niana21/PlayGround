@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   # Isolate each commit so a newer PR update cannot silently cancel a useful build.
-  group: emberfield-source-081-\${{ github.event.pull_request.number || github.ref }}-\${{ github.event.pull_request.head.sha || github.sha }}
+  group: emberfield-source-081-${{ github.event.pull_request.number || github.ref }}-${{ github.event.pull_request.head.sha || github.sha }}
   cancel-in-progress: false
 
 jobs:
@@ -45,19 +45,19 @@ jobs:
       - name: Validate pixel-art and localization assets
         run: python scripts/check_assets.py
       - name: Stress-check world graph and raster generation
-        run: cargo run --locked -p emberfield-sim --example world_audit -- "\${RUNNER_TEMP}/ember-world-audit"
+        run: cargo run --locked -p emberfield-sim --example world_audit -- "${RUNNER_TEMP}/ember-world-audit"
       - name: Audit biome populations and finite material stocks
-        run: cargo run --locked -p emberfield-sim --example biome_audit46 -- "\${RUNNER_TEMP}/biome-audit.json"
+        run: cargo run --locked -p emberfield-sim --example biome_audit46 -- "${RUNNER_TEMP}/biome-audit.json"
       - name: Audit six provinces and vessel interactions
-        run: cargo run --locked -p emberfield-sim --example province_audit55 -- "\${RUNNER_TEMP}/province-audit.json"
+        run: cargo run --locked -p emberfield-sim --example province_audit55 -- "${RUNNER_TEMP}/province-audit.json"
       - name: Upload world and biome evidence
         uses: actions/upload-artifact@v4
         with:
           name: emberfield-source-081-audit
           path: |
-            \${{ runner.temp }}/ember-world-audit/
-            \${{ runner.temp }}/biome-audit.json
-            \${{ runner.temp }}/province-audit.json
+            ${{ runner.temp }}/ember-world-audit/
+            ${{ runner.temp }}/biome-audit.json
+            ${{ runner.temp }}/province-audit.json
           if-no-files-found: error
           retention-days: 14
 
