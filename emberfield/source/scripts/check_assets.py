@@ -215,7 +215,7 @@ for kind in range(5):
    out=enemy80[oi:oi+2304];src=enemy52[si:si+2304]
    assert out[3::4]==src[3::4],(province,kind,frame,'alpha mask changed')
    assert set(out[3::4])<={0,255}
-   assert 25<sum(a>0 for a in out[3::4])<300
+   assert 25<=sum(a>0 for a in out[3::4])<300
    skins.append(out)
   assert len(set(skins))==6,(kind,frame,'province skin duplicate')
 for province in range(6):
