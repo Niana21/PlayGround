@@ -152,6 +152,34 @@ fn cached_soft_light_matches_direct_reference() {
     }
 }
 #[test]
+fn scanline_hoisting_preserves_pixels_at_biome_boundaries() {
+    let mut cache = DrawCache::default();
+    let grid_top = emberfield_sim::cave_world::GRID_TOP as i32;
+    let layer = emberfield_sim::cave_world::LAYER_HEIGHT as i32;
+    for kind in 0..4 {
+        let (mut g, base) = fixture(kind);
+        for boundary in [grid_top, grid_top + layer, grid_top + 2 * layer] {
+            for delta in [-1, 0, 1] {
+                let origin_y = boundary + delta;
+                let cam = V2::new(base.x, (origin_y + HEIGHT as i32 / 2) as f32);
+                // Fractional observer coordinates exercise the exact same
+                // floating-point light curve before and after row hoisting.
+                g.pos = V2::new(g.pos.x + 0.375, boundary as f32 + 0.25);
+                g.tick = 17;
+                let mut reference = vec![0; WIDTH * HEIGHT * 4];
+                let mut optimized = reference.clone();
+                draw_terrain_reference(&g, cam, &mut reference);
+                draw_terrain(&g, cam, &mut optimized, &mut cache);
+                assert_eq!(
+                    reference, optimized,
+                    "scene {kind}, biome boundary {boundary}, row offset {delta}"
+                );
+            }
+        }
+    }
+}
+
+#[test]
 #[ignore = "timed CPU-only benchmark; run explicitly with --nocapture --test-threads=1"]
 fn terrain_cpu_benchmark() {
     for kind in 0..5 {
