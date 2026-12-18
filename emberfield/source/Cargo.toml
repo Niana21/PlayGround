@@ -29,6 +29,13 @@ codegen-units = 16
 # Strip ALL debug information (the .so ships inside the APK; symbols are only
 # needed by the host debugger, never on device). Big size win, zero runtime cost.
 strip = true
+# Don't even emit debug info in the first place: smaller intermediate artifacts
+# and a faster GitHub build, with no on-device downside.
+debug = false
+# A game never needs unwinding; abort-on-panic drops the unwind tables and
+# personality routines from the .so (another size win) with no behaviour change
+# here (no catch_unwind / set_hook anywhere in the workspace).
+panic = "abort"
 
 # Cellular materials run at30Hz even in the debug Linux validation client.
 [profile.dev.package.emberfield-sim]
