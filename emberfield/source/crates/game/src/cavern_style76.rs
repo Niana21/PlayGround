@@ -485,8 +485,8 @@ mod tests {
         let g = lab();
         let mut seen = std::collections::BTreeSet::new();
         for province in Province::ALL {
-            let point = (5..W as i32 - 5)
-                .flat_map(|x| (220..H as i32 - 5).step_by(7).map(move |y| (x, y)))
+            let point = (5..cave::W as i32 - 5)
+                .flat_map(|x| (220..cave::H as i32 - 5).step_by(7).map(move |y| (x, y)))
                 .find(|&(x, y)| Province::at(g.world.seed, x, y) == province)
                 .expect("every province must have a sample point");
             let mut f = foe();
