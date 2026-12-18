@@ -142,7 +142,8 @@ pub(super) fn hero(p: &mut Paint, g: &Cave, at: (i32, i32), walking: usize) {
     );
 }
 fn enemy_frame_index(g: &Cave, f: &cave::Foe, clock: u32) -> usize {
-    let province = Province::at(g.world.seed, f.origin.x as i32, f.origin.y as i32);
+    let room = g.world.room_at(f.origin);
+    let province = g.world.rooms[room].province;
     (province as usize * 5 + f.kind.min(4) as usize) * 6 + (clock as usize / 4) % 6
 }
 pub(super) fn enemy(p: &mut Paint, g: &Cave, f: &cave::Foe, at: (i32, i32)) {
@@ -485,17 +486,15 @@ mod tests {
         let g = lab();
         let mut seen = std::collections::BTreeSet::new();
         for province in Province::ALL {
-            let point = (5..cave::W as i32 - 5)
-                .flat_map(|x| (220..cave::H as i32 - 5).step_by(7).map(move |y| (x, y)))
-                .find(|&(x, y)| Province::at(g.world.seed, x, y) == province)
-                .expect("every province must have a sample point");
+            let room = g.world.rooms.iter().find(|r| r.province == province)
+                .expect("every province must have a room");
             let mut f = foe();
             f.kind = 2;
-            f.origin = V2::new(point.0 as f32, point.1 as f32);
+            f.origin = room.center;
             f.pos = f.origin;
             assert_eq!(enemy_frame_index(&g, &f, 0), province as usize * 30 + 12);
             seen.insert(enemy_frame_index(&g, &f, 0) / 30);
-            f.pos = V2::new((point.0 + 80) as f32, point.1 as f32);
+            f.pos = V2::new(room.center.x + 80., room.center.y);
             assert_eq!(enemy_frame_index(&g, &f, 0) / 30, province as usize);
         }
         assert_eq!(seen.len(), 6);
