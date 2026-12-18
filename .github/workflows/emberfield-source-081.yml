@@ -6,7 +6,7 @@ on:
       - feat/source-deep-audit-081
   pull_request:
     branches:
-      - feat/source-deep-audit-081
+      - vibe/emberfield-noita-materials-615ed2
   workflow_dispatch:
 
 permissions:
