@@ -342,6 +342,11 @@ impl World {
             .collect()
     }
     pub fn route(&self, from: usize, to: usize) -> Vec<usize> {
+        // This is a public query surface: reject invalid room ids instead of
+        // indexing the fixed-size predecessor array and panicking.
+        if from >= COUNT || to >= COUNT {
+            return Vec::new();
+        }
         let mut prev = [usize::MAX; COUNT];
         let mut q = VecDeque::from([from]);
         prev[from] = from;
@@ -445,6 +450,13 @@ mod tests {
         let b = World::plan(42);
         assert_ne!(a.traversal(), b.traversal());
         assert_ne!(a.spawn, b.spawn);
+    }
+    #[test]
+    fn route_rejects_out_of_range_room_ids() {
+        let w = World::plan(41);
+        assert!(w.route(COUNT, 0).is_empty());
+        assert!(w.route(0, COUNT).is_empty());
+        assert!(w.route(usize::MAX, usize::MAX).is_empty());
     }
     #[test]
     fn graph_connects_every_room_and_has_loops() {
