@@ -13,7 +13,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: emberfield-source-081-${{ github.ref }}
+  # Push and pull_request events for the same head branch share one run slot.
+  group: emberfield-source-081-${{ github.event.pull_request.head.ref || github.ref_name }}
   cancel-in-progress: true
 
 jobs:
