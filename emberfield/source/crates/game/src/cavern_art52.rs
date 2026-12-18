@@ -7,9 +7,16 @@ pub(super) fn enemy(
     at: (i32, i32),
     kind: u8,
     tick: u32,
-    province: Province,
+    biome: Biome,
     flash: bool,
 ) {
+    // Compatibility helper for legacy preview paths: choose one canonical
+    // province per depth band. The live renderer selects the actual room skin.
+    let province = match biome {
+        Biome::Mine => Province::Timber,
+        Biome::Cistern => Province::Karst,
+        Biome::Cinders => Province::Basalt,
+    };
     let frame = (province as usize * 5 + kind.min(4) as usize) * 6 + (tick as usize / 4) % 6;
     let i = frame * 24 * 24 * 4;
     p.sprite_tint(
