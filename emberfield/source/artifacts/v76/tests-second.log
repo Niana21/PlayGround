@@ -1,0 +1,295 @@
+   Compiling emberfield v0.75.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 19.37s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-6496eb88b5f47bd7)
+
+running 274 tests
+test cavern::art52::material_tests::gas_and_flame_use_finite_palette_indices ... ok
+test cavern::art52::material_tests::mineral_forms_are_seeded_bounded_and_world_locked ... ok
+test cavern::art52::tests::all_thirteen_prop_frames_are_distinct_nonempty_and_transparent ... ok
+test cavern::art52::tests::every_authored_enemy_frame_is_bounded_binary_alpha_and_nonempty ... ok
+test cavern::art52::tests::light_is_blocked_by_real_stone_and_never_edits_the_field ... ok
+test cavern::art52::material_tests::wood_grain_follows_beam_orientation_without_mutation ... ok
+test cavern::biomes::tests::ancient_crown_is_drawn_when_root_is_below_view ... ok
+test cavern::biomes::tests::cut_tree_has_no_teleported_canopy ... ok
+test cavern::biomes::tests::each_new_plant_is_drawn_and_clips ... ok
+test cavern::biomes::tests::individual_plant_geometry_changes_silhouette ... ok
+test cavern::biomes::tests::new_creatures_have_distinct_nonempty_silhouettes ... ok
+test cavern::art52::tests::offscreen_light_cannot_touch_the_framebuffer ... ok
+test cavern::clock::tests::every_call_is_capped_even_with_existing_debt ... ok
+test cavern::clock::tests::five_fps_no_longer_halves_world_speed ... ok
+test cavern::clock::tests::four_fps_retains_fractional_debt ... ok
+test cavern::clock::tests::fractional_refresh_has_no_long_term_drift ... ok
+test cavern::clock::tests::invalid_dt_does_not_poison_later_frames ... ok
+test cavern::clock::tests::long_frame_leaves_bounded_debt_instead_of_truncating_to_three_steps ... ok
+test cavern::clock::tests::mixed_ordinary_frame_times_do_not_lose_seconds ... ok
+test cavern::clock::tests::normal_refresh_rates_advance_the_same_world_time ... ok
+test cavern::clock::tests::reset_after_pause_does_not_simulate_paused_duration ... ok
+test cavern::clock::tests::suspension_is_not_a_catchup_spiral ... ok
+test cavern::clock::tests::sustained_overload_is_bounded_and_accounted ... ok
+test cavern::clock::tests::zero_dt_retains_fractional_time ... ok
+test cavern::depth_tests::biome_patterns_are_structurally_different_before_palette ... ok
+test cavern::depth_tests::closed_gate_does_not_clear_ui_or_input_state ... ok
+test cavern::biomes::tests::real_flora_renderer_covers_all_species_biomes_and_varied_pigments ... ok
+test cavern::depth_tests::gated_descent_resets_camera_and_input_but_not_resources ... ok
+test cavern::depth_tests::hero_has_authored_limited_colours_no_semtransparent_smoothing ... ok
+test cavern::depth_tests::lighting_uses_discrete_levels_without_changing_palette_order ... ok
+test cavern::depth_tests::expansion73_retry_replays_root_seed_after_descent ... ok
+test cavern::depth_tests::loose_sand_has_no_stone_fracture_shades_and_is_seeded ... ok
+test cavern::depth_tests::new_hero_preserves_every_alpha_pixel_and_all_eighteen_poses ... ok
+test cavern::depth_tests::liquid_visuals_distinguish_surface_shallow_and_deep_without_moving_cells ... ok
+test cavern::depth_tests::sand_edges_are_granular_not_black_retaining_outlines ... ok
+test cavern::depth_tests::vessel_hud_starts_nonempty_and_explains_mouth_contact ... ok
+test cavern::depth_tests::new_run_after_descent_never_repeats_the_current_floor ... ok
+test cavern::depth_tests::vitals_clear_six_line_hud_and_metrics_stay_below ... ok
+test cavern::depth_tests::vessel_mode_and_stock_reset_only_with_new_run ... ok
+test cavern::forecast73::tests::paid_empty_attempts_are_counted_not_wait_frames ... ok
+test cavern::forecast73::tests::purchase_forecast_uses_real_reset_cycle_wait ... ok
+test cavern::forecast73::tests::pure_repeatable_and_nonnegative ... ok
+test cavern::forecast74::tests::diagnostic_cannot_mutate_loadout ... ok
+test cavern::forecast74::tests::timeline_uses_wait_not_every_frame ... ok
+test cavern::depth_tests::world_ink_cache_handles_material_switch_seed_change_and_ring_collisions ... ok
+test cavern::graphics73::tests::own_action_art_has_24_bounded_binary_frames ... ok
+test cavern::graphics73::tests::title_is_deterministic_opaque_and_not_world_state ... ok
+test cavern::graphics73::tests::muzzle_stops_on_near_side_of_wall ... ok
+test cavern::graphics74::tests::liquid_optics_never_changes_solids_or_world ... ok
+test cavern::graphics74::tests::title_motion_is_bounded_deterministic_and_separate ... FAILED
+test cavern::graphics74::tests::markers_and_fixtures_respect_zero_visibility ... ok
+test cavern::hud63::tests::dirty_selection_refreshes_text_without_waiting_a_tenth_second ... ok
+test cavern::hud63::tests::first_spawn_and_first_active_frame_have_filled_text ... ok
+test cavern::hud63::tests::live_text_refresh_is_bounded ... ok
+test cavern::hud63::tests::modal_layer_is_above_persistent_ui_after_entity_recycling ... ok
+test cavern::hud63::tests::resize_updates_existing_fonts_and_root_safe_insets ... ok
+test cavern::hud63::tests::two_hundred_dirty_modal_and_selection_updates_preserve_identity ... ok
+test cavern::hud63::tests::unchanged_text_does_not_trigger_ecs_change_detection ... ok
+test cavern::landscape75::tests::clay_or_humus_does_not_paint_competent_rock_like_soil ... ok
+test cavern::landscape75::tests::material_families_have_quiet_bodies_without_one_pixel_confetti ... ok
+test cavern::landscape75::tests::region_contact_is_one_boundary_not_a_salt_and_pepper_zone ... ok
+test cavern::landscape75::tests::flora_layer_cannot_overpaint_solids_or_change_the_world ... ok
+test cavern::landscape75::tests::sky_uses_the_same_ridge_as_physical_generation ... ok
+test cavern::lighting67::tests71::a_single_flame_emits_at_every_position_inside_world_bucket ... ok
+test cavern::lighting67::tests71::all_materials_and_life_states_use_exact_field_hot_contract ... ok
+test cavern::lighting67::tests71::dense_preferred_probe_scenes_keep_exact70_light_and_no_new_buffers ... ok
+test cavern::lighting67::tests71::exact_sparse_selection_keeps_hot_cap_and_reserves_all_four_projectile_slots ... ok
+test cavern::lighting67::tests71::extinguishing_fire_in_same_tick_clears_light_without_changing_geometry ... ok
+test cavern::lighting67::tests71::light71_raster_sequence ... ignored, prepared production70/71lighting rasters and unchanged71Vision, not natural gameplay
+test cavern::lighting67::tests71::paired_light71_cpu ... ignored, paired70/71Vision+Lighting CPU; not GPU/fullframe/phone
+test cavern::lighting67::tests71::hidden_sparse_fire_never_emits_even_when_a_visible_bucket_probe_is_cold ... ok
+test cavern::lighting67::tests71::sparse_candidate_collection_handles_world_and_viewport_edges_without_hidden_halo ... ok
+test cavern::lighting67::tests71::sparse_flame_and_its_existing_cast_mask_remain_world_locked_when_camera_moves ... ok
+test cavern::lighting67::tests71::unsampled_burning_wood_and_oil_emit_but_hot_rock_and_cold_fuel_do_not ... ok
+test cavern::lighting67::tests::concealed_fire_and_projectiles_cannot_reveal_their_position ... ok
+test cavern::lighting67::tests::light_attenuates_without_additive_blowout_and_camera_does_not_reselect_hotspots ... ok
+test cavern::lighting67::tests::moving_light_is_temporary_and_does_not_edit_cells_or_damage ... ok
+test cavern::lighting67::tests::physical_fire_and_projectile_light_stop_at_first_wall_face ... ok
+test cavern::lighting67::visual_audit::lighting67_raster_sequence ... ignored, prepared production raster snapshots, not real-input gameplay
+test cavern::lighting67::tests::source_budget_and_buffers_are_fixed_even_with_many_fires_and_shots ... ok
+test cavern::look57::tests::facet_grammars_are_six_unique_quiet_clustered_patterns ... ok
+test cavern::look57::tests::facet_lookup_handles_negative_world_coordinates ... ok
+test cavern::look57::tests::enemy_phases_are_individual_and_real_warning_is_readable ... ok
+test cavern::look57::tests::hero_has_eighteen_new_distinct_poses_with_binary_alpha ... ok
+test cavern::look57::tests::fluid_and_flame_indices_animate_without_editing_field ... ok
+test cavern::look57::tests::new_airborne_and_idle_banks_do_not_require_simulation_mutation ... ok
+test cavern::look57::tests::rear_faces_are_dark_and_seeded_not_bright_foreground ... ok
+test cavern::look57::tests::real_upper_lip_is_brighter_than_real_underside ... ok
+test cavern::look57::tests::stone_finish_does_not_recolour_unrelated_materials ... ok
+test cavern::look57::tests::walking_phase_is_distance_driven_and_frozen_at_same_tick ... ok
+test cavern::look57::tests::wet_glints_are_air_masked_and_nonmutating ... ok
+test cavern::material70_tests::diagonal_pinhole_does_not_open_actor_sight ... ok
+test cavern::material70_tests::camera_edges_and_world_bounds_use_exact_existing_halo ... ok
+test cavern::material70_tests::material70_raster_sequence ... ignored, actual production raster prepared cameras, not natural play
+test cavern::material70_tests::material_substitution_keeps_geometry_reuse_and_updates_pigment ... ok
+test cavern::material70_tests::enclosed_material_colors_are_preserved_not_just_green ... ok
+test cavern::material70_tests::movement_teleport_reset_and_tick_rewind_do_not_import_bulk_into_air ... ok
+test cavern::material70_tests::open_air_liquids_and_gases_keep_exact69_shadow ... ok
+test cavern::material70_tests::paired_material70_cpu ... ignored, paired69/70 update+shade CPU, not GPU/fullframe/phone
+test cavern::material70_tests::natural_generated_worlds_keep_every_non_bulk_factor_and_actor_pixel_exact69 ... ok
+test cavern::material70_tests::same_tick_dig_reclassifies_new_air_and_neighbouring_rims_immediately ... ok
+test cavern::metrics::tests::percentiles_and_bounded_window ... ok
+test cavern::motion63::tests::actor_center_is_zero_without_nan_or_arbitrary_normalization ... ok
+test cavern::motion63::tests::interpolation_does_not_reverse_close_pointer_direction ... ok
+test cavern::motion63::tests::mapping_stays_stable_until_raster_pixel_changes ... ok
+test cavern::motion63::tests::pointer_roundtrip_matches_independent_raster_projection ... ok
+test cavern::organic53::tests::crown_has_a_dark_gilled_underside_and_asymmetric_lit_surface ... ok
+test cavern::organic53::tests::indexed_motifs_have_32_bounded_transparent_slots ... ok
+test cavern::organic53::tests::motifs_and_bones_clip_without_touching_offscreen_frame ... ok
+test cavern::material70_tests::thin_walls_and_exposed_surfaces_are_not_mistaken_for_bulk ... ok
+test cavern::perf_tests::blast_wave_outside_view_is_clipped ... ok
+test cavern::perf_tests::blast_wave_respects_authored_wall_envelope ... ok
+test cavern::perf_tests::blast_wave_zero_spokes_draw_no_false_ring ... ok
+test cavern::organic53::tests::rear_structures_are_air_only_nonmutating_and_bounded_in_value ... ok
+test cavern::perf_tests::clipped_enemy_sprite_matches_old_for_flip_tint_and_edges ... ok
+test cavern::perf_tests::clipped_hero_sprite_matches_old_for_flip_tint_and_edges ... ok
+test cavern::perf_tests::clipped_sprite_binary_alpha_matches_historical_path ... ok
+test cavern::perf_tests::entirely_offscreen_sprite_does_not_access_source_pixels ... ok
+test cavern::perf_tests::heated_surface_has_visible_warm_warning ... ok
+test cavern::perf_tests::sprite_cpu_benchmark ... ignored, CPU-only old/new sprite benchmark, not clientFPS
+test cavern::perf_tests::terrain_cpu_benchmark ... ignored, timed CPU-only benchmark; run explicitly with --nocapture --test-threads=1
+test cavern::pixel::tests::background_stays_dark_and_world_locked_even_for_negative_coordinates ... ok
+test cavern::pixel::tests::rims_use_real_direction_not_tile_boundaries ... ok
+test cavern::pixel::tests::strata_are_seeded_clustered_and_have_no_black_crack_mesh ... ok
+test cavern::pixel::tests::styles_differ_by_seed_biome_and_soil_without_mutating_a_world ... ok
+test cavern::province55::tests::province_motes_never_modify_simulation ... ok
+test cavern::province55::tests::six_native_textures_have_distinct_geometry_and_quiet_bodies ... ok
+test cavern::province55::tests::tint_does_not_recolour_air_fire_or_surface ... ok
+test cavern::raster61_tests::all_dynamic_materials_heat_wet_edges_and_destruction_invalidate_naturally ... ok
+test cavern::raster61_tests::bounded_owned_cache_still_fits_original_two_megabyte_budget ... ok
+test cavern::raster61_tests::cache_buffers_keep_their_allocations_during_render_seed_and_camera_changes ... ok
+test cavern::raster61_tests::deposit_and_ink_tags_survive_seed_switch_and_ring_collisions ... ok
+test cavern::perf_tests::cached_soft_light_matches_direct_reference ... ok
+test cavern::raster61_tests::every_boundary_row_and_neighbor_edit_keeps_exact_pixels ... ok
+test cavern::raster61_tests::live_material_ticks_do_not_leave_ghost_edges_heat_or_fire ... ok
+test cavern::raster61_tests::paired_raster61_benchmark ... ignored, Paired O2 CPU microbenchmark, run explicitly without concurrent builds
+test cavern::raster61_tests::raster_does_not_mutate_particles_turn_statuses_or_aim ... ok
+test cavern::raster61_tests::static_row_blends_equal_old_procedure_for_all_depths_and_provinces ... ok
+test cavern::regions56::tests::background_contact_has_no_large_single_cell_palette_step ... ok
+test cavern::regions56::tests::landmark_rear_is_air_masked_quiet_and_nonmutating ... ok
+test cavern::regions56::tests::two_grammars_overlap_only_in_bounded_contact ... ok
+test cavern::shadow68_tests::buffers_remain_bounded_and_no_simulation_state_is_written ... ok
+test cavern::shadow68_tests::cached_light_reuse_never_bypasses_a_new_player_occluder_outside_light_radius ... ok
+test cavern::shadow68_tests::camera_motion_revalidates_local_cache_in_world_space ... ok
+test cavern::shadow68_tests::exact_local_revalidation_ignores_far_edit_but_not_same_tick_near_edit ... ok
+test cavern::shadow68_tests::fire_selection_refreshes_even_when_solidity_cache_is_reused ... ok
+test cavern::shadow68_tests::light_feather_only_attenuates67_and_never_opens_a_wall ... ok
+test cavern::shadow68_tests::light_removal_kind_and_hidden_source_changes_do_not_leave_cached_glow ... ok
+test cavern::shadow68_tests::nonblocking_material_changes_do_not_invalidate_occlusion ... ok
+test cavern::shadow68_tests::observer_teleport_invalid_eye_and_low_ceiling_match_frozen67 ... ok
+test cavern::shadow68_tests::paired_shadow68_cpu ... ignored, paired frozen67/current68 shadow kernels, NOT full-frame/GPU/phone FPS
+test cavern::shadow68_tests::same_tick_wall_edits_invalidate_vision_and_light_immediately ... ok
+test cavern::shadow68_tests::snapshot_caster_is_pixel_exact67_in_random_and_world_edge_rectangles ... ok
+test cavern::shadow68_tests::soft_edge68_raster_sequence ... ignored, prepared real production raster and diagnostic light buffers, NOT natural gameplay
+test cavern::raster61_tests::historical60_raster_has_only_documented75_rock_deposit_delta ... ok
+test cavern::shadow68_tests::stationary_geometry_reuses_cast_but_not_temporal_time ... ok
+test cavern::shadow68_tests::temporal_entity_sequence_remains_pixel_exact67_across_resets_and_edits ... ok
+test cavern::shadow69_tests::fast_local_capture_matches_solidity_at_all_viewport_edges ... ok
+test cavern::shadow69_tests::entity_alpha_remains_exact68_during_smooth_camera_and_same_tick_edits ... ok
+test cavern::shadow69_tests::first_wall_faces_stay_legible_and_back_faces_stay_hidden ... ok
+test cavern::shadow69_tests::identity_cache_keeps_lighting_pixel_exact_when_nearest_fire_ranks_change ... ok
+test cavern::shadow69_tests::material_changes_same_tick_reset_cached_terrain_goal ... ok
+test cavern::shadow69_tests::paired_shadow69_cpu ... ignored, frozen68/current69 paired kernels, includes target preparation; NOT full-frame/phoneFPS
+test cavern::shadow69_tests::owned_buffers_stay_bounded_and_updates_do_not_edit_simulation ... ok
+test cavern::shadow69_tests::rational_slopes_match_frozen68_on_seeded_dense_open_and_edge_fields ... ok
+test cavern::shadow69_tests::shadow69_quality_sequence ... ignored, prepared before/after production raster, not natural gameplay
+test cavern::shadow69_tests::remembered_terrain_is_calmer_but_never_remembers_hidden_actors ... ok
+test cavern::sticks::tests::cancellation_is_independent ... ok
+test cavern::sticks::tests::crossing_midline_never_switches_roles ... ok
+test cavern::sticks::tests::deadzone_taps_never_fire ... ok
+test cavern::sticks::tests::fire_hysteresis_stops_on_release ... ok
+test cavern::sticks::tests::focus_cancellation_does_not_require_missing_os_up_event ... ok
+test cavern::sticks::tests::independent_two_fingers_and_reversed_order ... ok
+test cavern::sticks::tests::menu_and_outside_touches_do_not_arm ... ok
+test cavern::sticks::tests::nonfinite_and_duplicate_ids_are_safe ... ok
+test cavern::sticks::tests::pause_requires_all_old_fingers_up ... ok
+test cavern::sticks::tests::resize_and_insets_cancel ... ok
+test cavern::sticks::tests::third_finger_does_not_steal ... ok
+test cavern::shadow69_tests::wider_terrain_edge_changes_real_shading_without_expanding_entity_sight ... ok
+test cavern::style76::tests::aiming_left_flips_enemy_body_coverage ... ok
+test cavern::style76::tests::all_hero_pose_banks_receive_the_same_invulnerability_signal ... ok
+test cavern::style76::tests::buried_east_buttress_does_not_draw_a_bright_exposed_stripe ... ok
+test cavern::style76::tests::enemy_coating_and_contour_keep_solid_pixels_untouched ... ok
+test cavern::style76::tests::flight_modifiers_rotate_with_velocity_not_screen_axes ... ok
+test cavern::style76::tests::hand_to_wand_segment_cannot_cross_a_wall ... ok
+test cavern::style76::tests::hero_finish_stays_inside_authored_silhouette ... ok
+test cavern::style76::tests::footstep_dust_uses_the_actual_support_material ... ok
+test cavern::style76::tests::individual_idle_clocks_reach_distinct_rendered_frames ... ok
+test cavern::style76::tests::landing_is_a_contact_fan_not_a_solid_horizontal_bar ... ok
+test cavern::style76::tests::lazy_ink_can_switch_material_without_stale_or_speculative_family ... ok
+test cavern::style76::tests::mixed_bottle_is_quantized_from_real_fraction_not_capacity ... ok
+test cavern::style76::tests::lower_water_contact_preserves_the_frozen_terrain_contract ... ok
+test cavern::style76::tests::new_object_style_keeps_zero_visibility_strict ... ok
+test cavern::style76::tests::one_real_liquid_cell_is_not_drawn_as_an_empty_bottle ... ok
+test cavern::style76::tests::particle_expiry_fades_and_restores_caller_opacity ... ok
+test cavern::style76::tests::oil_splash_is_not_painted_like_water ... ok
+test cavern::style76::tests::prop_finish_preserves_all_thirteen_authored_silhouettes ... ok
+test cavern::style76::tests::projectile_trail_stops_at_first_obstruction ... ok
+test cavern::style76::tests::selective_contour_changes_values_not_body_coverage ... ok
+test cavern::style76::tests::stationary_projectile_has_no_false_four_pixel_tail ... ok
+test cavern::style76::tests::spark_fire_and_drill_do_not_share_the_same_head_icon ... ok
+test cavern::style76::tests::wet_coating_does_not_create_rectangular_or_floating_pixels ... ok
+test cavern::style76_tests::bubble_rim_does_not_escape_its_liquid ... ok
+test cavern::style76_tests::fixtures_restore_caller_terrain_mask ... ok
+test cavern::style76_tests::object_layer_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero ... ok
+test cavern::style76_tests::own_trace_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots ... ok
+test cavern::style76_tests::zero_length_line_blends_once_not_twice ... ok
+test cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility ... ok
+test cavern::surface54::tests::refuge_masonry_skin_does_not_change_any_cells ... ok
+test cavern::surface54::tests::surface_sky_is_world_locked_and_does_not_paint_under_the_ridge ... ok
+test cavern::tests::authored_environment_contracts ... ok
+test cavern::tests::biome_assets_are_distinct_bounded_and_keep_transparent_space ... ok
+test cavern::tests::embedded_sprite_sizes ... ok
+test cavern::tests::expanded_view_is_inside_active_material_window_even_near_borders ... ok
+test cavern::tests::integer_letterbox ... ok
+test cavern::tests::palette_entries_are_not_pure_white ... ok
+test cavern::tests::palettes_have_ordered_value_ramps_and_bounded_cached_memory ... ok
+test cavern::surface54::tests::surface_stone_has_detail_without_recolouring_deep_bedrock ... ok
+test cavern::tests::wide_aspect_centers ... ok
+test cavern::view66::comparisons::paired_object_layer_cpu66 ... ignored, paired optimized CPU kernel measurement, not phone/FPS
+test cavern::view66::comparisons::unobstructed65_pixels_change_only_inside_documented74_anatomy_and_are_read_only ... ok
+test cavern::view66::tests::corner_sampling_agrees_with_enemy_perception ... ok
+test cavern::tests::restart_clears_pause_editor_and_buffered_jump ... ok
+test cavern::view66::tests::hidden_object_layer_including_lights_status_and_warnings_draws_nothing ... ok
+test cavern::view66::tests::invalid_offscreen_and_extreme_targets_are_rejected ... ok
+test cavern::view66::tests::liquids_gases_are_not_solid_walls_and_terrain_edits_are_immediate ... ok
+test cavern::view66::tests::rendering_visibility_is_not_the_short_flask_nozzle_range ... ok
+test cavern::view66::tests::solid_endpoints_and_one_cell_walls_hide_anchors ... ok
+test cavern::view66::tests::sprite_lines_and_dots_cannot_overpaint_surviving_solid_terrain ... ok
+test cavern::view66::tests::visibility_handles_vertical_horizontal_same_cell_and_all_octants ... ok
+test cavern::view66::tests::warning_line_stops_at_cover_without_resuming_behind_it ... ok
+test cavern::view67::audit::paired_visibility67_cpu ... ignored, paired CPU audit, not Android/GPU/frame FPS
+test cavern::view67::audit::visibility67_raster_sequence ... ignored, deterministic real raster function captures, NOT window/physical gameplay
+test cavern::view66::tests::world_locked_clipping_uses_camera_origin_not_screen_cell_coordinates ... ok
+test cavern::view67::tests::close_and_open_terrain_in_same_tick_cannot_reuse_stale_sight ... ok
+test cavern::view67::tests::concealed_halo_does_not_reveal_its_position_through_shadow ... ok
+test cavern::view67::tests::corner_reveals_only_visible_sprite_part_before_anchor_clears ... ok
+test cavern::view67::tests::eyes_do_not_teleport_through_low_ceiling ... ok
+test cavern::view67::tests::finite_buffers_and_work_bound_and_read_only_simulation ... ok
+test cavern::view67::tests::floating_status_and_warning_do_not_precede_body_visibility ... ok
+test cavern::view67::tests::full_one_pixel_wall_hides_all_dynamic_pixels_and_their_glows ... ok
+test cavern::view67::tests::history_follows_world_not_camera_and_entering_pixels_start_fresh ... ok
+test cavern::view67::tests::observer_interpolation_updates_shadow_without_changing_simulation ... ok
+test cavern::view67::tests::liquids_and_gases_do_not_cast_opaque_solid_shadows ... ok
+test cavern::view67::tests::opaque_diagonal_pair_does_not_reveal_beyond_touching_corner ... ok
+test cavern::view67::tests::remembered_terrain_does_not_remember_enemy_positions ... ok
+test cavern::view67::tests::reveal_is_monotonic_and_pause_does_not_advance_it ... ok
+test cavern::view67::tests::seed_change_and_tick_rollback_reset_exploration ... ok
+test cavern::view67::tests::smoothing_never_creates_alpha_in_shadow_or_solid ... ok
+test cavern::visibility67_tests::first_surface_mask_closes_box_in_every_octant ... ok
+test cavern::visibility67_tests::fixed_point_reveal_math_is_bounded_at_all_rate_extremes ... ok
+test cavern::view67::tests::temporal_reveal_matches_at_30_60_120hz ... ok
+test cavern::visibility67_tests::paired_raster67_release_cpu ... ignored, paired terrain/object raster CPU pipeline, NOT GPU/phone/frame FPS
+test cavern::visibility67_tests::symmetric_open_octants_and_invalid_origins_fail_closed ... ok
+test cavern::visibility67_tests::hostile_tracer_has_priority_only_inside_nonzero_mask_and_restores_paint ... ok
+test cavern::wand_ui::tests62::paid_empty_attempt_is_explicit_not_false_no_cost ... ok
+test cavern::wand_ui::tests62::poor_wand_shows_actual_plain_spark_and_skipped_modifier ... ok
+test cavern::wand_ui::tests62::preview_never_promises_unaffordable_bomb ... ok
+test cavern::wand_ui::tests::mixed_group_is_named_and_costed_from_actual_plan ... ok
+test cavern::wand_ui::tests::no_projectile_is_not_a_free_cast ... ok
+test cavern::wand_ui::tests::preview_is_pure_even_when_wand_is_waiting ... ok
+test cavern::wand_ui::tests::skipped_no_mana_cards_and_empty_attempt_are_visible ... ok
+test cavern::work::tests::active_frame_is_never_suppressed ... ok
+test cavern::work::tests::dirty_rune_or_trade_edit_invalidates_frozen_image ... ok
+test cavern::work::tests::every_visual_stamp_change_invalidates ... ok
+test cavern::work::tests::first_pause_snaps_to_current_simulation ... ok
+test cavern::work::tests::frozen_frame_paints_once_then_reuses ... ok
+test cavern::work::tests::resize_changes_sprite_size_but_needs_no_new_world_pixels ... ok
+test cavern::work::tests::resume_is_not_stale_or_frame_limited ... ok
+test cavern::work::tests::tick_wrap_and_retry_dirty_cannot_keep_old_pixels ... ok
+test cavern::work::tests::unavailable_image_retries_instead_of_caching_a_blank ... ok
+test cavern::visibility67_tests::untouched_unlit_reference_terrain_remains_pixel_exact66 ... ok
+
+failures:
+
+---- cavern::graphics74::tests::title_motion_is_bounded_deterministic_and_separate stdout ----
+
+thread 'cavern::graphics74::tests::title_motion_is_bounded_deterministic_and_separate' panicked at crates/game/src/cavern_graphics74.rs:258:9:
+assertion failed: a.iter().any(|x| *x > 0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    cavern::graphics74::tests::title_motion_is_bounded_deterministic_and_separate
+
+test result: FAILED. 257 passed; 1 failed; 16 ignored; 0 measured; 0 filtered out; finished in 31.03s
+
+error: test failed, to rerun pass `-p emberfield --lib`

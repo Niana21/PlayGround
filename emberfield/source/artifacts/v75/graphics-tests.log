@@ -1,0 +1,13 @@
+   Compiling emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+   Compiling emberfield v0.74.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 26.51s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-7eb6e99ba9508b34)
+
+running 4 tests
+test cavern::landscape75::tests::material_families_have_quiet_bodies_without_one_pixel_confetti ... ok
+test cavern::landscape75::tests::region_contact_is_one_boundary_not_a_salt_and_pepper_zone ... ok
+test cavern::landscape75::tests::clay_or_humus_does_not_paint_competent_rock_like_soil ... ok
+test cavern::landscape75::tests::sky_uses_the_same_ridge_as_physical_generation ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 238 filtered out; finished in 0.50s
+

@@ -1,0 +1,98 @@
+{
+  "version": "0.77.0-candidate",
+  "frames": [
+    {
+      "file": "reports/v0.77-landscape/province-timber.png",
+      "sha256": "dba16a9a070ef4fd7c1507838b0d7133fd0c66ca90d51962f4fa68a612e153a9",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 13,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 13. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-shale.png",
+      "sha256": "01b9df46fd853cccb4413ab1bc205910af590e6daf970ac98bfe17f7e35ec4b7",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 11,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 11. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-karst.png",
+      "sha256": "d03841d9460e7c82d77e8e3d78085096ca422f6d41e54910cdb523dab7454de9",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 54,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 54. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-mycelium.png",
+      "sha256": "7b6c6f9e140f2ee053afbb7e1c231f74d07b1bba192a628c7ddf395ec5be88ca",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 40,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 40. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-mycelium-alive.png",
+      "sha256": "ed19a2efd5c17f775ef35cb317f4a52ac86573dfa50b36c6eecd4a5b9483319d",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 40,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 40. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-basalt.png",
+      "sha256": "e31d9a7c56532b31fa23318cb412c7c048063f55c8739b9996c85425ab6eda76",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 76,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 76. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-oil.png",
+      "sha256": "ac0949ddd94e9af776f489de3df2ab4a8f861491df65cf8aaaeb5799a24cec37",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 72,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 72. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.77-landscape/province-boundary.png",
+      "sha256": "4c36f03d7d701f662d1a858ceb918bb769306401ade791f6350cdee9cde59697",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 52,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 52. Terrain/materials/props not edited; NOT natural progression/Android."
+    }
+  ],
+  "binary_sha256": "cd58b0f5c11d822e3b6138cc80d3206b5f097f593f9b0082c07303d371fbf8ab",
+  "world_materials_unedited": true,
+  "prepared_views_explicitly_labelled": true,
+  "physical_android_tested": false,
+  "minimum_120fps_verified": false
+}

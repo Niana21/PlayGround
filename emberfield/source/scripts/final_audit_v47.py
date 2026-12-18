@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+from pathlib import Path
+from zipfile import ZipFile
+import hashlib,json,re,sys
+R=Path(__file__).resolve().parents[1];A=R/'artifacts/v47';P=R.parent;sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+i=json.loads((A/'apk-integrity.json').read_text());assert i['version']=='0.47.0'and i['version_code']==48 and i['tests']==895
+assert sha(P/i['file'])==i['apk_sha256']
+pins=json.loads((A/'compiled-inputs.json').read_text())
+for n,h in pins.items():assert sha(R/n)==h,n
+assert len(pins)==204
+log=(A/'tests-all.log').read_text();assert 'FAILED'not in log;assert sum(map(int,re.findall(r'test result: ok\. (\d+) passed',log)))==895
+assert (A/'fmt.log').read_text()==''
+for n in ['clippy.log','clippy-audit42.log']:assert 'Finished `dev`'in(A/n).read_text()and'error:'not in(A/n).read_text()
+g=json.loads((A/'generation-audit.json').read_text());assert g['generator_version']==5 and g['unique_material_maps']==66 and g['all_actor_samples_clear']
+routes=(A/'routes.log').read_text();assert len(re.findall(r'OUTCOME Escaped',routes))==8 and 'OUTCOME Playing'not in routes and 'OUTCOME Dead'not in routes
+assert 'PILOT_POLICY swept_lookahead=false'in routes and 'PILOT_POLICY swept_lookahead=true'in routes
+for line in routes.splitlines():
+ if 'OUTCOME Escaped'in line:assert 'seals[true, true, true]'in line
+d=json.loads((A/'depth-routes.json').read_text());assert d['controls_only']and len(d['floors'])==4
+assert all(f['wands_exactly_carried']and f['next_floor']==f['cleared_floor']+1 for f in d['floors'])
+for n in ['biome','material','blast','ecology','flow','flora']:
+ j=json.loads((A/f'{n}-audit.json').read_text());assert j['status']=='PASS',n
+f=json.loads((A/'flora-audit.json').read_text());assert len(f['worlds'])==6
+for w in f['worlds']:
+ assert w['all_roots_real_soil']and all(n>0 for n in w['counts'])and w['population']<=1100
+ assert w['natural_tree_cut_test']['upper_segment_created']and w['natural_tree_cut_test']['max_center_displacement']>1
+review=json.loads((A/'manual-runtime-review.json').read_text());assert review['all_final_frames_reviewed']and len(review['frames'])==22
+sets=[]
+for name,n in [('nature-checks',12),('flora-checks',7),('depth-enemy-checks',3)]:
+ j=json.loads((R/f'reports/v0.47-wilds/{name}.json').read_text());assert len(j['frames'])==n;sets+=j['frames'];assert j['binary_sha256']==review['desktop_binary_sha256']
+assert sets==review['frames']
+for row in sets:assert sha(R/row['file'])==row['sha256']
+assert len({r['file']for r in sets})==22
+lab=json.loads((R/'reports/v0.47-wilds/flora-checks.json').read_text())['frames'];samples={Path(r['file']).stem:r['sample']for r in lab}
+assert samples['flora-passage-bend']['plants'][1]['bend']>.15
+assert abs(samples['flora-spring-recovered']['plants'][1]['bend'])<.1
+assert samples['flora-tree-severed']['branches']>0 and samples['flora-tree-settled']['wood']>0
+assert not samples['flora-after-fire']['plants'][2]['alive']and samples['flora-after-fire']['plants'][2]['heat']>=500
+html=(R/'START_HERE.html').read_text();assert html.count('data:image/png;base64,')==6 and 'https://'not in html
+packaged='--prepackage'not in sys.argv
+if packaged:
+ delivery=json.loads((A/'delivery.json').read_text());assert delivery['apk_sha256']==i['apk_sha256']and delivery['reviewed_frames']==22
+ zpath=P/delivery['source_zip'];assert sha(zpath)==delivery['source_zip_sha256']
+ with ZipFile(zpath)as z:
+  assert z.testzip()is None
+  assert not any(n.endswith(('.p12','.pfx','.jks','.keystore','.key','.pem','.so'))or n.endswith('local.properties')for n in z.namelist())
+  for line in z.read('SOURCE_SHA256SUMS').decode().splitlines():
+   h,n=line.split('  ',1);assert hashlib.sha256(z.read(n)).hexdigest()==h,n
+  for n,h in pins.items():assert hashlib.sha256(z.read(n)).hexdigest()==h,n
+  assert z.read('README_RU.md')==(R/'README_RU.md').read_bytes()
+  for row in sets:assert hashlib.sha256(z.read(row['file'])).hexdigest()==row['sha256']
+report=dict(version='0.47.0',status='PASS',packaged=packaged,tests=895,new_flora_tests=19,compiled_pins=len(pins),reviewed_actual_linux_frames=22,unique_static_maps=66,controls_only_escape_routes=8,pilot_policies=2,additional_natural_floors_cleared=4,flora_population_worlds=6,apk_sha256=i['apk_sha256'],physical_android_tested=False,minimum_120fps_verified=False,limits=review['limits'])
+(A/('prepackage-audit.json'if not packaged else'final-audit.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print('PASS final47 packaged='+str(packaged)+' /895tests/204pins/22frames/66maps/8routes/4floors/6populations')

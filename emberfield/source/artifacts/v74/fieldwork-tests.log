@@ -1,0 +1,16 @@
+    Finished `test` profile [unoptimized] target(s) in 0.15s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-002323b66020c7f2)
+
+running 9 tests
+test cave::fieldwork74::tests::floor_carries_knowledge_but_not_positions ... ok
+test cave::fieldwork74::tests::corpse_cannot_use_tools ... ok
+test cave::fieldwork74::tests::kick_cannot_act_through_cover ... ok
+test cave::fieldwork74::tests::log_never_allocates_beyond_cap ... ok
+test cave::fieldwork74::tests::kick_impulse_is_finite_and_no_duplicate ... ok
+test cave::fieldwork74::tests::probe_does_not_cross_diagonal_touching_cover ... ok
+test cave::fieldwork74::tests::sample_is_historical_not_remote_live_view ... ok
+test cave::fieldwork74::tests::trace_and_marks_have_strict_caps ... ok
+test cave::fieldwork74::tests::probe_only_near_face_not_behind_wall ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 679 filtered out; finished in 1.00s
+

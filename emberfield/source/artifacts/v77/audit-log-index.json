@@ -1,0 +1,13 @@
+{
+  "archive": "audit-verbose-logs.zip",
+  "archive_sha256": "f3eb7c98bd34ab66bd13625fa3f213843156c84718bdc3c0f82a2da841d236db",
+  "files": {
+    "before-isolated.log": "f61c16ea6f5e295ec3e48111cb5f97648c70aaa5f91e96c65cff9813a9693e80",
+    "before.log": "750dc9442213a45134c22a31a9ad12c8edb42f9536434ac9e231522b82ba5948",
+    "object-build76.log": "0b543c0844d2dbee7e3b6e864e64c4eb63c62d96b08c9d0d28eda00ce3c8fb1f",
+    "object-build77.log": "53daae5d2e380ae42c8af6429e15d1e1e9e283661b01009ac5fe4cba89c3ccde",
+    "tests-first.log": "7dac906e6ed3eff2df55da8ef1785b552af93abc1866112dd2a67eec181afcca"
+  },
+  "reason": "Lossless reversible compression of huge RGBA assertion dumps and redundant build logs; no evidence discarded",
+  "restore": "Unzip audit-verbose-logs.zip into artifacts/v77"
+}

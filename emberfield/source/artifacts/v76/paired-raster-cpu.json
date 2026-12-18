@@ -1,0 +1,272 @@
+{
+  "version": "0.76.0",
+  "pairs": [
+    {
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.3567,
+          "p95_ms": 7.0271,
+          "cold_ms": 20.8284,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 9.9254,
+          "p95_ms": 11.4159,
+          "cold_ms": 28.9881,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.9193,
+          "p95_ms": 6.8269,
+          "cold_ms": 20.3784,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.344,
+          "p95_ms": 4.7018,
+          "cold_ms": 16.6527,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.7299,
+          "p95_ms": 6.4775,
+          "cold_ms": 20.5615,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ],
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 5.9878,
+          "p95_ms": 6.7699,
+          "cold_ms": 15.0225,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 9.1683,
+          "p95_ms": 10.1281,
+          "cold_ms": 19.8288,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.5708,
+          "p95_ms": 6.7247,
+          "cold_ms": 15.685,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.1235,
+          "p95_ms": 5.43,
+          "cold_ms": 21.5881,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.6313,
+          "p95_ms": 8.5203,
+          "cold_ms": 15.2356,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 5.9931,
+          "p95_ms": 8.379,
+          "cold_ms": 18.5264,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 9.5354,
+          "p95_ms": 14.8804,
+          "cold_ms": 19.6673,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.7352,
+          "p95_ms": 8.2619,
+          "cold_ms": 16.6731,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.1712,
+          "p95_ms": 6.2001,
+          "cold_ms": 13.6376,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.685,
+          "p95_ms": 8.2526,
+          "cold_ms": 17.6009,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ],
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.725,
+          "p95_ms": 8.571,
+          "cold_ms": 24.6757,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.8725,
+          "p95_ms": 14.6364,
+          "cold_ms": 29.7737,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.1932,
+          "p95_ms": 9.0121,
+          "cold_ms": 23.22,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.6361,
+          "p95_ms": 6.8299,
+          "cold_ms": 17.633,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 6.303,
+          "p95_ms": 9.4007,
+          "cold_ms": 20.555,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "scene": 0,
+          "p50_ms": 6.7085,
+          "p95_ms": 9.9197,
+          "cold_ms": 33.493,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 10.1947,
+          "p95_ms": 15.7693,
+          "cold_ms": 30.0345,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 6.0933,
+          "p95_ms": 9.7219,
+          "cold_ms": 24.2283,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.5418,
+          "p95_ms": 6.5978,
+          "cold_ms": 16.7054,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.9105,
+          "p95_ms": 9.082,
+          "cold_ms": 20.4605,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ],
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 6.0413,
+          "p95_ms": 9.0454,
+          "cold_ms": 15.0646,
+          "digest": "783e34939bbe0d78"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 9.2928,
+          "p95_ms": 14.0688,
+          "cold_ms": 20.6765,
+          "digest": "252650dabe73685b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 5.6426,
+          "p95_ms": 8.8212,
+          "cold_ms": 21.9121,
+          "digest": "ead0f9e14453256e"
+        },
+        {
+          "scene": 3,
+          "p50_ms": 4.1411,
+          "p95_ms": 6.912,
+          "cold_ms": 13.676,
+          "digest": "9bdce26a73c84e1a"
+        },
+        {
+          "scene": 4,
+          "p50_ms": 5.4737,
+          "p95_ms": 7.3701,
+          "cold_ms": 16.289,
+          "digest": "a24ca3f3ac73c064"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "scene": 0,
+      "baseline75_p50_ms": 6.7085,
+      "candidate76_p50_ms": 5.9931,
+      "candidate76_p95_ms": 8.379
+    },
+    {
+      "scene": 1,
+      "baseline75_p50_ms": 10.1947,
+      "candidate76_p50_ms": 9.2928,
+      "candidate76_p95_ms": 14.0688
+    },
+    {
+      "scene": 2,
+      "baseline75_p50_ms": 6.0933,
+      "candidate76_p50_ms": 5.6426,
+      "candidate76_p95_ms": 8.2619
+    },
+    {
+      "scene": 3,
+      "baseline75_p50_ms": 4.5418,
+      "candidate76_p50_ms": 4.1411,
+      "candidate76_p95_ms": 6.2001
+    },
+    {
+      "scene": 4,
+      "baseline75_p50_ms": 5.9105,
+      "candidate76_p50_ms": 5.6313,
+      "candidate76_p95_ms": 8.2526
+    }
+  ],
+  "binaries": {
+    "75": "3a18c5b964952da402fd1cba0c054dbcd4ae02f5a659119ac304d5c1fb75409b",
+    "76": "8308c96b13eda1fa01c15ce9ab6540e6d5dca7200b2bca0ee9a0198828ce1833"
+  },
+  "compiled_input_pins_sha256": "e5f7f1fe5bed4b8dce1736c51769f3ef34f4a54e3097d17bc3f87446d5ea0c73",
+  "scope": "CPU-only terrain raster; each version current direct oracle exact. Three alternating runs,300samples/scene after20warmups. Same gen14 scenes; production simulation sources SHA-identical; isolates terrain pipeline changes, not whole frame, GPU, Android or FPS.",
+  "physical_android_tested": false
+}

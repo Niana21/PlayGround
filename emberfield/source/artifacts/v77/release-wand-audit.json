@@ -1,0 +1,501 @@
+{
+  "cursors": 3,
+  "decks": 4096,
+  "independent_allocating_recursive_oracle_equal": true,
+  "mana_samples": 161,
+  "max_reads_bound": 12,
+  "max_reads_observed": 7,
+  "physical_android_tested": false,
+  "preview_commit_and_capacity_verified": true,
+  "production_draw_heap_allocations": 0,
+  "recipes": [
+    {
+      "cost": 3.0,
+      "count": 1,
+      "deck": [
+        "НАТИСК",
+        "ИСКРА",
+        "УГОЛЬ"
+      ],
+      "hand_mask": 2,
+      "mana_after": 0.0,
+      "mana_before": 3.0,
+      "name": "skip-power",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 9.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 165.0
+        }
+      ],
+      "reads": [
+        0,
+        1
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        true,
+        false
+      ],
+      "wait": 0.12999999523162842,
+      "wrapped": false
+    },
+    {
+      "cost": 7.0,
+      "count": 1,
+      "deck": [
+        "ЗАЛП-2",
+        "ИСКРА",
+        "БОМБА"
+      ],
+      "hand_mask": 3,
+      "mana_after": 0.0,
+      "mana_before": 7.0,
+      "name": "partial-multicast",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 9.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 165.0
+        }
+      ],
+      "reads": [
+        0,
+        1,
+        2
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        false,
+        true
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": false
+    },
+    {
+      "cost": 7.0,
+      "count": 0,
+      "deck": [
+        "НАТИСК",
+        "ИСКРА",
+        "УГОЛЬ"
+      ],
+      "hand_mask": 1,
+      "mana_after": 0.0,
+      "mana_before": 7.0,
+      "name": "paid-empty",
+      "projectiles": [],
+      "reads": [
+        0,
+        1,
+        2
+      ],
+      "recoil": 6.0,
+      "skipped": [
+        false,
+        true,
+        true
+      ],
+      "wait": 0.3799999952316284,
+      "wrapped": false
+    },
+    {
+      "cost": 0.0,
+      "count": 0,
+      "deck": [
+        "ИСКРА",
+        "УГОЛЬ",
+        "НАТИСК"
+      ],
+      "hand_mask": 0,
+      "mana_after": 3.0,
+      "mana_before": 3.0,
+      "name": "no-skip-wrap",
+      "projectiles": [],
+      "reads": [
+        2
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        true
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": false
+    },
+    {
+      "cost": 7.0,
+      "count": 1,
+      "deck": [
+        "ИСКРА",
+        "ЗАЛП-2",
+        "БОМБА"
+      ],
+      "hand_mask": 3,
+      "mana_after": 0.0,
+      "mana_before": 7.0,
+      "name": "sibling-wrap",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 9.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 165.0
+        }
+      ],
+      "reads": [
+        1,
+        2,
+        0
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        true,
+        false
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": true
+    },
+    {
+      "cost": 6.0,
+      "count": 0,
+      "deck": [
+        "БОМБА",
+        "ЗАЛП-2",
+        "ФОКУС"
+      ],
+      "hand_mask": 6,
+      "mana_after": 0.0,
+      "mana_before": 6.0,
+      "name": "early-discard",
+      "projectiles": [],
+      "reads": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": true
+    },
+    {
+      "cost": 15.0,
+      "count": 2,
+      "deck": [
+        "ЗАЛП-2",
+        "ИСКРА",
+        "УГОЛЬ"
+      ],
+      "hand_mask": 7,
+      "mana_after": 85.0,
+      "mana_before": 100.0,
+      "name": "funded",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 9.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 165.0
+        },
+        {
+          "bounces": 0,
+          "damage": 7.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 1,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 105.0
+        }
+      ],
+      "reads": [
+        0,
+        1,
+        2
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        false,
+        false
+      ],
+      "wait": 0.33000001311302185,
+      "wrapped": false
+    },
+    {
+      "cost": -6.0,
+      "count": 1,
+      "deck": [
+        "ПРИТОК",
+        "БОМБА",
+        "ПУСТО"
+      ],
+      "hand_mask": 3,
+      "mana_after": 6.0,
+      "mana_before": 0.0,
+      "name": "mana-before-bomb",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 32.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 2,
+          "life": 1.4500000476837158,
+          "pierce": 0,
+          "speed": 70.0
+        }
+      ],
+      "reads": [
+        0,
+        1
+      ],
+      "recoil": 16.0,
+      "skipped": [
+        false,
+        false
+      ],
+      "wait": 0.5,
+      "wrapped": false
+    },
+    {
+      "cost": -6.0,
+      "count": 1,
+      "deck": [
+        "БОМБА",
+        "ПРИТОК",
+        "ПУСТО"
+      ],
+      "hand_mask": 3,
+      "mana_after": 6.0,
+      "mana_before": 0.0,
+      "name": "mana-wrap-after-skip",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 32.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 2,
+          "life": 1.4500000476837158,
+          "pierce": 0,
+          "speed": 70.0
+        }
+      ],
+      "reads": [
+        0,
+        1,
+        0
+      ],
+      "recoil": 16.0,
+      "skipped": [
+        true,
+        false,
+        false
+      ],
+      "wait": 0.5,
+      "wrapped": true
+    },
+    {
+      "cost": 18.0,
+      "count": 1,
+      "deck": [
+        "ДОЛГОЛЕТИЕ",
+        "БУР",
+        "ПУСТО"
+      ],
+      "hand_mask": 3,
+      "mana_after": 82.0,
+      "mana_before": 100.0,
+      "name": "dig-range",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 4.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 5,
+          "life": 1.159999966621399,
+          "pierce": 0,
+          "speed": 65.0
+        }
+      ],
+      "reads": [
+        0,
+        1
+      ],
+      "recoil": 1.0,
+      "skipped": [
+        false,
+        false
+      ],
+      "wait": 0.25,
+      "wrapped": false
+    },
+    {
+      "cost": 12.0,
+      "count": 1,
+      "deck": [
+        "ОТСКОК",
+        "ТЯЖЕСТЬ",
+        "ИСКРА"
+      ],
+      "hand_mask": 7,
+      "mana_after": 88.0,
+      "mana_before": 100.0,
+      "name": "bounce-gravity",
+      "projectiles": [
+        {
+          "bounces": 3,
+          "damage": 9.0,
+          "gravity": 120.0,
+          "homing": false,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 0,
+          "speed": 165.0
+        }
+      ],
+      "reads": [
+        0,
+        1,
+        2
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        false,
+        false
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": false
+    },
+    {
+      "cost": 35.0,
+      "count": 1,
+      "deck": [
+        "НАВЕДЕНИЕ",
+        "ПРОБОЙ РЯДА",
+        "ИСКРА"
+      ],
+      "hand_mask": 7,
+      "mana_after": 65.0,
+      "mana_before": 100.0,
+      "name": "homing-pierce",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 5.849999904632568,
+          "gravity": 0.0,
+          "homing": true,
+          "kind": 0,
+          "life": 1.600000023841858,
+          "pierce": 2,
+          "speed": 165.0
+        }
+      ],
+      "reads": [
+        0,
+        1,
+        2
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        false,
+        false
+      ],
+      "wait": 0.30000001192092896,
+      "wrapped": false
+    },
+    {
+      "cost": 29.0,
+      "count": 1,
+      "deck": [
+        "ГАСИТЕЛЬ",
+        "БОМБА",
+        "ПУСТО"
+      ],
+      "hand_mask": 3,
+      "mana_after": 71.0,
+      "mana_before": 100.0,
+      "name": "damped-bomb",
+      "projectiles": [
+        {
+          "bounces": 0,
+          "damage": 32.0,
+          "gravity": 0.0,
+          "homing": false,
+          "kind": 2,
+          "life": 1.4500000476837158,
+          "pierce": 0,
+          "speed": 70.0
+        }
+      ],
+      "reads": [
+        0,
+        1
+      ],
+      "recoil": 0.0,
+      "skipped": [
+        false,
+        false
+      ],
+      "wait": 0.5,
+      "wrapped": false
+    },
+    {
+      "cost": 0.0,
+      "count": 0,
+      "deck": [
+        "ПУСТО",
+        "ПУСТО",
+        "ПУСТО"
+      ],
+      "hand_mask": 0,
+      "mana_after": 0.0,
+      "mana_before": 0.0,
+      "name": "empty-deck",
+      "projectiles": [],
+      "reads": [],
+      "recoil": 0.0,
+      "skipped": [],
+      "wait": 0.30000001192092896,
+      "wrapped": false
+    }
+  ],
+  "scope": "Independent algorithm over our16runes/3slots/mana0..80step0.5;Noita wiki draw semantics,not binaryparity/trigger/shuffle/spellvalues/fullgameorFPS",
+  "states": 1978368,
+  "states_with_mana_skip": 384768,
+  "states_with_paid_empty_attempt": 670750,
+  "status": "PASS",
+  "version": "0.77.0"
+}

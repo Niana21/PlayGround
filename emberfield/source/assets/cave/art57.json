@@ -1,0 +1,23 @@
+{
+  "version": "0.57.0",
+  "hero_frames": 18,
+  "frame_size": [
+    16,
+    24
+  ],
+  "banks": [
+    "distance-driven walk",
+    "idle breathing",
+    "airborne cloth"
+  ],
+  "binary_alpha": true,
+  "geometry_redrawn": true,
+  "collision_changed": false,
+  "no_reference_pixels": true,
+  "sha256": "ef6cc398fa15f1df1222523e8204737e9049aab1706e16eb36815c56ee09498e",
+  "limits": [
+    "Enemy52/props54/organic53 retained",
+    "No skeletal cloth simulation; authored poses within16x24",
+    "Artwork does not expand simulation collision body"
+  ]
+}

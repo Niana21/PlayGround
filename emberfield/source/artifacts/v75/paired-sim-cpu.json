@@ -1,0 +1,1898 @@
+{
+  "version": "0.75.0",
+  "summary": [
+    {
+      "scene": "idle71",
+      "baseline74_p50_ms": 0.524843,
+      "candidate75_p50_ms": 0.524338,
+      "candidate75_p95_ms": 0.789985,
+      "delta_ms": -0.0005049999999999777
+    },
+    {
+      "scene": "combat71",
+      "baseline74_p50_ms": 0.523601,
+      "candidate75_p50_ms": 0.531174,
+      "candidate75_p95_ms": 0.732711,
+      "delta_ms": 0.007573000000000052
+    },
+    {
+      "scene": "crowd71",
+      "baseline74_p50_ms": 0.612243,
+      "candidate75_p50_ms": 0.642436,
+      "candidate75_p95_ms": 0.857427,
+      "delta_ms": 0.030193000000000025
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline74_p50_ms": 0.648839,
+      "candidate75_p50_ms": 0.646039,
+      "candidate75_p95_ms": 0.828418,
+      "delta_ms": -0.0028000000000000247
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline74_p50_ms": 1.006363,
+      "candidate75_p50_ms": 1.003368,
+      "candidate75_p95_ms": 1.235407,
+      "delta_ms": -0.002994999999999859
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline74_p50_ms": 0.552844,
+      "candidate75_p50_ms": 0.559917,
+      "candidate75_p95_ms": 0.745258,
+      "delta_ms": 0.007072999999999996
+    }
+  ],
+  "pairs": [
+    {
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1427958,
+          "p50_ns": 514975,
+          "p95_ns": 680524,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 722775,
+          "p50_ns": 520477,
+          "p95_ns": 673435,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 872709,
+          "p50_ns": 609665,
+          "p95_ns": 821545,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 702810,
+          "p50_ns": 525251,
+          "p95_ns": 677802,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 848299,
+          "p50_ns": 614210,
+          "p95_ns": 815075,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 736828,
+          "p50_ns": 526251,
+          "p95_ns": 702263,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 850662,
+          "p50_ns": 636931,
+          "p95_ns": 803412,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1400510,
+          "p50_ns": 987122,
+          "p95_ns": 1195486,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 812610,
+          "p50_ns": 552844,
+          "p95_ns": 722412,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 739391,
+          "p50_ns": 523912,
+          "p95_ns": 705298,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1034155,
+          "p50_ns": 528963,
+          "p95_ns": 732711,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1564890,
+          "p50_ns": 612863,
+          "p95_ns": 818219,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1162102,
+          "p50_ns": 543721,
+          "p95_ns": 862878,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1151270,
+          "p50_ns": 625439,
+          "p95_ns": 828696,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 766080,
+          "p50_ns": 535078,
+          "p95_ns": 712933,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 865122,
+          "p50_ns": 645163,
+          "p95_ns": 819351,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1252412,
+          "p50_ns": 995464,
+          "p95_ns": 1195215,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 762401,
+          "p50_ns": 558780,
+          "p95_ns": 728794,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 941367,
+          "p50_ns": 524822,
+          "p95_ns": 698446,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 711985,
+          "p50_ns": 528413,
+          "p95_ns": 703444,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 851656,
+          "p50_ns": 611518,
+          "p95_ns": 815318,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 744686,
+          "p50_ns": 528128,
+          "p95_ns": 709930,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 867373,
+          "p50_ns": 619038,
+          "p95_ns": 827025,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 781010,
+          "p50_ns": 537657,
+          "p95_ns": 704613,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 865811,
+          "p50_ns": 646039,
+          "p95_ns": 828732,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2366099,
+          "p50_ns": 1022995,
+          "p95_ns": 2103268,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 792861,
+          "p50_ns": 553347,
+          "p95_ns": 726418,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 698681,
+          "p50_ns": 520497,
+          "p95_ns": 672804,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 707934,
+          "p50_ns": 523601,
+          "p95_ns": 693054,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1071498,
+          "p50_ns": 615403,
+          "p95_ns": 826965,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 718152,
+          "p50_ns": 523418,
+          "p95_ns": 692262,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1503281,
+          "p50_ns": 948254,
+          "p95_ns": 1157850,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 801734,
+          "p50_ns": 530313,
+          "p95_ns": 705112,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1415258,
+          "p50_ns": 642744,
+          "p95_ns": 846659,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1228770,
+          "p50_ns": 993409,
+          "p95_ns": 1181312,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 753382,
+          "p50_ns": 548349,
+          "p95_ns": 721800,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1345848,
+          "p50_ns": 809264,
+          "p95_ns": 1007857,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 701493,
+          "p50_ns": 521199,
+          "p95_ns": 679866,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 849940,
+          "p50_ns": 612576,
+          "p95_ns": 804573,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 754756,
+          "p50_ns": 517159,
+          "p95_ns": 702641,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 868483,
+          "p50_ns": 621209,
+          "p95_ns": 824136,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 757558,
+          "p50_ns": 528879,
+          "p95_ns": 689908,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1788528,
+          "p50_ns": 688602,
+          "p95_ns": 1004373,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1827594,
+          "p50_ns": 1093184,
+          "p95_ns": 1366646,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 763126,
+          "p50_ns": 545755,
+          "p95_ns": 715675,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 709477,
+          "p50_ns": 519956,
+          "p95_ns": 691015,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 702536,
+          "p50_ns": 525490,
+          "p95_ns": 695020,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 859653,
+          "p50_ns": 607318,
+          "p95_ns": 815516,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1881116,
+          "p50_ns": 841661,
+          "p95_ns": 1461883,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 896734,
+          "p50_ns": 616920,
+          "p95_ns": 824351,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 794942,
+          "p50_ns": 532817,
+          "p95_ns": 699271,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 845767,
+          "p50_ns": 643421,
+          "p95_ns": 811879,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1524518,
+          "p50_ns": 1021092,
+          "p95_ns": 1233194,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1116615,
+          "p50_ns": 567092,
+          "p95_ns": 816334,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1057948,
+          "p50_ns": 586095,
+          "p95_ns": 789985,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 891832,
+          "p50_ns": 595225,
+          "p95_ns": 789112,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 941681,
+          "p50_ns": 676542,
+          "p95_ns": 857427,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 855966,
+          "p50_ns": 531453,
+          "p95_ns": 710269,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 909581,
+          "p50_ns": 622039,
+          "p95_ns": 828022,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 3428852,
+          "p50_ns": 540348,
+          "p95_ns": 1103674,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1352130,
+          "p50_ns": 649897,
+          "p95_ns": 1202988,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1963416,
+          "p50_ns": 1370324,
+          "p95_ns": 1833453,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1275267,
+          "p50_ns": 767487,
+          "p95_ns": 954522,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1156881,
+          "p50_ns": 536870,
+          "p95_ns": 994177,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1467097,
+          "p50_ns": 620378,
+          "p95_ns": 1201361,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2318034,
+          "p50_ns": 647556,
+          "p95_ns": 1350288,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 854918,
+          "p50_ns": 576580,
+          "p95_ns": 825778,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2008315,
+          "p50_ns": 665729,
+          "p95_ns": 1016252,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1398270,
+          "p50_ns": 619141,
+          "p95_ns": 1059043,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 842986,
+          "p50_ns": 645212,
+          "p95_ns": 805012,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1287491,
+          "p50_ns": 999190,
+          "p95_ns": 1189936,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 791034,
+          "p50_ns": 551380,
+          "p95_ns": 721702,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1459627,
+          "p50_ns": 526929,
+          "p95_ns": 743614,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1374002,
+          "p50_ns": 831670,
+          "p95_ns": 1062103,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1060121,
+          "p50_ns": 612243,
+          "p95_ns": 974614,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 895675,
+          "p50_ns": 592863,
+          "p95_ns": 814662,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1007318,
+          "p50_ns": 668654,
+          "p95_ns": 853988,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 775579,
+          "p50_ns": 531787,
+          "p95_ns": 709378,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1409011,
+          "p50_ns": 965696,
+          "p95_ns": 1304738,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1869429,
+          "p50_ns": 1259865,
+          "p95_ns": 1765663,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 828469,
+          "p50_ns": 558933,
+          "p95_ns": 738442,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 792403,
+          "p50_ns": 524338,
+          "p95_ns": 702297,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1120023,
+          "p50_ns": 536727,
+          "p95_ns": 851387,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2231694,
+          "p50_ns": 645565,
+          "p95_ns": 1176613,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 965954,
+          "p50_ns": 694753,
+          "p95_ns": 930298,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1504271,
+          "p50_ns": 628116,
+          "p95_ns": 926907,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 747498,
+          "p50_ns": 535432,
+          "p95_ns": 710109,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 834485,
+          "p50_ns": 645919,
+          "p95_ns": 814317,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2004856,
+          "p50_ns": 1003368,
+          "p95_ns": 1363654,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 996396,
+          "p50_ns": 714769,
+          "p95_ns": 854127,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1009746,
+          "p50_ns": 653568,
+          "p95_ns": 846330,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1330113,
+          "p50_ns": 533119,
+          "p95_ns": 829107,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1186286,
+          "p50_ns": 679254,
+          "p95_ns": 1051801,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 742097,
+          "p50_ns": 524388,
+          "p95_ns": 729322,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 859475,
+          "p50_ns": 616173,
+          "p95_ns": 823677,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1029747,
+          "p50_ns": 666285,
+          "p95_ns": 929827,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1134276,
+          "p50_ns": 738248,
+          "p95_ns": 921533,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1672701,
+          "p50_ns": 1111638,
+          "p95_ns": 1347847,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 774698,
+          "p50_ns": 553644,
+          "p95_ns": 723563,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 695832,
+          "p50_ns": 513863,
+          "p95_ns": 675069,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 902295,
+          "p50_ns": 537948,
+          "p95_ns": 700816,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1046750,
+          "p50_ns": 611081,
+          "p95_ns": 817973,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1432971,
+          "p50_ns": 892297,
+          "p95_ns": 1329234,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2974483,
+          "p50_ns": 647235,
+          "p95_ns": 1492413,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 973777,
+          "p50_ns": 534696,
+          "p95_ns": 702933,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1113725,
+          "p50_ns": 654542,
+          "p95_ns": 827547,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1325721,
+          "p50_ns": 1006363,
+          "p95_ns": 1207433,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 808435,
+          "p50_ns": 555475,
+          "p95_ns": 726920,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 865306,
+          "p50_ns": 580284,
+          "p95_ns": 700842,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1052497,
+          "p50_ns": 721640,
+          "p95_ns": 922669,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 839833,
+          "p50_ns": 608863,
+          "p95_ns": 807123,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 800075,
+          "p50_ns": 524733,
+          "p95_ns": 695635,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 858177,
+          "p50_ns": 618186,
+          "p95_ns": 812970,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1180171,
+          "p50_ns": 528443,
+          "p95_ns": 911434,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1359481,
+          "p50_ns": 648839,
+          "p95_ns": 929601,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1923683,
+          "p50_ns": 1106054,
+          "p95_ns": 1368529,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 865242,
+          "p50_ns": 569744,
+          "p95_ns": 755885,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1127426,
+          "p50_ns": 519719,
+          "p95_ns": 832791,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 703536,
+          "p50_ns": 526316,
+          "p95_ns": 700166,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1968690,
+          "p50_ns": 618499,
+          "p95_ns": 836525,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 4014970,
+          "p50_ns": 527077,
+          "p95_ns": 1650226,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1013125,
+          "p50_ns": 692681,
+          "p95_ns": 856091,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1444433,
+          "p50_ns": 602079,
+          "p95_ns": 816614,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 891256,
+          "p50_ns": 651408,
+          "p95_ns": 828418,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1416637,
+          "p50_ns": 991199,
+          "p95_ns": 1195410,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 788459,
+          "p50_ns": 559917,
+          "p95_ns": 737720,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2089388,
+          "p50_ns": 524123,
+          "p95_ns": 810766,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 3280855,
+          "p50_ns": 586633,
+          "p95_ns": 804339,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1199401,
+          "p50_ns": 685756,
+          "p95_ns": 875133,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 850056,
+          "p50_ns": 588609,
+          "p95_ns": 817749,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 872627,
+          "p50_ns": 624626,
+          "p95_ns": 829848,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 741497,
+          "p50_ns": 531391,
+          "p95_ns": 715700,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 824853,
+          "p50_ns": 645792,
+          "p95_ns": 797107,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1242533,
+          "p50_ns": 997490,
+          "p95_ns": 1203834,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2020376,
+          "p50_ns": 869330,
+          "p95_ns": 1340125,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1320691,
+          "p50_ns": 524843,
+          "p95_ns": 1170939,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 779322,
+          "p50_ns": 523167,
+          "p95_ns": 719687,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1048709,
+          "p50_ns": 608162,
+          "p95_ns": 948467,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1230206,
+          "p50_ns": 520971,
+          "p95_ns": 700419,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 950461,
+          "p50_ns": 616015,
+          "p95_ns": 815270,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 785335,
+          "p50_ns": 526585,
+          "p95_ns": 735042,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 953940,
+          "p50_ns": 727737,
+          "p95_ns": 925441,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1658806,
+          "p50_ns": 1045006,
+          "p95_ns": 1434478,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 755163,
+          "p50_ns": 549997,
+          "p95_ns": 722305,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "74": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 703342,
+          "p50_ns": 515801,
+          "p95_ns": 681446,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 704265,
+          "p50_ns": 522830,
+          "p95_ns": 683812,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1270478,
+          "p50_ns": 815162,
+          "p95_ns": 1018156,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 892826,
+          "p50_ns": 579447,
+          "p95_ns": 764279,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 897221,
+          "p50_ns": 621357,
+          "p95_ns": 816881,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 724481,
+          "p50_ns": 527218,
+          "p95_ns": 684710,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 819217,
+          "p50_ns": 638903,
+          "p95_ns": 805815,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1554357,
+          "p50_ns": 987232,
+          "p95_ns": 1226491,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1278625,
+          "p50_ns": 873729,
+          "p95_ns": 1114221,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "75": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1220215,
+          "p50_ns": 534040,
+          "p95_ns": 982818,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 995946,
+          "p50_ns": 531174,
+          "p95_ns": 700796,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1369869,
+          "p50_ns": 642436,
+          "p95_ns": 1140587,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 868487,
+          "p50_ns": 539529,
+          "p95_ns": 706193,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 883507,
+          "p50_ns": 621230,
+          "p95_ns": 829648,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1155301,
+          "p50_ns": 666145,
+          "p95_ns": 837899,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2021678,
+          "p50_ns": 956755,
+          "p95_ns": 1411717,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2052194,
+          "p50_ns": 1001737,
+          "p95_ns": 1235407,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 765271,
+          "p50_ns": 559393,
+          "p95_ns": 745258,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    }
+  ],
+  "binaries": {
+    "74": "458a377c5bea33b3fec4b153b070804b2bafddc4fe6b0f4047d2a05301d364b8",
+    "75": "ecc4184a2d0520c3822154cfc8c155a36bba5f414a5de4a296c8ca908fb5a3f8"
+  },
+  "sim_input_pins": {
+    ".cargo/config.toml": "10206fa4ff0d0c17055bb561cfc2f28498fb0cd6383b615293815c5c4a36fccb",
+    "Cargo.lock": "e3d3739a0499f68390309b6813c1f1e7b68d0fc77634815b6003222aa382ffac",
+    "Cargo.toml": "8b6d6aec0e68658f1db544b9a0749675ae7e3025c63f461e4bd5bad829f74aec",
+    "crates/sim/Cargo.toml": "a6d52d6a99dff2a0a36ae8c594bc1ecc9357c7b702757a421e1b2d20805e977b",
+    "crates/sim/examples/biome_audit46.rs": "73af9bd624f48a3de024d6b6e5e3c3b9419a155b429c9bd770fa48c52424529e",
+    "crates/sim/examples/blast_audit40.rs": "b4c04815e030495a07b9c720b7ef150e953ccf86fd8ab11b251a2f3869f10dd9",
+    "crates/sim/examples/cave_route.rs": "dc371acc11830d616681135d95b4e5353398125cc9810a67b655e3910f38ecd9",
+    "crates/sim/examples/combat_material_audit60.rs": "a4c90a19bd85236b8e4b3d9e1f541d91f2cfd83d098736c81031e90652fca87a",
+    "crates/sim/examples/depth_route46.rs": "8c01763afce5b8a22015ec55fd17726c2f288173a8441f46b4354919146f712c",
+    "crates/sim/examples/ecology_audit41.rs": "7d15ea30059a8a2763b6f0f88b646149ead2069d94ba3a14b1a79f7d4b49afc7",
+    "crates/sim/examples/ecology_audit66.rs": "73a1d94962bbe7cc79c7a9a208c2541db6f420ab91bb390a0e337f980bbf4d85",
+    "crates/sim/examples/flask_audit59.rs": "0dc16a0ca9649b09334d54499505a7fc8c81dacd291403d10ef3a8d1ef794272",
+    "crates/sim/examples/flora_audit47.rs": "db680c6408232346c30bcb1e2b359f31972f15833db4e171fab7096c4c2fdae1",
+    "crates/sim/examples/flora_audit49.rs": "83f9e02e5dbedaf644e05eb61a03adceb5daf35ea906283e320f67f4ef8b075c",
+    "crates/sim/examples/flow_audit42.rs": "66c857217fb17b8875f22d8421307e4cd85e534141fed63ec931aff334601787",
+    "crates/sim/examples/habitat_audit49.rs": "059995ecba418e4ff30232a2ee79c64e11643eef780c45737302448b1ff52530",
+    "crates/sim/examples/landmark_audit56.rs": "b04754e695a5ac8e6e5b97b9894c2546882774663d8efba50bb8435114cd5421",
+    "crates/sim/examples/material_audit38.rs": "5b6b5ae4fde490d83f4ffce42122b92f7bc5d6f5917376f02d062b5488bb5423",
+    "crates/sim/examples/physics_audit48.rs": "e204035f6be438d3a3f509d82575c77b01894cad7397f9e24b149d8bae714129",
+    "crates/sim/examples/physics_audit49.rs": "db78592c637446f01e3e073bdcabb1b882227e298bcaf6c83560bd52e20b395d",
+    "crates/sim/examples/province_audit55.rs": "79e943ff7328d9b5b80b631dcdfa0bdff992cf69cfd68ee04a4293346e3c0aa1",
+    "crates/sim/examples/reach_audit58.rs": "4ac4db313c1baa566c80561f901cc2d3ffb997cbd713f94c9e537032db64f7ed",
+    "crates/sim/examples/reach_route58.rs": "9e08267033c4f36e676d3edbff756b29f2ad12b3d7b6389c155c6ccf721444a7",
+    "crates/sim/examples/reference66/ecology65.rs": "82a547a9e20a51aa90fd278603e32d48318871975ef877f2c538e8926f8d1b26",
+    "crates/sim/examples/seam_audit64.rs": "11c4ee306f0743fe0c942fe11e910ba0e2d10693e8771b653dd00e1c8fa6d4a5",
+    "crates/sim/examples/seam_audit65.rs": "1ae270a9a450fa796ce9e8517779622dc63407e092acc1e219cfc381f68c9191",
+    "crates/sim/examples/seam_explore65.rs": "ec6fadcf54e7ae4e2e9e65df0c679fb86d31a98b51e139a3541f9861576c01fe",
+    "crates/sim/examples/seam_route64.rs": "f4c1655783d4f41e66a8e6179f29522e7a563f163f47ca3d789d8479a3fd56f2",
+    "crates/sim/examples/seam_route65.rs": "858554a431f1e36a6e8aeb85519e6e302bb973e429123e2554fdb7cc3a3f47b9",
+    "crates/sim/examples/sediment_audit50.rs": "e60a18d51f346a449c667cc0edeb86a5144c0d8934e83989a84d51ac7e5c66ac",
+    "crates/sim/examples/sim_bench72.rs": "2e7070787aaded59fd19f83c164d032ac59c1d256b0dc6a770c75a716f9c1faf",
+    "crates/sim/examples/surface_audit54.rs": "c74e92707631a4f04a112f5703aabe96626046878b2aebf828d4a6feb6740cec",
+    "crates/sim/examples/tempo_audit43.rs": "a85e92b3d8377011952ce7f28c10576a971ba5c3d67756dbbfad5cb9ef5d73a6",
+    "crates/sim/examples/terrain_shape45.rs": "9f1eb98b4b7596bf0c03e2d925bb7505ee20dd1bd5d87d9c8f3380d56dbfb136",
+    "crates/sim/examples/thermal_audit39.rs": "2957e15f20a2106f5f701630b78575bf6544c7f0bb9593ea23e96ebd29232d39",
+    "crates/sim/examples/thermal_audit40.rs": "d45bf5ffa4bb18720cf93fc04acaf1b8fdd0b4b2e0948bd1f09cf630c2f5e6f1",
+    "crates/sim/examples/wand_audit44.rs": "4ec9e63728de7dd20fb9f52035576d42d52e50e03be3103f6d38caa695f85d8f",
+    "crates/sim/examples/wand_audit62.rs": "8aef1d5b27b185e697079d057e89cada2c2c4ab312cea6283371c8a02228fe63",
+    "crates/sim/examples/world_audit.rs": "0fbe1f0226286e9b5b2c5cad4b13fbff470ad3c0b1caf6dd1325d19acd351790",
+    "crates/sim/src/arsenal.rs": "0984839e328751049eac5653fc2cd50e5bb4adce06311a91024dab9ff64637cd",
+    "crates/sim/src/bin/animationreplay.rs": "d07e388fa33f9be087e445f5d5fd52ea8020b45a4af43387ed0999102e88aac2",
+    "crates/sim/src/bin/buildcheck.rs": "69f613df34ebd7ef9fa0550cb3d65c6566069153ef597d5261389b5b4ef1bfe1",
+    "crates/sim/src/bin/crowdcheck.rs": "f2905f62b65037ada6993d75c80a2c0ac334c4ea0bfb1788613c628759c601a0",
+    "crates/sim/src/bin/gemchasecheck.rs": "e3963ef92f6bb5a28b3a0b2e64aab8737d41d0b6350942242ad6145b6beb9167",
+    "crates/sim/src/bin/geometrybench.rs": "9dc90f2ee24e1bf36f7655149eb95bfc9a4ec744122c7c18b00cfcddf1719e3a",
+    "crates/sim/src/bin/orbitreplay.rs": "23a3d40b2e3ca982cbc20dc1ed01ae45cebb4e0d17b81a8d0f685e71c5ebd615",
+    "crates/sim/src/bin/pacingcheck.rs": "491568fd393e825e890bcc54a16748e6ef67d45ce867874534b161fb6be01835",
+    "crates/sim/src/bin/routingcheck.rs": "44e361051e552911c3379a6e0a2b229c25b77813f64ab6b3d653d0934bba188f",
+    "crates/sim/src/bin/simcheck.rs": "b3d94d4664bd1ac9a12227fc00b319bebd3d77dcdc38f4c8132d7ff439a69fa1",
+    "crates/sim/src/bin/treasurereplay.rs": "72c8d7ab0398cb50c2d4f687f1aaabfe6b4e348adb4593c60b39537b10b839d5",
+    "crates/sim/src/builds.rs": "0d9f435dd07784f9c3eb0f268799dbe39efd04c9f1f6e2920ee1434162f99b3d",
+    "crates/sim/src/cartography.rs": "ff6c1b1967c5f51017c5bfa581bddc900d457b0ec1bae2ca617f5aa5bb71d69d",
+    "crates/sim/src/cave.rs": "3b36420f371b40b1afb997823f985eec41b752dba504e88aff75cba8a6bb5000",
+    "crates/sim/src/cave_ancient.rs": "94b7caf9d1b37608bd0f4f314251ead0a565b50a769f6f46ee00c67533a601f5",
+    "crates/sim/src/cave_blast.rs": "fa2485e8851780c5b4d87647b4e49f9bb3284367a414245fee7c53bd57a86c3d",
+    "crates/sim/src/cave_blast_tests.rs": "38d47191edf9de930f5c9985fcf08c7e981b86f6ffa13f465ad1e02cb5344d22",
+    "crates/sim/src/cave_bodies.rs": "0818fc8842219f5f30535cbb059ea58e4c1c96a752054e54879ecbf4a3e3bd6c",
+    "crates/sim/src/cave_bodies_tests.rs": "653a53eaf4c8f0ba439cd4a152c98abfe4d81f220a082d59a49e02657c50d6b7",
+    "crates/sim/src/cave_combat_material_tests.rs": "9c38af1ce679501acc2eb4f0b822abaf3428b302eab24fcb528614433da0ec1f",
+    "crates/sim/src/cave_combat_materials.rs": "cbbc0464bfcb9f68c762b62183bf7f454ff03148e80539acfe8d2648eaa18a70",
+    "crates/sim/src/cave_creatures.rs": "c41628b06577289d3de98dd897961ade87216b67af19546cfd5d9ce98164c2fa",
+    "crates/sim/src/cave_depth.rs": "f413bf72df9ef34df7294402684837cf179d8d09b92bc6a83b95ce61020210df",
+    "crates/sim/src/cave_ecology.rs": "724ca491521449397befe34dcfaeafe15f94bd19fa687c58e66e80dd8fbcd125",
+    "crates/sim/src/cave_ecology_tests.rs": "4f080c5f06c750a96cc992cd782747befe1622d904321c5cb2b3b63bfad71310",
+    "crates/sim/src/cave_engineering74.rs": "46e6423a78807a8e3ba466bbd14bcba32b0ba407c2b3dd36695b0c8efec88a16",
+    "crates/sim/src/cave_feedback.rs": "54c373518b996cfee20adeef60f0d923171ad4e0890bcf4b781d78b80a496516",
+    "crates/sim/src/cave_fieldwork74.rs": "756db4a2f860b1cff523e8e7e085d755d0d793dae2af05c1108cd55f59f4ba9b",
+    "crates/sim/src/cave_flask.rs": "f6622f3d6810cb6e8ba37b4041acf1d374358b8d241dd52f23412ac3527eef37",
+    "crates/sim/src/cave_flask74_tests.rs": "4ccc21f5e8dd5a1e630309ec2468be456ed53190fa7325cf3ea25f9ccc798c52",
+    "crates/sim/src/cave_flask_tests.rs": "c67be87a246e605cb5ee3acaef6bd377cacd5515b571f616ccd1cf4accce040b",
+    "crates/sim/src/cave_flora.rs": "05ea23adcf69abeffe4c377d5cc295328a512098baf378d305047c3328ed673a",
+    "crates/sim/src/cave_flora_tests.rs": "d75cba756241290efd8c3c2aaac8d44131ffe4200f8a2f600acb55a5c22d2a8b",
+    "crates/sim/src/cave_flow_tests.rs": "59ed88f280ae1602078f6e2ecc445cf9d46fc12a618dfcbd61712974b8550cb2",
+    "crates/sim/src/cave_geology.rs": "9977843464344b838403385898122d57b5866683710f77a59dffb31fd1cbbdfc",
+    "crates/sim/src/cave_habitat.rs": "376b2594cca689552eb680c1b2a6d3f51e491e44c102fc4723993609cec20bc9",
+    "crates/sim/src/cave_journey73.rs": "7b8257bbf070d5fc690ad76680d61b7f749efa15ab4e62b750e2b5c705f6dd73",
+    "crates/sim/src/cave_landmarks.rs": "36f38e493523e244abbcc1a8373b7596c2050c31ce5f4a3b9bcc2183ace8d6bb",
+    "crates/sim/src/cave_landscape75_tests.rs": "5555f8bdcc87ec9811c858831260166c59b9a21f4fc1a2c4c9bfe43c432d7f1d",
+    "crates/sim/src/cave_locomotion.rs": "1e9b8df9edbf15a326ebfad30606d6a8da805a59ee02d4f8eb087bf68278c210",
+    "crates/sim/src/cave_loot.rs": "cf3901339971cf867846da1f59f6b912bd86db1408ee48108c3d93f24f2962cf",
+    "crates/sim/src/cave_material_reference.rs": "fa84fba299a1bf45dd2b7c8ba3c5ade6253b7c06dad4d90a13a334c45f992d21",
+    "crates/sim/src/cave_material_reference42.rs": "e15116d5babb4bec64bdc277f6a5ff65e15ff491267f7fb2d635ca674f0ed282",
+    "crates/sim/src/cave_material_tests.rs": "f169967e8509870b50b8970411195d99ee958a9848a7cdb63016eb8b3b278dc6",
+    "crates/sim/src/cave_materials.rs": "980771fc616dcfd506e296495b718e08661e881d0ae315141d2670c4d9266824",
+    "crates/sim/src/cave_nature.rs": "340a04242a976a7a912127be4dd590f3e923aa5e8a6acf86e75df13fae0ed57d",
+    "crates/sim/src/cave_nature_tests.rs": "e4ab3bbe737cb624d0575c0a294fbf85cf590267b66a49045a214be4f2edaed9",
+    "crates/sim/src/cave_projectile71_tests.rs": "cd93070791e627d4da8c380216affc2fa57fbe92dc355c90367983d9a055214e",
+    "crates/sim/src/cave_province.rs": "19dbc34d540b72287cca3935f1490507f4f0d25e244409376274464481d6c7a4",
+    "crates/sim/src/cave_reaches.rs": "4b7b00c3fceec5ac349c646db0e5b24acf20788e36c03bc90ebda17bcc6caf62",
+    "crates/sim/src/cave_regression73_tests.rs": "496516f4238e2b1782b7141f912c06c1d632a66fb35688caa9312c032ee71827",
+    "crates/sim/src/cave_regression74_tests.rs": "674b7c76f579d24dd7304d7b944e489d3d33890424a4251fc0481dd6d54a4e6d",
+    "crates/sim/src/cave_ruins.rs": "ae8834ef659cd895c119e22d24b7475b912657265df66ce64e2027ca2d94a196",
+    "crates/sim/src/cave_seam_access65.rs": "6e13906f7aeb4040f1f98c5d2ec69abfa916aa55a082d032be1e531fd7814e31",
+    "crates/sim/src/cave_seam_access65_tests.rs": "70bfed228b4c3cdaeb2a3e0b061bbf0979d187d426885f3356ae869169e4a0dd",
+    "crates/sim/src/cave_seams64.rs": "4b0d62051e35ea2fa8a60d475df405aa9a3b8c3c48722b1726d122c99d9d9faa",
+    "crates/sim/src/cave_seams64_tests.rs": "1a2049fcb12e30d19ab281f48da0ddfc160b15ec9117fd8836929e7dcfa77fb1",
+    "crates/sim/src/cave_sediment.rs": "2ca348b20ad0c1592b026d32d74e5c187156b055342ed2de10dc6187ff707660",
+    "crates/sim/src/cave_sight66.rs": "2edea17a59ee59a5dd533455688da5eb0eae6db95c1e2e7f75db556ba3eddb1d",
+    "crates/sim/src/cave_sites.rs": "5d67a4ce6c813f4bd85b4a236a7b037d5aed1969417f3f35f047bda73dc9515f",
+    "crates/sim/src/cave_spells72.rs": "856103436966bbf5584216977d39b32f59ddaea928b7c2214eff891552106bd5",
+    "crates/sim/src/cave_spells72_tests.rs": "8604f8e085cdecd472d2efdcc2f7eaeb4054402bc0343f5ff97b72a16f3d40a3",
+    "crates/sim/src/cave_surface.rs": "47002abfb2709ff777bd76c7ec2fee2297d5a4f9dafb3c8f4148f359362772dd",
+    "crates/sim/src/cave_tempo.rs": "92596b548153c9e50ca02b7d82586ebf72005ae022e9615cbcd34a7d0cac0cfa",
+    "crates/sim/src/cave_tempo_tests.rs": "fb8742aba454da77adc7c68b50bf9cd84a200e35d790dceec5e5de6ab4b21c70",
+    "crates/sim/src/cave_thermal.rs": "e37b0ae234c7a7b0974bf39061314b5af85b035726c5a8aee9956f8d04cd0d84",
+    "crates/sim/src/cave_thermal_tests.rs": "ae4c2e8431a9a0cacf193421d14354f490f0de6b03ba2698fa76c913139a3a44",
+    "crates/sim/src/cave_wand.rs": "8a1ecd3276df277950cf19b11ad1f393ea3a42a568f38d54b10451838e03e0d1",
+    "crates/sim/src/cave_wand62_oracle.rs": "cc5d88a4bfedfc976fec624f0c75e31fbb10e3ba6987e0b60acafd9b0387d541",
+    "crates/sim/src/cave_wand62_tests.rs": "d40f46080bdaf1b68032578f930d391f7014df7b1607fbdf78007aea9e0c726c",
+    "crates/sim/src/cave_wand_tests.rs": "7933facd33cffb57aab7f2a7f8745c0c04347a35b9950a48eafdb1347282500a",
+    "crates/sim/src/cave_world.rs": "a9f1a64f41898c8416537842266a08764e4ce3657244f84ef7ddaf3f1f5c05fc",
+    "crates/sim/src/combat_stats.rs": "5c67ecffaca7ffd0b0ae01231b42f525abfd8fea3e01de4a1bf2f612a27b752c",
+    "crates/sim/src/content.rs": "0fddec98296050afc726b9ec574dbc98a7079ba146463752d472e2ee461bc335",
+    "crates/sim/src/director.rs": "9686a0108f511a329131d27e830a4bbf3962c42ac97e42efe170aee86f537e7e",
+    "crates/sim/src/friendly_motion_tests.rs": "66f6b0dc1a9a74f4682428a705395277c8f4b65e4cc087b087b33c8ecc6a38c1",
+    "crates/sim/src/hostile_motion_tests.rs": "97513338f87ec7b77117108c4030143d2c0dd35243cc1c4ecf22b0c9b0ba8eb4",
+    "crates/sim/src/i18n.rs": "d43cd0534d67bd59676cc844a3520e54409d7b2b0d1d62120c3e9d1dbaed6791",
+    "crates/sim/src/intent.rs": "7fc84c6073ba90232a35b24bef67ff998a3424ec6f19c59c7d4a40f589f500f8",
+    "crates/sim/src/intent_cadence_tests.rs": "8843d9c07709508f0175403d774b942dae4e92572443eccbb0f261c07e4dee48",
+    "crates/sim/src/lib.rs": "ddb37f0a137b847384d0125e078dd180c36fd2ee2828bc6ccb1feac89291d062",
+    "crates/sim/src/math.rs": "042dee9b0f2077a30ba0acd09d729fab2ca11a38e279a217f2f99ab2cd643eed",
+    "crates/sim/src/navigation.rs": "57b4e9f37f6cd5433b5fb82bd9e8be396ff978e0b1bb0de7526d764cbabdfc7e",
+    "crates/sim/src/navigation_fallback.rs": "a59e94672657a3d21ce5b637b29ceecd9784eebfaceeb0902b51765400443657",
+    "crates/sim/src/progression.rs": "d8fe960430a4138001864896a6074ea4f82217bb94806b6c39880eb97fc4c2f2",
+    "crates/sim/src/remains.rs": "309c3fbd029c77b7cee5b7f6f62af4c377abb13de59def2348858298a5f32cc8",
+    "crates/sim/src/save.rs": "34d16f8e89a370e0fe2949935a86cb8291de543451f50ffcdd9de2bab5088cfe",
+    "crates/sim/src/spatial.rs": "a2763dc3a0cf5a1ae4d12f415c40ddef0dd97820e9bb577bc985bac1f0efedf3",
+    "crates/sim/src/stage.rs": "3bf15306dd9119da86974037aca9f271b3fd59e8aa87ddbf698e64b3cee068ad",
+    "crates/sim/src/supplies.rs": "c1ad2a7524f0a01fd14ab5ff8848018cd5b26142cef7ada3ec663d983dff6958",
+    "crates/sim/src/treasure_cache.rs": "d2d39011e9837618eca92d51594465d5f6cec71949c40aea0b40388d3de5d8e2",
+    "crates/sim/src/vows.rs": "2871f9690c57d58694d52378785d6a55af3a20b9b0d3ec30863892f621b5397b",
+    "crates/sim/src/weapon_timing.rs": "8f8e63d56d8b5f00868cc33d99844e1e23769e2bd445f77d444dd9a1b600386b",
+    "crates/sim/src/world.rs": "78c89a24dc6f482ad0bb2c1eb80ce241845def0bf1ce005c44508581fe25c187",
+    "crates/sim/tests/attack_cycle.rs": "b3b01236c750054f2b3ba8859866e21585dc7dcc3b40339e2307a61f7f78e339",
+    "crates/sim/tests/attack_readability.rs": "33e2e037006da72755021a94d617c28f5b4804f5fa4deda4e39e77e346b3a567",
+    "crates/sim/tests/buildcraft.rs": "ff1b4c9b2d82129e45e3ee1f23340292ea9dd756e4d705e5846ef028a562a7ff",
+    "crates/sim/tests/cartography.rs": "e1d179fcda199ac36447e94e30e618617295f6286bc75f59c31a90fe610b2301",
+    "crates/sim/tests/combat_quality.rs": "bcad36c249be6aec78cf471c971361d813a97e7191fe9ea62f72cb8cf836c64e",
+    "crates/sim/tests/covenants.rs": "564b3f7002b7785e0467f0383ce5b4ab98027b904249abec35b1237d9fe3ffe2",
+    "crates/sim/tests/damage_sources.rs": "27fad2ec066eeb855e6b995eb8cfbaf5aa2af4120b6f1675146c519499bd5c9d",
+    "crates/sim/tests/director.rs": "f9fb537aa8249359a9721264567b46cd377f7e0fc305d4c5d84999eea3facf3b",
+    "crates/sim/tests/equipment_time.rs": "43f6f7294948d71a9f6e37f8fdf9a70409a88582c1d350db6842709f4ebcd1a0",
+    "crates/sim/tests/expansion.rs": "1f22a9e8e1ffd69a1dbe9c05ab79efce03ce6890b8a201096ad4db18be3601e4",
+    "crates/sim/tests/flame_timing.rs": "1ccaaf28de3490e9f4bb9ab5388171e7213b8696a440a9dea067a4f5ce0694e5",
+    "crates/sim/tests/forge.rs": "b12bd57ca06e6a96834342f94f2c4ce20f0044999fe584966f7f42d1201e0b12",
+    "crates/sim/tests/friendly_motion.rs": "3a6e2ece1da2e6c6f4f930ebe9986d7ebce1e3a4d5cd82b812dc21792c34d217",
+    "crates/sim/tests/gem_flow.rs": "d4140395d55add7eac03e38079b03be712e5c60ade3a4778f45ee8fc8530d4b2",
+    "crates/sim/tests/geometry_equivalence.rs": "b9c1ce0f436b1ffd3c9d6601024f4bf6f8bcadab027df435b47c34d5279f6d87",
+    "crates/sim/tests/help_contract.rs": "f57a052e1ca21f7f57af4d40c358d977b6fb7881b4120040ed6848ce7d4f4d17",
+    "crates/sim/tests/hit_feedback.rs": "172d24dbb412d222110965fc27c946596a0dff9b7768398d5ba966948bf93978",
+    "crates/sim/tests/horizon.rs": "12bf9ed7edb948c2ce46f8f7a7dc9973f94f9002f1f4f08ea6f289dfdf781ebc",
+    "crates/sim/tests/hostile_motion.rs": "92e166a92dc7e11b424ec4172d4ee0e6bbcbe53bb3bc83d3830e8820d0876dcc",
+    "crates/sim/tests/intent_and_choices.rs": "c6a58576735320197c94f2e6d5c9b110e6bb564652cf6a11d2a0eba4e08b4317",
+    "crates/sim/tests/navigation.rs": "60e24043688e13cc2c2bb712bd79af0920b86f74192ab30d3a24844428e4cc64",
+    "crates/sim/tests/orbit_iteration.rs": "70101ecef30caad7fbe9c45e408398f5b806e3583f026b3f49e14689703caff9",
+    "crates/sim/tests/pickup_policy.rs": "4048ba0a79a2c7ef56c6ddf9c11c9cb0f65a5e804771fa162e7f7e976839d6cc",
+    "crates/sim/tests/pixelbound.rs": "fbb99a8a01227d5b17c36a491904f9456fe52dd04a7bd995d3781bf544c4e947",
+    "crates/sim/tests/planned_build.rs": "5a6078a2e97465b115ed71862fea94e5156f25e154397a41cd1338f3e1766d44",
+    "crates/sim/tests/presentation.rs": "d02da3114f88f0d09e17ae0fa7c5ac9ac94b98c5c1a3884443b2ce5d4da6533c",
+    "crates/sim/tests/realms.rs": "e19516ff405ba55368cf8d947dd5f8d450177d3397d5bbe421a7ec73343e304f",
+    "crates/sim/tests/remains.rs": "fdecfd3aa3855162f7a9a06d03c81057fc7e183dc178b93f805f2498d9371e8b",
+    "crates/sim/tests/route_focus.rs": "d62c6bec815771573c323f6e38d303d39da550780de9f32d9531f14fceea2ab8",
+    "crates/sim/tests/rules.rs": "aa0a10ba7950f29842798811b86fc2f92ffad9a94ad7c17a9b36165b64deba29",
+    "crates/sim/tests/treasure_capacity.rs": "e10cb424312518ddd1046cca086838d38aeb09943b9f88b0566d1615bac6da2d",
+    "crates/sim/tests/treasure_readability.rs": "dd318bc78971fc811858224e77ff88dc2aa430d272b5d9b41bdec127fbf8f1d0",
+    "crates/sim/tests/vows.rs": "ee29d58cbfd12ca51939267a4c912234ab95dba2ce9e1e48521821010cdda24c"
+  },
+  "profile": "release opt3/thinLTO; prepared deterministic Cave.step workloads; 30 warm +120 measured ticks; median9 alternating runs; pool refill outside timing. No rendering/GPU/physical Android/FPS measurement.",
+  "compiled_input_pins_sha256": "626dd08795457fb00c10bd99329a4fe306511c3f7902c7d0d4dcbf5018a15fcd",
+  "not_universal_speedup_claim": true
+}

@@ -1,0 +1,55 @@
+{
+  "version": "0.52.0",
+  "origin": "Hand-specified new motifs over own source only; no Noita pixels imported",
+  "assets": [
+    {
+      "file": "hero52.rgba",
+      "frames": 18,
+      "size": [
+        16,
+        24
+      ],
+      "sha256": "5652e8778cc2ea0ab8bcf91fb3b7d7e621059ae0d2339e3de79a8d29126c2fcc"
+    },
+    {
+      "file": "enemies52.rgba",
+      "frames": 90,
+      "size": [
+        24,
+        24
+      ],
+      "sha256": "e7fa5c6f463ebd6cd7634cff8b444ea7540b62005880f3c2140d07783888c8a6"
+    },
+    {
+      "file": "props52.rgba",
+      "frames": 13,
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "cb097cf9cf8fef3bf772b1635753679af41ee2a2adb41672226717544f319583"
+    }
+  ],
+  "prop_names": [
+    "chest",
+    "bench",
+    "seal0",
+    "seal1",
+    "seal2",
+    "gate_closed",
+    "gate_open",
+    "offer_spring",
+    "offer_vessel",
+    "offer_ember",
+    "bolt",
+    "bomb",
+    "minecart"
+  ],
+  "enemy_names": [
+    "burrow-bat",
+    "armoured-marksman",
+    "spore-bell",
+    "bronze-moth",
+    "mineral-sentinel"
+  ]
+}

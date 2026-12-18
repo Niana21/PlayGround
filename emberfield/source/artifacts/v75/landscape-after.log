@@ -1,0 +1,272 @@
+   Compiling emberfield-sim v0.74.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 10.63s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-e20e863c5fb3964e)
+
+running 6 tests
+test cave::landscape75_tests::competent_host_is_the_majority_in_each_province ... ok
+test cave::landscape75_tests::intact_host_rock_does_not_contain_mobile_sand_everywhere ... ok
+test cave::landscape75_tests::intact_sand_still_exists_in_finite_authored_pockets ... ok
+test cave::landscape75_tests::forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab ... ok
+test cave::landscape75_tests::landscape_keeps_existing_actor_route_and_finite_physics_contracts ... ok
+test cave::landscape75_tests::mountain_profile_is_not_one_straight_diagonal_cut ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 695 filtered out; finished in 1.29s
+
+     Running unittests src/bin/animationreplay.rs (/var/tmp/ember-v33-target/debug/deps/animationreplay-b348f90ef13a61df)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/buildcheck.rs (/var/tmp/ember-v33-target/debug/deps/buildcheck-586e9a3425806915)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/crowdcheck.rs (/var/tmp/ember-v33-target/debug/deps/crowdcheck-4fdfa9bc67b5fe77)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/gemchasecheck.rs (/var/tmp/ember-v33-target/debug/deps/gemchasecheck-9939d26a9a1f1932)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/geometrybench.rs (/var/tmp/ember-v33-target/debug/deps/geometrybench-d280d0bde7464c3c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/orbitreplay.rs (/var/tmp/ember-v33-target/debug/deps/orbitreplay-723f3c112ec7d09f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/pacingcheck.rs (/var/tmp/ember-v33-target/debug/deps/pacingcheck-b41f72c77027f55e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/routingcheck.rs (/var/tmp/ember-v33-target/debug/deps/routingcheck-3b2005359d57278a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/simcheck.rs (/var/tmp/ember-v33-target/debug/deps/simcheck-6c9765e5c2010390)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/treasurereplay.rs (/var/tmp/ember-v33-target/debug/deps/treasurereplay-d385d71d06470dd4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/attack_cycle.rs (/var/tmp/ember-v33-target/debug/deps/attack_cycle-f604ba1287aed35f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests/attack_readability.rs (/var/tmp/ember-v33-target/debug/deps/attack_readability-e568681acc4c733a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+     Running tests/buildcraft.rs (/var/tmp/ember-v33-target/debug/deps/buildcraft-32a4456d12d9df26)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 35 filtered out; finished in 0.00s
+
+     Running tests/cartography.rs (/var/tmp/ember-v33-target/debug/deps/cartography-f249ae73006f79f2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 0.00s
+
+     Running tests/combat_quality.rs (/var/tmp/ember-v33-target/debug/deps/combat_quality-151ac25d2108f233)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.00s
+
+     Running tests/covenants.rs (/var/tmp/ember-v33-target/debug/deps/covenants-676e25841a7ed1a6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.00s
+
+     Running tests/damage_sources.rs (/var/tmp/ember-v33-target/debug/deps/damage_sources-f11b7ef34e147ee6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+     Running tests/director.rs (/var/tmp/ember-v33-target/debug/deps/director-4325e7ff86a5e1e3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.00s
+
+     Running tests/equipment_time.rs (/var/tmp/ember-v33-target/debug/deps/equipment_time-a7c76243d89fc3ab)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/expansion.rs (/var/tmp/ember-v33-target/debug/deps/expansion-12449e3f5115a829)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 0.00s
+
+     Running tests/flame_timing.rs (/var/tmp/ember-v33-target/debug/deps/flame_timing-356e64911c89bdae)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/forge.rs (/var/tmp/ember-v33-target/debug/deps/forge-a59994f75284b072)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 29 filtered out; finished in 0.00s
+
+     Running tests/friendly_motion.rs (/var/tmp/ember-v33-target/debug/deps/friendly_motion-87e0c19c68ff9d11)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/gem_flow.rs (/var/tmp/ember-v33-target/debug/deps/gem_flow-008afde2649a9058)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/geometry_equivalence.rs (/var/tmp/ember-v33-target/debug/deps/geometry_equivalence-b85cceaaf8c77cca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests/help_contract.rs (/var/tmp/ember-v33-target/debug/deps/help_contract-8de47a614541815b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests/hit_feedback.rs (/var/tmp/ember-v33-target/debug/deps/hit_feedback-85a85e8c7e33dcd0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s
+
+     Running tests/horizon.rs (/var/tmp/ember-v33-target/debug/deps/horizon-50ff65ee4c77e1c9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 19 filtered out; finished in 0.00s
+
+     Running tests/hostile_motion.rs (/var/tmp/ember-v33-target/debug/deps/hostile_motion-870df000b36f6039)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+     Running tests/intent_and_choices.rs (/var/tmp/ember-v33-target/debug/deps/intent_and_choices-bc0ad99252fd72d4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/navigation.rs (/var/tmp/ember-v33-target/debug/deps/navigation-0a5db5084ed0628e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/orbit_iteration.rs (/var/tmp/ember-v33-target/debug/deps/orbit_iteration-581064f09221f41c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests/pickup_policy.rs (/var/tmp/ember-v33-target/debug/deps/pickup_policy-da5c6ec7c483ceee)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/pixelbound.rs (/var/tmp/ember-v33-target/debug/deps/pixelbound-b145ff7e5bef3ec9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 23 filtered out; finished in 0.00s
+
+     Running tests/planned_build.rs (/var/tmp/ember-v33-target/debug/deps/planned_build-2b747606b05a1809)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s
+
+     Running tests/presentation.rs (/var/tmp/ember-v33-target/debug/deps/presentation-3e000175873fd802)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+     Running tests/realms.rs (/var/tmp/ember-v33-target/debug/deps/realms-11223a676b0fffac)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 0.00s
+
+     Running tests/remains.rs (/var/tmp/ember-v33-target/debug/deps/remains-130a026bdde52a51)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/route_focus.rs (/var/tmp/ember-v33-target/debug/deps/route_focus-fcfd3851dcd75bd6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/rules.rs (/var/tmp/ember-v33-target/debug/deps/rules-97c9f5d91737b241)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 0.00s
+
+     Running tests/treasure_capacity.rs (/var/tmp/ember-v33-target/debug/deps/treasure_capacity-1c517211025cc87a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/treasure_readability.rs (/var/tmp/ember-v33-target/debug/deps/treasure_readability-c927339deb939bec)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/vows.rs (/var/tmp/ember-v33-target/debug/deps/vows-35425c32ed44c3fb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 35 filtered out; finished in 0.00s
+

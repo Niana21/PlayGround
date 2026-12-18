@@ -1,0 +1,33 @@
+   Compiling emberfield-sim v0.76.0 (/home/user/emberfield/crates/sim)
+   Compiling emberfield v0.76.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 17.32s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-8887213c0a3af032)
+
+running 14 tests
+test cavern::contract77_tests::cast_flash_is_at_the_simulation_spawn_not_twelve_cells_ahead ... ok
+test cavern::contract77_tests::aim_warning_cannot_cut_a_closed_diagonal_corner ... ok
+test cavern::contract77_tests::flask_drawing_does_not_paint_over_rock ... ok
+test cavern::contract77_tests::death_pose_holds_terminal_authored_frame ... ok
+test cavern::contract77_tests::last_fuel_tick_still_has_thrust_animation ... ok
+
+thread 'cavern::contract77_tests::quiet_mode_suppresses_landing_dust' panicked at crates/game/src/cavern_contract77_tests.rs:69:5:
+assertion failed: b.iter().all(|v| *v == 0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cavern::contract77_tests::quiet_mode_suppresses_landing_dust ... FAILED
+test cavern::contract77_tests::rising_and_falling_do_not_use_identical_grounded_bank ... ok
+test cavern::contract77_tests::sleeping_enemy_recovery_uses_same_frozen_clock_as_stagger ... ok
+test cavern::contract77_tests::stagger_does_not_freeze_hit_flash_forever ... ok
+test cavern::contract77_tests::stationary_modified_shot_keeps_glyphs_outside_head ... ok
+test cavern::contract77_tests::trail_cannot_cut_a_closed_diagonal_corner ... ok
+test cavern::contract77_tests::water_reserve_does_not_block_available_oil_in_mixed_outlet ... ok
+test cavern::contract77_tests::wet_coating_does_not_hide_additional_oil ... ok
+test cavern::contract77_tests::wet_enemy_status_bar_is_not_oil_purple ... ok
+
+failures:
+
+failures:
+    cavern::contract77_tests::quiet_mode_suppresses_landing_dust
+
+test result: FAILED. 13 passed; 1 failed; 0 ignored; 0 measured; 278 filtered out; finished in 2.73s
+
+error: test failed, to rerun pass `-p emberfield --lib`

@@ -1,0 +1,4 @@
+   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
+    Finished `release` profile [optimized] target(s) in 2.71s
+     Running `target/release/examples/combat_material_audit60 artifacts/v77/release-combat-material-audit.json`
+PASS20contacthistoriesx180ticks/finiteburn/wash/wet/mineral/nonstacking

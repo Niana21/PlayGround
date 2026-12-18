@@ -1,0 +1,62 @@
+   Compiling emberfield-sim v0.73.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 19.04s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-002323b66020c7f2)
+
+running 7 tests
+test cave::regression74_tests::bug74_douse_does_not_depend_on_aim ... FAILED
+test cave::regression74_tests::bug74_buried_bench_is_not_accessible ... FAILED
+test cave::regression74_tests::bug74_edit_mirror_is_immediate ... FAILED
+test cave::regression74_tests::bug74_escape_objective_is_not_find_gate ... FAILED
+test cave::regression74_tests::bug74_fatal_environment_cannot_commit_player_cast ... FAILED
+test cave::regression74_tests::bug74_real_side_contact_unlocks_water_note ... FAILED
+test cave::regression74_tests::guard74_invalid_damage_already_rejected ... ok
+
+failures:
+
+---- cave::regression74_tests::bug74_douse_does_not_depend_on_aim stdout ----
+
+thread 'cave::regression74_tests::bug74_douse_does_not_depend_on_aim' panicked at crates/sim/src/cave_regression74_tests.rs:8:240:
+assertion failed: v.tick(&mut f, p, V2::ZERO, flask::Action::Douse) > 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- cave::regression74_tests::bug74_buried_bench_is_not_accessible stdout ----
+
+thread 'cave::regression74_tests::bug74_buried_bench_is_not_accessible' panicked at crates/sim/src/cave_regression74_tests.rs:7:172:
+assertion failed: !g.can_edit()
+
+---- cave::regression74_tests::bug74_edit_mirror_is_immediate stdout ----
+
+thread 'cave::regression74_tests::bug74_edit_mirror_is_immediate' panicked at crates/sim/src/cave_regression74_tests.rs:6:89:
+assertion `left == right` failed
+  left: 0.0
+ right: 0.3
+
+---- cave::regression74_tests::bug74_escape_objective_is_not_find_gate stdout ----
+
+thread 'cave::regression74_tests::bug74_escape_objective_is_not_find_gate' panicked at crates/sim/src/cave_regression74_tests.rs:10:117:
+assertion failed: !g.objective().contains("Найди нижние врата")
+
+---- cave::regression74_tests::bug74_fatal_environment_cannot_commit_player_cast stdout ----
+
+thread 'cave::regression74_tests::bug74_fatal_environment_cannot_commit_player_cast' panicked at crates/sim/src/cave_regression74_tests.rs:5:273:
+assertion `left == right` failed
+  left: 1
+ right: 0
+
+---- cave::regression74_tests::bug74_real_side_contact_unlocks_water_note stdout ----
+
+thread 'cave::regression74_tests::bug74_real_side_contact_unlocks_water_note' panicked at crates/sim/src/cave_regression74_tests.rs:9:160:
+assertion failed: g.journey.knows(0)
+
+
+failures:
+    cave::regression74_tests::bug74_buried_bench_is_not_accessible
+    cave::regression74_tests::bug74_douse_does_not_depend_on_aim
+    cave::regression74_tests::bug74_edit_mirror_is_immediate
+    cave::regression74_tests::bug74_escape_objective_is_not_find_gate
+    cave::regression74_tests::bug74_fatal_environment_cannot_commit_player_cast
+    cave::regression74_tests::bug74_real_side_contact_unlocks_water_note
+
+test result: FAILED. 1 passed; 6 failed; 0 ignored; 0 measured; 669 filtered out; finished in 0.99s
+
+error: test failed, to rerun pass `-p emberfield-sim --lib`

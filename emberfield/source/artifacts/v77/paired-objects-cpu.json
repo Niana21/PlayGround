@@ -1,0 +1,160 @@
+{
+  "compiled_input_pins_sha256": "ccfaec5f08060ab30314944712202003921d11c24169ae5a261685c0c8d86e72",
+  "physical_android_tested": false,
+  "phone_fps_verified": false,
+  "version": "0.77.0",
+  "pairs": [
+    {
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 0.00912,
+          "p95_ms": 0.00938,
+          "digest": "5cebcf04e0888931"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.23916,
+          "p95_ms": 0.30449,
+          "digest": "113494ec56b6e872"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.15816,
+          "p95_ms": 0.19793,
+          "digest": "f16eb985ba1bb2ac"
+        }
+      ],
+      "77": [
+        {
+          "scene": 0,
+          "p50_ms": 0.00913,
+          "p95_ms": 0.00941,
+          "digest": "764baf011959feec"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.24447,
+          "p95_ms": 0.30474,
+          "digest": "7487d34b845f333b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.18464,
+          "p95_ms": 0.20331,
+          "digest": "8b2a610c747aa994"
+        }
+      ]
+    },
+    {
+      "77": [
+        {
+          "scene": 0,
+          "p50_ms": 0.0092,
+          "p95_ms": 0.00956,
+          "digest": "764baf011959feec"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.2433,
+          "p95_ms": 0.27411,
+          "digest": "7487d34b845f333b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.30883,
+          "p95_ms": 0.45007,
+          "digest": "8b2a610c747aa994"
+        }
+      ],
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 0.00912,
+          "p95_ms": 0.01326,
+          "digest": "5cebcf04e0888931"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.24205,
+          "p95_ms": 0.29341,
+          "digest": "113494ec56b6e872"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.15739,
+          "p95_ms": 0.18824,
+          "digest": "f16eb985ba1bb2ac"
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "scene": 0,
+          "p50_ms": 0.01939,
+          "p95_ms": 0.02347,
+          "digest": "5cebcf04e0888931"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.23648,
+          "p95_ms": 0.26504,
+          "digest": "113494ec56b6e872"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.15676,
+          "p95_ms": 0.18661,
+          "digest": "f16eb985ba1bb2ac"
+        }
+      ],
+      "77": [
+        {
+          "scene": 0,
+          "p50_ms": 0.00916,
+          "p95_ms": 0.00943,
+          "digest": "764baf011959feec"
+        },
+        {
+          "scene": 1,
+          "p50_ms": 0.24313,
+          "p95_ms": 0.26858,
+          "digest": "7487d34b845f333b"
+        },
+        {
+          "scene": 2,
+          "p50_ms": 0.18528,
+          "p95_ms": 0.21501,
+          "digest": "8b2a610c747aa994"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "scene": 0,
+      "baseline76_p50_ms": 0.00912,
+      "candidate77_p50_ms": 0.00916,
+      "candidate77_p95_ms": 0.00943
+    },
+    {
+      "scene": 1,
+      "baseline76_p50_ms": 0.23916,
+      "candidate77_p50_ms": 0.2433,
+      "candidate77_p95_ms": 0.27411
+    },
+    {
+      "scene": 2,
+      "baseline76_p50_ms": 0.15739,
+      "candidate77_p50_ms": 0.18528,
+      "candidate77_p95_ms": 0.21501
+    }
+  ],
+  "binaries": {
+    "76": "d73ab21366be7418aa3b283da162ac1fa2cb2f9586343c5ba05b2344bcdbf4ea",
+    "77": "b7278a5dd1671c6fbff1a269296f0d6a3c8fec53cc3129c3784dcde1db4c609d"
+  },
+  "shared_instrumentation_sha256": "ffe188ba4cb9c5edc944227b115835aaea904363ef9abdb9de2897c111c3b529",
+  "scope": "Objects/emissive/hero/flask CPU only, no terrain/shading/UI/GPU. Identical common input fixture; legacy76 has no event medium/velocity snapshots.20warm+180measured,3alternating pairs. Digests intentionally differ visually, not a same-pixel optimization claim."
+}

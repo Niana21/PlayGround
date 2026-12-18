@@ -1,0 +1,15 @@
+   Compiling emberfield-sim v0.72.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 15.40s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-99c4eea01060f3e0)
+
+running 7 tests
+test cave::regression73_tests::bug73_contact_rejects_nonfinite_positions ... ok
+test cave::regression73_tests::bug73_damage_must_not_heal_or_accept_nonfinite ... ok
+test cave::regression73_tests::bug73_exit_must_not_activate_through_wall ... ok
+test cave::regression73_tests::bug73_purchase_updates_active_mirrors_immediately ... ok
+test cave::regression73_tests::bug73_rest_must_not_reach_through_wall ... ok
+test cave::regression73_tests::bug73_rest_refreshes_mana_mirror_in_same_tick ... ok
+test cave::regression73_tests::bug73_swimming_must_not_burn_flight_fuel ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 651 filtered out; finished in 1.03s
+

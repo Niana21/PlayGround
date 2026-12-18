@@ -1,0 +1,431 @@
+crate,version,declared_license,included_license_files
+accesskit,0.21.1,MIT OR Apache-2.0,
+accesskit_consumer,0.31.0,not downloaded for these targets,
+accesskit_macos,0.22.2,not downloaded for these targets,
+accesskit_windows,0.29.2,not downloaded for these targets,
+accesskit_winit,0.29.2,Apache-2.0,
+adler2,2.0.1,0BSD OR MIT OR Apache-2.0,licenses/crates/adler2-2.0.1/LICENSE-0BSD ; licenses/crates/adler2-2.0.1/LICENSE-APACHE ; licenses/crates/adler2-2.0.1/LICENSE-MIT
+aho-corasick,1.1.5,Unlicense OR MIT,licenses/crates/aho-corasick-1.1.5/COPYING ; licenses/crates/aho-corasick-1.1.5/LICENSE-MIT ; licenses/crates/aho-corasick-1.1.5/UNLICENSE
+android-activity,0.6.1,MIT OR Apache-2.0,licenses/crates/android-activity-0.6.1/LICENSE ; licenses/crates/android-activity-0.6.1/LICENSE-APACHE ; licenses/crates/android-activity-0.6.1/LICENSE-MIT
+android-properties,0.2.2,MIT,licenses/crates/android-properties-0.2.2/LICENSE
+android_log-sys,0.3.2,MIT OR Apache-2.0,licenses/crates/android_log-sys-0.3.2/LICENSE-APACHE ; licenses/crates/android_log-sys-0.3.2/LICENSE-MIT
+android_system_properties,0.1.7,MIT OR Apache-2.0,licenses/crates/android_system_properties-0.1.7/LICENSE-APACHE ; licenses/crates/android_system_properties-0.1.7/LICENSE-MIT
+approx,0.5.1,Apache-2.0,licenses/crates/approx-0.5.1/LICENSE
+arrayvec,0.7.9,MIT OR Apache-2.0,licenses/crates/arrayvec-0.7.9/LICENSE-APACHE ; licenses/crates/arrayvec-0.7.9/LICENSE-MIT
+as-raw-xcb-connection,1.0.1,MIT OR Apache-2.0,licenses/crates/as-raw-xcb-connection-1.0.1/LICENSE-APACHE ; licenses/crates/as-raw-xcb-connection-1.0.1/LICENSE-MIT
+ash,0.38.0+1.3.281,MIT OR Apache-2.0,licenses/crates/ash-0.38.0+1.3.281/LICENSE-APACHE ; licenses/crates/ash-0.38.0+1.3.281/LICENSE-MIT
+assert_type_match,0.1.1,MIT OR Apache-2.0,licenses/crates/assert_type_match-0.1.1/LICENSE-APACHE ; licenses/crates/assert_type_match-0.1.1/LICENSE-MIT
+async-broadcast,0.7.2,MIT OR Apache-2.0,licenses/crates/async-broadcast-0.7.2/LICENSE-APACHE ; licenses/crates/async-broadcast-0.7.2/LICENSE-MIT
+async-channel,2.5.0,Apache-2.0 OR MIT,licenses/crates/async-channel-2.5.0/LICENSE-APACHE ; licenses/crates/async-channel-2.5.0/LICENSE-MIT
+async-executor,1.14.1,Apache-2.0 OR MIT,licenses/crates/async-executor-1.14.1/LICENSE-APACHE ; licenses/crates/async-executor-1.14.1/LICENSE-MIT
+async-fs,2.3.0,Apache-2.0 OR MIT,licenses/crates/async-fs-2.3.0/LICENSE-APACHE ; licenses/crates/async-fs-2.3.0/LICENSE-MIT
+async-lock,3.5.0,Apache-2.0 OR MIT,licenses/crates/async-lock-3.5.0/LICENSE-APACHE ; licenses/crates/async-lock-3.5.0/LICENSE-MIT
+async-task,4.8.0,Apache-2.0 OR MIT,licenses/crates/async-task-4.8.0/LICENSE-APACHE ; licenses/crates/async-task-4.8.0/LICENSE-MIT
+atomic-waker,1.1.2,Apache-2.0 OR MIT,licenses/crates/atomic-waker-1.1.2/LICENSE-APACHE ; licenses/crates/atomic-waker-1.1.2/LICENSE-MIT ; licenses/crates/atomic-waker-1.1.2/LICENSE-THIRD-PARTY
+atomicow,1.2.0,MIT OR Apache-2.0,licenses/crates/atomicow-1.2.0/LICENSE-APACHE ; licenses/crates/atomicow-1.2.0/LICENSE-MIT
+autocfg,1.5.1,Apache-2.0 OR MIT,licenses/crates/autocfg-1.5.1/LICENSE-APACHE ; licenses/crates/autocfg-1.5.1/LICENSE-MIT
+base64,0.22.1,MIT OR Apache-2.0,licenses/crates/base64-0.22.1/LICENSE-APACHE ; licenses/crates/base64-0.22.1/LICENSE-MIT
+bevy,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy-0.17.3/LICENSE-APACHE ; licenses/crates/bevy-0.17.3/LICENSE-MIT
+bevy_a11y,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_a11y-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_a11y-0.17.3/LICENSE-MIT
+bevy_android,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_android-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_android-0.17.3/LICENSE-MIT
+bevy_app,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_app-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_app-0.17.3/LICENSE-MIT
+bevy_asset,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_asset-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_asset-0.17.3/LICENSE-MIT
+bevy_asset_macros,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_asset_macros-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_asset_macros-0.17.3/LICENSE-MIT
+bevy_camera,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_camera-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_camera-0.17.3/LICENSE-MIT
+bevy_color,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_color-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_color-0.17.3/LICENSE-MIT
+bevy_core_pipeline,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_core_pipeline-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_core_pipeline-0.17.3/LICENSE-MIT
+bevy_derive,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_derive-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_derive-0.17.3/LICENSE-MIT
+bevy_diagnostic,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_diagnostic-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_diagnostic-0.17.3/LICENSE-MIT
+bevy_ecs,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_ecs-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_ecs-0.17.3/LICENSE-MIT
+bevy_ecs_macros,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_ecs_macros-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_ecs_macros-0.17.3/LICENSE-MIT
+bevy_encase_derive,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_encase_derive-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_encase_derive-0.17.3/LICENSE-MIT
+bevy_gizmos,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_gizmos-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_gizmos-0.17.3/LICENSE-MIT
+bevy_gizmos_macros,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_gizmos_macros-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_gizmos_macros-0.17.3/LICENSE-MIT
+bevy_image,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_image-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_image-0.17.3/LICENSE-MIT
+bevy_input,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_input-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_input-0.17.3/LICENSE-MIT
+bevy_input_focus,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_input_focus-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_input_focus-0.17.3/LICENSE-MIT
+bevy_internal,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_internal-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_internal-0.17.3/LICENSE-MIT
+bevy_light,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_light-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_light-0.17.3/LICENSE-MIT
+bevy_log,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_log-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_log-0.17.3/LICENSE-MIT
+bevy_macro_utils,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_macro_utils-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_macro_utils-0.17.3/LICENSE-MIT
+bevy_math,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_math-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_math-0.17.3/LICENSE-MIT
+bevy_mesh,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_mesh-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_mesh-0.17.3/LICENSE-MIT
+bevy_mikktspace,0.17.0-dev,Zlib AND (MIT OR Apache-2.0),licenses/crates/bevy_mikktspace-0.17.0-dev/LICENSE-APACHE ; licenses/crates/bevy_mikktspace-0.17.0-dev/LICENSE-MIT
+bevy_picking,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_picking-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_picking-0.17.3/LICENSE-MIT
+bevy_platform,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_platform-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_platform-0.17.3/LICENSE-MIT
+bevy_ptr,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_ptr-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_ptr-0.17.3/LICENSE-MIT
+bevy_reflect,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_reflect-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_reflect-0.17.3/LICENSE-MIT
+bevy_reflect_derive,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_reflect_derive-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_reflect_derive-0.17.3/LICENSE-MIT
+bevy_render,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_render-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_render-0.17.3/LICENSE-MIT
+bevy_render_macros,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_render_macros-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_render_macros-0.17.3/LICENSE-MIT
+bevy_shader,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_shader-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_shader-0.17.3/LICENSE-MIT
+bevy_sprite,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_sprite-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_sprite-0.17.3/LICENSE-MIT
+bevy_sprite_render,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_sprite_render-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_sprite_render-0.17.3/LICENSE-MIT
+bevy_state,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_state-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_state-0.17.3/LICENSE-MIT
+bevy_state_macros,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_state_macros-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_state_macros-0.17.3/LICENSE-MIT
+bevy_tasks,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_tasks-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_tasks-0.17.3/LICENSE-MIT
+bevy_text,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_text-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_text-0.17.3/LICENSE-MIT
+bevy_time,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_time-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_time-0.17.3/LICENSE-MIT
+bevy_transform,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_transform-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_transform-0.17.3/LICENSE-MIT
+bevy_ui,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_ui-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_ui-0.17.3/LICENSE-MIT
+bevy_ui_render,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_ui_render-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_ui_render-0.17.3/LICENSE-MIT
+bevy_utils,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_utils-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_utils-0.17.3/LICENSE-MIT
+bevy_window,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_window-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_window-0.17.3/LICENSE-MIT
+bevy_winit,0.17.3,MIT OR Apache-2.0,licenses/crates/bevy_winit-0.17.3/LICENSE-APACHE ; licenses/crates/bevy_winit-0.17.3/LICENSE-MIT
+bit-set,0.8.0,Apache-2.0 OR MIT,licenses/crates/bit-set-0.8.0/LICENSE-APACHE ; licenses/crates/bit-set-0.8.0/LICENSE-MIT
+bit-vec,0.8.0,Apache-2.0 OR MIT,licenses/crates/bit-vec-0.8.0/LICENSE-APACHE ; licenses/crates/bit-vec-0.8.0/LICENSE-MIT
+bitflags,1.3.2,not downloaded for these targets,
+bitflags,2.13.2,MIT OR Apache-2.0,licenses/crates/bitflags-2.13.2/LICENSE-APACHE ; licenses/crates/bitflags-2.13.2/LICENSE-MIT
+blake3,1.8.9,CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception,licenses/crates/blake3-1.8.9/LICENSE_A2 ; licenses/crates/blake3-1.8.9/LICENSE_A2LLVM ; licenses/crates/blake3-1.8.9/LICENSE_CC0
+block,0.1.6,not downloaded for these targets,
+block2,0.5.1,not downloaded for these targets,
+block2,0.6.2,not downloaded for these targets,
+blocking,1.7.0,Apache-2.0 OR MIT,licenses/crates/blocking-1.7.0/LICENSE-APACHE ; licenses/crates/blocking-1.7.0/LICENSE-MIT
+bumpalo,3.20.4,MIT OR Apache-2.0,licenses/crates/bumpalo-3.20.4/LICENSE-APACHE ; licenses/crates/bumpalo-3.20.4/LICENSE-MIT
+bytemuck,1.25.2,Zlib OR Apache-2.0 OR MIT,licenses/crates/bytemuck-1.25.2/LICENSE-APACHE ; licenses/crates/bytemuck-1.25.2/LICENSE-MIT ; licenses/crates/bytemuck-1.25.2/LICENSE-ZLIB
+bytemuck_derive,1.12.1,Zlib OR Apache-2.0 OR MIT,licenses/crates/bytemuck_derive-1.12.1/LICENSE-APACHE ; licenses/crates/bytemuck_derive-1.12.1/LICENSE-MIT ; licenses/crates/bytemuck_derive-1.12.1/LICENSE-ZLIB
+byteorder,1.5.1,not downloaded for these targets,
+byteorder-lite,0.1.0,Unlicense OR MIT,licenses/crates/byteorder-lite-0.1.0/LICENSE-MIT ; licenses/crates/byteorder-lite-0.1.0/UNLICENSE
+bytes,1.12.2,MIT,licenses/crates/bytes-1.12.2/LICENSE
+calloop,0.13.0,MIT,licenses/crates/calloop-0.13.0/LICENSE.txt
+cc,1.13.0,MIT OR Apache-2.0,licenses/crates/cc-1.13.0/LICENSE-APACHE ; licenses/crates/cc-1.13.0/LICENSE-MIT
+cfg-if,1.0.5,MIT OR Apache-2.0,licenses/crates/cfg-if-1.0.5/LICENSE-APACHE ; licenses/crates/cfg-if-1.0.5/LICENSE-MIT
+cfg_aliases,0.2.2,MIT,licenses/crates/cfg_aliases-0.2.2/LICENSE ; licenses/crates/cfg_aliases-0.2.2/NOTICES.md
+codespan-reporting,0.12.0,Apache-2.0,licenses/crates/codespan-reporting-0.12.0/LICENSE
+combine,4.6.9,MIT,licenses/crates/combine-4.6.9/LICENSE
+concurrent-queue,2.5.0,Apache-2.0 OR MIT,licenses/crates/concurrent-queue-2.5.0/LICENSE-APACHE ; licenses/crates/concurrent-queue-2.5.0/LICENSE-MIT
+console_error_panic_hook,0.1.7,not downloaded for these targets,
+const-fnv1a-hash,1.1.0,MIT,licenses/crates/const-fnv1a-hash-1.1.0/LICENSE
+const_panic,0.2.17,Zlib,licenses/crates/const_panic-0.2.17/LICENSE-ZLIB.md
+const_soft_float,0.1.4,MIT OR Apache-2.0,licenses/crates/const_soft_float-0.1.4/LICENSE-APACHE ; licenses/crates/const_soft_float-0.1.4/LICENSE-MIT
+constant_time_eq,0.6.2,CC0-1.0 OR MIT-0 OR Apache-2.0,licenses/crates/constant_time_eq-0.6.2/LICENSE-APACHE ; licenses/crates/constant_time_eq-0.6.2/LICENSE-CC0 ; licenses/crates/constant_time_eq-0.6.2/LICENSE-MIT0
+constgebra,0.1.4,MIT OR Apache-2.0,
+convert_case,0.10.0,MIT,licenses/crates/convert_case-0.10.0/LICENSE
+core-foundation,0.9.4,not downloaded for these targets,
+core-foundation,0.10.1,not downloaded for these targets,
+core-foundation-sys,0.8.7,not downloaded for these targets,
+core-graphics,0.23.2,not downloaded for these targets,
+core-graphics-types,0.1.3,not downloaded for these targets,
+core-graphics-types,0.2.0,not downloaded for these targets,
+cosmic-text,0.14.2,MIT OR Apache-2.0,licenses/crates/cosmic-text-0.14.2/LICENSE-APACHE ; licenses/crates/cosmic-text-0.14.2/LICENSE-MIT
+cpufeatures,0.3.1,MIT OR Apache-2.0,licenses/crates/cpufeatures-0.3.1/LICENSE-APACHE ; licenses/crates/cpufeatures-0.3.1/LICENSE-MIT
+crc32fast,1.5.6,MIT OR Apache-2.0,licenses/crates/crc32fast-1.5.6/LICENSE-APACHE ; licenses/crates/crc32fast-1.5.6/LICENSE-MIT
+critical-section,1.2.0,MIT OR Apache-2.0,licenses/crates/critical-section-1.2.0/LICENSE-APACHE ; licenses/crates/critical-section-1.2.0/LICENSE-MIT
+crossbeam-channel,0.5.17,MIT OR Apache-2.0,licenses/crates/crossbeam-channel-0.5.17/LICENSE-APACHE ; licenses/crates/crossbeam-channel-0.5.17/LICENSE-MIT ; licenses/crates/crossbeam-channel-0.5.17/LICENSE-THIRD-PARTY
+crossbeam-queue,0.3.14,MIT OR Apache-2.0,licenses/crates/crossbeam-queue-0.3.14/LICENSE-APACHE ; licenses/crates/crossbeam-queue-0.3.14/LICENSE-MIT
+crossbeam-utils,0.8.23,MIT OR Apache-2.0,licenses/crates/crossbeam-utils-0.8.23/LICENSE-APACHE ; licenses/crates/crossbeam-utils-0.8.23/LICENSE-MIT
+crunchy,0.2.4,not downloaded for these targets,
+ctrlc,3.5.4,MIT OR Apache-2.0,licenses/crates/ctrlc-3.5.4/LICENSE-APACHE ; licenses/crates/ctrlc-3.5.4/LICENSE-MIT
+cursor-icon,1.2.0,MIT OR Apache-2.0 OR Zlib,licenses/crates/cursor-icon-1.2.0/LICENSE-APACHE ; licenses/crates/cursor-icon-1.2.0/LICENSE-MIT ; licenses/crates/cursor-icon-1.2.0/LICENSE-ZLIB
+data-encoding,2.11.1,MIT,licenses/crates/data-encoding-2.11.1/LICENSE
+derive_more,2.1.1,MIT,licenses/crates/derive_more-2.1.1/LICENSE
+derive_more-impl,2.1.1,MIT,licenses/crates/derive_more-impl-2.1.1/LICENSE
+dispatch,0.2.0,not downloaded for these targets,
+dispatch2,0.3.1,not downloaded for these targets,
+disqualified,1.1.0,MIT OR Apache-2.0,licenses/crates/disqualified-1.1.0/LICENSE-APACHE ; licenses/crates/disqualified-1.1.0/LICENSE-MIT
+dlib,0.5.3,MIT,licenses/crates/dlib-0.5.3/LICENSE.txt
+document-features,0.2.12,MIT OR Apache-2.0,licenses/crates/document-features-0.2.12/LICENSE-APACHE ; licenses/crates/document-features-0.2.12/LICENSE-MIT
+downcast-rs,2.0.2,MIT OR Apache-2.0,licenses/crates/downcast-rs-2.0.2/LICENSE-APACHE ; licenses/crates/downcast-rs-2.0.2/LICENSE-MIT
+dpi,0.1.2,Apache-2.0 AND MIT,licenses/crates/dpi-0.1.2/LICENSE ; licenses/crates/dpi-0.1.2/LICENSE-LIBM-MIT
+either,1.19.0,MIT OR Apache-2.0,licenses/crates/either-1.19.0/LICENSE-APACHE ; licenses/crates/either-1.19.0/LICENSE-MIT
+encase,0.11.2,MIT-0,licenses/crates/encase-0.11.2/LICENSE
+encase_derive,0.11.2,MIT-0,
+encase_derive_impl,0.11.2,MIT-0,
+equivalent,1.0.3,Apache-2.0 OR MIT,licenses/crates/equivalent-1.0.3/LICENSE-APACHE ; licenses/crates/equivalent-1.0.3/LICENSE-MIT
+erased-serde,0.4.11,MIT OR Apache-2.0,licenses/crates/erased-serde-0.4.11/LICENSE-APACHE ; licenses/crates/erased-serde-0.4.11/LICENSE-MIT
+errno,0.3.15,MIT OR Apache-2.0,licenses/crates/errno-0.3.15/LICENSE-APACHE ; licenses/crates/errno-0.3.15/LICENSE-MIT
+euclid,0.22.14,MIT OR Apache-2.0,licenses/crates/euclid-0.22.14/COPYRIGHT ; licenses/crates/euclid-0.22.14/LICENSE-APACHE ; licenses/crates/euclid-0.22.14/LICENSE-MIT
+event-listener,5.4.2,Apache-2.0 OR MIT,licenses/crates/event-listener-5.4.2/LICENSE-APACHE ; licenses/crates/event-listener-5.4.2/LICENSE-MIT
+event-listener-strategy,0.5.4,Apache-2.0 OR MIT,licenses/crates/event-listener-strategy-0.5.4/LICENSE-APACHE ; licenses/crates/event-listener-strategy-0.5.4/LICENSE-MIT
+fastrand,2.5.0,Apache-2.0 OR MIT,licenses/crates/fastrand-2.5.0/LICENSE-APACHE ; licenses/crates/fastrand-2.5.0/LICENSE-MIT
+fdeflate,0.3.7,MIT OR Apache-2.0,licenses/crates/fdeflate-0.3.7/LICENSE-APACHE ; licenses/crates/fdeflate-0.3.7/LICENSE-MIT
+find-msvc-tools,0.1.17,MIT OR Apache-2.0,licenses/crates/find-msvc-tools-0.1.17/LICENSE-APACHE ; licenses/crates/find-msvc-tools-0.1.17/LICENSE-MIT
+fixedbitset,0.5.9,MIT OR Apache-2.0,licenses/crates/fixedbitset-0.5.9/LICENSE-APACHE ; licenses/crates/fixedbitset-0.5.9/LICENSE-MIT
+flate2,1.1.11,MIT OR Apache-2.0,licenses/crates/flate2-1.1.11/LICENSE-APACHE ; licenses/crates/flate2-1.1.11/LICENSE-MIT
+foldhash,0.1.5,Zlib,licenses/crates/foldhash-0.1.5/LICENSE
+foldhash,0.2.0,Zlib,licenses/crates/foldhash-0.2.0/LICENSE
+font-types,0.12.7,MIT OR Apache-2.0,licenses/crates/font-types-0.12.7/LICENSE-APACHE ; licenses/crates/font-types-0.12.7/LICENSE-MIT
+fontconfig-parser,0.5.9,MIT,licenses/crates/fontconfig-parser-0.5.9/LICENSE
+fontdb,0.16.2,MIT,licenses/crates/fontdb-0.16.2/LICENSE
+foreign-types,0.5.0,not downloaded for these targets,
+foreign-types-macros,0.2.4,not downloaded for these targets,
+foreign-types-shared,0.3.1,not downloaded for these targets,
+futures-channel,0.3.34,not downloaded for these targets,
+futures-core,0.3.34,MIT OR Apache-2.0,licenses/crates/futures-core-0.3.34/LICENSE-APACHE ; licenses/crates/futures-core-0.3.34/LICENSE-MIT
+futures-io,0.3.34,MIT OR Apache-2.0,licenses/crates/futures-io-0.3.34/LICENSE-APACHE ; licenses/crates/futures-io-0.3.34/LICENSE-MIT
+futures-lite,2.7.0,Apache-2.0 OR MIT,licenses/crates/futures-lite-2.7.0/LICENSE-APACHE ; licenses/crates/futures-lite-2.7.0/LICENSE-MIT ; licenses/crates/futures-lite-2.7.0/LICENSE-THIRD-PARTY
+futures-task,0.3.34,not downloaded for these targets,
+futures-util,0.3.34,not downloaded for these targets,
+gethostname,1.1.0,Apache-2.0,licenses/crates/gethostname-1.1.0/LICENSE
+getrandom,0.3.4,MIT OR Apache-2.0,licenses/crates/getrandom-0.3.4/LICENSE-APACHE ; licenses/crates/getrandom-0.3.4/LICENSE-MIT
+getrandom,0.4.3,MIT OR Apache-2.0,licenses/crates/getrandom-0.4.3/LICENSE-APACHE ; licenses/crates/getrandom-0.4.3/LICENSE-MIT
+gl_generator,0.14.0,not downloaded for these targets,
+glam,0.30.10,MIT OR Apache-2.0,licenses/crates/glam-0.30.10/LICENSE-APACHE ; licenses/crates/glam-0.30.10/LICENSE-MIT
+glow,0.16.0,not downloaded for these targets,
+glutin_wgl_sys,0.6.1,not downloaded for these targets,
+gpu-alloc,0.6.2,MIT OR Apache-2.0,
+gpu-alloc-types,0.3.1,MIT OR Apache-2.0,
+gpu-allocator,0.27.0,not downloaded for these targets,
+gpu-descriptor,0.3.2,MIT OR Apache-2.0,
+gpu-descriptor-types,0.2.0,MIT OR Apache-2.0,
+grid,0.15.0,MIT,licenses/crates/grid-0.15.0/LICENSE
+guillotiere,0.6.2,MIT/Apache-2.0,licenses/crates/guillotiere-0.6.2/LICENSE
+half,2.7.1,MIT OR Apache-2.0,licenses/crates/half-2.7.1/LICENSE-APACHE ; licenses/crates/half-2.7.1/LICENSE-MIT
+hash32,0.3.1,not downloaded for these targets,
+hashbrown,0.15.5,MIT OR Apache-2.0,licenses/crates/hashbrown-0.15.5/LICENSE-APACHE ; licenses/crates/hashbrown-0.15.5/LICENSE-MIT
+hashbrown,0.16.1,MIT OR Apache-2.0,licenses/crates/hashbrown-0.16.1/LICENSE-APACHE ; licenses/crates/hashbrown-0.16.1/LICENSE-MIT
+hashbrown,0.17.2,MIT OR Apache-2.0,licenses/crates/hashbrown-0.17.2/LICENSE-APACHE ; licenses/crates/hashbrown-0.17.2/LICENSE-MIT
+heapless,0.8.0,not downloaded for these targets,
+hermit-abi,0.5.3,not downloaded for these targets,
+hexasphere,16.0.0,MIT OR Apache-2.0,licenses/crates/hexasphere-16.0.0/LICENSE-APACHE2 ; licenses/crates/hexasphere-16.0.0/LICENSE-MIT
+hexf-parse,0.2.1,CC0-1.0,
+image,0.25.10,MIT OR Apache-2.0,licenses/crates/image-0.25.10/LICENSE-APACHE ; licenses/crates/image-0.25.10/LICENSE-MIT
+indexmap,2.14.2,Apache-2.0 OR MIT,licenses/crates/indexmap-2.14.2/LICENSE-APACHE ; licenses/crates/indexmap-2.14.2/LICENSE-MIT
+inventory,0.3.25,MIT OR Apache-2.0,licenses/crates/inventory-0.3.25/LICENSE-APACHE ; licenses/crates/inventory-0.3.25/LICENSE-MIT
+itertools,0.14.0,MIT OR Apache-2.0,licenses/crates/itertools-0.14.0/LICENSE-APACHE ; licenses/crates/itertools-0.14.0/LICENSE-MIT
+itoa,1.0.19,MIT OR Apache-2.0,licenses/crates/itoa-1.0.19/LICENSE-APACHE ; licenses/crates/itoa-1.0.19/LICENSE-MIT
+jni,0.22.4,MIT OR Apache-2.0,
+jni-macros,0.22.4,MIT OR Apache-2.0,
+jni-sys,0.3.1,MIT OR Apache-2.0,licenses/crates/jni-sys-0.3.1/LICENSE-APACHE ; licenses/crates/jni-sys-0.3.1/LICENSE-MIT
+jni-sys,0.4.1,MIT OR Apache-2.0,licenses/crates/jni-sys-0.4.1/LICENSE-APACHE ; licenses/crates/jni-sys-0.4.1/LICENSE-MIT
+jni-sys-macros,0.4.1,MIT OR Apache-2.0,
+jobserver,0.1.35,MIT OR Apache-2.0,licenses/crates/jobserver-0.1.35/LICENSE-APACHE ; licenses/crates/jobserver-0.1.35/LICENSE-MIT
+js-sys,0.3.107,not downloaded for these targets,
+khronos-egl,6.0.0,not downloaded for these targets,
+khronos_api,3.1.0,not downloaded for these targets,
+lazy_static,1.5.1,MIT OR Apache-2.0,licenses/crates/lazy_static-1.5.1/LICENSE-APACHE ; licenses/crates/lazy_static-1.5.1/LICENSE-MIT
+libc,0.2.191,MIT OR Apache-2.0,licenses/crates/libc-0.2.191/LICENSE-APACHE ; licenses/crates/libc-0.2.191/LICENSE-MIT
+libloading,0.8.9,ISC,licenses/crates/libloading-0.8.9/LICENSE
+libm,0.2.16,MIT,licenses/crates/libm-0.2.16/LICENSE.txt
+libredox,0.1.25,not downloaded for these targets,
+linux-raw-sys,0.4.15,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,licenses/crates/linux-raw-sys-0.4.15/COPYRIGHT ; licenses/crates/linux-raw-sys-0.4.15/LICENSE-APACHE ; licenses/crates/linux-raw-sys-0.4.15/LICENSE-Apache-2.0_WITH_LLVM-exception ; licenses/crates/linux-raw-sys-0.4.15/LICENSE-MIT
+linux-raw-sys,0.12.1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,licenses/crates/linux-raw-sys-0.12.1/COPYRIGHT ; licenses/crates/linux-raw-sys-0.12.1/LICENSE-APACHE ; licenses/crates/linux-raw-sys-0.12.1/LICENSE-Apache-2.0_WITH_LLVM-exception ; licenses/crates/linux-raw-sys-0.12.1/LICENSE-MIT
+litrs,1.1.0,MIT OR Apache-2.0,licenses/crates/litrs-1.1.0/LICENSE-APACHE ; licenses/crates/litrs-1.1.0/LICENSE-MIT
+lock_api,0.4.14,MIT OR Apache-2.0,licenses/crates/lock_api-0.4.14/LICENSE-APACHE ; licenses/crates/lock_api-0.4.14/LICENSE-MIT
+log,0.4.35,MIT OR Apache-2.0,licenses/crates/log-0.4.35/LICENSE-APACHE ; licenses/crates/log-0.4.35/LICENSE-MIT
+malloc_buf,0.0.6,not downloaded for these targets,
+matchers,0.2.0,MIT,licenses/crates/matchers-0.2.0/LICENSE
+memchr,2.8.4,Unlicense OR MIT,licenses/crates/memchr-2.8.4/COPYING ; licenses/crates/memchr-2.8.4/LICENSE-MIT ; licenses/crates/memchr-2.8.4/UNLICENSE
+memmap2,0.9.12,MIT OR Apache-2.0,licenses/crates/memmap2-0.9.12/LICENSE-APACHE ; licenses/crates/memmap2-0.9.12/LICENSE-MIT
+metal,0.32.0,not downloaded for these targets,
+miniz_oxide,0.8.9,MIT OR Zlib OR Apache-2.0,licenses/crates/miniz_oxide-0.8.9/LICENSE ; licenses/crates/miniz_oxide-0.8.9/LICENSE-APACHE.md ; licenses/crates/miniz_oxide-0.8.9/LICENSE-MIT.md ; licenses/crates/miniz_oxide-0.8.9/LICENSE-ZLIB.md
+miniz_oxide,0.9.1,MIT OR Zlib OR Apache-2.0,licenses/crates/miniz_oxide-0.9.1/LICENSE ; licenses/crates/miniz_oxide-0.9.1/LICENSE-APACHE.md ; licenses/crates/miniz_oxide-0.9.1/LICENSE-MIT.md ; licenses/crates/miniz_oxide-0.9.1/LICENSE-ZLIB.md
+moxcms,0.8.1,BSD-3-Clause OR Apache-2.0,licenses/crates/moxcms-0.8.1/LICENSE-APACHE.md ; licenses/crates/moxcms-0.8.1/LICENSE.md
+naga,26.0.0,MIT OR Apache-2.0,
+naga_oil,0.19.1,MIT OR Apache-2.0,licenses/crates/naga_oil-0.19.1/LICENSE-APACHE ; licenses/crates/naga_oil-0.19.1/LICENSE-MIT
+ndk,0.9.0,MIT OR Apache-2.0,
+ndk-context,0.1.1,MIT OR Apache-2.0,
+ndk-sys,0.6.0+11769913,MIT OR Apache-2.0,
+nix,0.32.0,MIT,licenses/crates/nix-0.32.0/LICENSE
+nonmax,0.5.5,MIT OR Apache-2.0,licenses/crates/nonmax-0.5.5/LICENSE-APACHE ; licenses/crates/nonmax-0.5.5/LICENSE-MIT
+nu-ansi-term,0.50.3,MIT,licenses/crates/nu-ansi-term-0.50.3/LICENSE
+num-traits,0.2.19,MIT OR Apache-2.0,licenses/crates/num-traits-0.2.19/LICENSE-APACHE ; licenses/crates/num-traits-0.2.19/LICENSE-MIT
+num_enum,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0,licenses/crates/num_enum-0.7.6/LICENSE-APACHE ; licenses/crates/num_enum-0.7.6/LICENSE-BSD ; licenses/crates/num_enum-0.7.6/LICENSE-MIT
+num_enum_derive,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0,licenses/crates/num_enum_derive-0.7.6/LICENSE-APACHE ; licenses/crates/num_enum_derive-0.7.6/LICENSE-BSD ; licenses/crates/num_enum_derive-0.7.6/LICENSE-MIT
+objc,0.2.7,not downloaded for these targets,
+objc-sys,0.3.5,not downloaded for these targets,
+objc2,0.5.3,not downloaded for these targets,
+objc2,0.6.5,not downloaded for these targets,
+objc2-app-kit,0.2.2,not downloaded for these targets,
+objc2-cloud-kit,0.2.2,not downloaded for these targets,
+objc2-contacts,0.2.2,not downloaded for these targets,
+objc2-core-data,0.2.2,not downloaded for these targets,
+objc2-core-image,0.2.2,not downloaded for these targets,
+objc2-core-location,0.2.2,not downloaded for these targets,
+objc2-encode,4.1.0,not downloaded for these targets,
+objc2-foundation,0.2.2,not downloaded for these targets,
+objc2-link-presentation,0.2.2,not downloaded for these targets,
+objc2-metal,0.2.2,not downloaded for these targets,
+objc2-quartz-core,0.2.2,not downloaded for these targets,
+objc2-symbols,0.2.2,not downloaded for these targets,
+objc2-ui-kit,0.2.2,not downloaded for these targets,
+objc2-uniform-type-identifiers,0.2.2,not downloaded for these targets,
+objc2-user-notifications,0.2.2,not downloaded for these targets,
+offset-allocator,0.2.0,MIT,licenses/crates/offset-allocator-0.2.0/LICENSE-MIT
+once_cell,1.21.4,MIT OR Apache-2.0,licenses/crates/once_cell-1.21.4/LICENSE-APACHE ; licenses/crates/once_cell-1.21.4/LICENSE-MIT
+orbclient,0.3.55,not downloaded for these targets,
+ordered-float,5.0.0,MIT,licenses/crates/ordered-float-5.0.0/LICENSE-MIT
+parking,2.2.1,Apache-2.0 OR MIT,licenses/crates/parking-2.2.1/LICENSE-APACHE ; licenses/crates/parking-2.2.1/LICENSE-MIT ; licenses/crates/parking-2.2.1/LICENSE-THIRD-PARTY
+parking_lot,0.12.5,MIT OR Apache-2.0,licenses/crates/parking_lot-0.12.5/LICENSE-APACHE ; licenses/crates/parking_lot-0.12.5/LICENSE-MIT
+parking_lot_core,0.9.12,MIT OR Apache-2.0,licenses/crates/parking_lot_core-0.9.12/LICENSE-APACHE ; licenses/crates/parking_lot_core-0.9.12/LICENSE-MIT
+paste,1.0.15,not downloaded for these targets,
+percent-encoding,2.3.2,MIT OR Apache-2.0,licenses/crates/percent-encoding-2.3.2/LICENSE-APACHE ; licenses/crates/percent-encoding-2.3.2/LICENSE-MIT
+pin-project,1.2.0,not downloaded for these targets,
+pin-project-internal,1.2.0,not downloaded for these targets,
+pin-project-lite,0.2.19,Apache-2.0 OR MIT,licenses/crates/pin-project-lite-0.2.19/LICENSE-APACHE ; licenses/crates/pin-project-lite-0.2.19/LICENSE-MIT
+piper,0.2.5,MIT OR Apache-2.0,licenses/crates/piper-0.2.5/LICENSE-APACHE ; licenses/crates/piper-0.2.5/LICENSE-MIT
+pkg-config,0.3.34,MIT OR Apache-2.0,licenses/crates/pkg-config-0.3.34/LICENSE-APACHE ; licenses/crates/pkg-config-0.3.34/LICENSE-MIT
+plain,0.2.3,not downloaded for these targets,
+png,0.18.1,MIT OR Apache-2.0,licenses/crates/png-0.18.1/LICENSE-APACHE ; licenses/crates/png-0.18.1/LICENSE-MIT
+polling,3.12.0,Apache-2.0 OR MIT,licenses/crates/polling-3.12.0/LICENSE-APACHE ; licenses/crates/polling-3.12.0/LICENSE-MIT
+portable-atomic,1.15.0,Apache-2.0 OR MIT,licenses/crates/portable-atomic-1.15.0/LICENSE-APACHE ; licenses/crates/portable-atomic-1.15.0/LICENSE-MIT
+portable-atomic-util,0.2.8,not downloaded for these targets,
+pp-rs,0.2.1,BSD-3-Clause,licenses/crates/pp-rs-0.2.1/LICENSE
+ppv-lite86,0.2.21,MIT OR Apache-2.0,licenses/crates/ppv-lite86-0.2.21/LICENSE-APACHE ; licenses/crates/ppv-lite86-0.2.21/LICENSE-MIT
+presser,0.3.1,not downloaded for these targets,
+proc-macro-crate,3.5.0,MIT OR Apache-2.0,licenses/crates/proc-macro-crate-3.5.0/LICENSE-APACHE ; licenses/crates/proc-macro-crate-3.5.0/LICENSE-MIT
+proc-macro2,1.0.107,MIT OR Apache-2.0,licenses/crates/proc-macro2-1.0.107/LICENSE-APACHE ; licenses/crates/proc-macro2-1.0.107/LICENSE-MIT
+profiling,1.0.18,MIT OR Apache-2.0,
+pxfm,0.1.30,BSD-3-Clause OR Apache-2.0,licenses/crates/pxfm-0.1.30/LICENSE-APACHE.md ; licenses/crates/pxfm-0.1.30/LICENSE.md
+quote,1.0.47,MIT OR Apache-2.0,licenses/crates/quote-1.0.47/LICENSE-APACHE ; licenses/crates/quote-1.0.47/LICENSE-MIT
+r-efi,5.3.0,not downloaded for these targets,
+r-efi,6.0.0,not downloaded for these targets,
+radsort,0.1.1,MIT OR Apache-2.0,licenses/crates/radsort-0.1.1/LICENSE-APACHE.txt ; licenses/crates/radsort-0.1.1/LICENSE-MIT.txt
+rand,0.9.5,MIT OR Apache-2.0,licenses/crates/rand-0.9.5/COPYRIGHT ; licenses/crates/rand-0.9.5/LICENSE-APACHE ; licenses/crates/rand-0.9.5/LICENSE-MIT
+rand_chacha,0.9.0,MIT OR Apache-2.0,licenses/crates/rand_chacha-0.9.0/COPYRIGHT ; licenses/crates/rand_chacha-0.9.0/LICENSE-APACHE ; licenses/crates/rand_chacha-0.9.0/LICENSE-MIT
+rand_core,0.9.5,MIT OR Apache-2.0,licenses/crates/rand_core-0.9.5/COPYRIGHT ; licenses/crates/rand_core-0.9.5/LICENSE-APACHE ; licenses/crates/rand_core-0.9.5/LICENSE-MIT
+rand_distr,0.5.1,MIT OR Apache-2.0,licenses/crates/rand_distr-0.5.1/COPYRIGHT ; licenses/crates/rand_distr-0.5.1/LICENSE-APACHE ; licenses/crates/rand_distr-0.5.1/LICENSE-MIT
+range-alloc,0.1.5,not downloaded for these targets,
+rangemap,1.9.0,MIT/Apache-2.0,licenses/crates/rangemap-1.9.0/LICENSE-APACHE ; licenses/crates/rangemap-1.9.0/LICENSE-MIT
+raw-window-handle,0.6.2,MIT OR Apache-2.0 OR Zlib,licenses/crates/raw-window-handle-0.6.2/LICENSE-APACHE.md ; licenses/crates/raw-window-handle-0.6.2/LICENSE-MIT.md ; licenses/crates/raw-window-handle-0.6.2/LICENSE-ZLIB.md
+read-fonts,0.41.0,MIT OR Apache-2.0,licenses/crates/read-fonts-0.41.0/LICENSE-APACHE ; licenses/crates/read-fonts-0.41.0/LICENSE-MIT
+rectangle-pack,0.4.2,MIT/Apache-2.0,licenses/crates/rectangle-pack-0.4.2/LICENSE-APACHE ; licenses/crates/rectangle-pack-0.4.2/LICENSE-MIT
+redox_syscall,0.4.1,not downloaded for these targets,
+redox_syscall,0.5.18,not downloaded for these targets,
+redox_syscall,0.9.5,not downloaded for these targets,
+regex,1.13.2,MIT OR Apache-2.0,licenses/crates/regex-1.13.2/LICENSE-APACHE ; licenses/crates/regex-1.13.2/LICENSE-MIT
+regex-automata,0.4.19,MIT OR Apache-2.0,licenses/crates/regex-automata-0.4.19/LICENSE-APACHE ; licenses/crates/regex-automata-0.4.19/LICENSE-MIT
+regex-syntax,0.8.12,MIT OR Apache-2.0,licenses/crates/regex-syntax-0.8.12/LICENSE-APACHE ; licenses/crates/regex-syntax-0.8.12/LICENSE-MIT
+renderdoc-sys,1.1.0,MIT OR Apache-2.0,licenses/crates/renderdoc-sys-1.1.0/LICENSE-APACHE ; licenses/crates/renderdoc-sys-1.1.0/LICENSE-MIT
+ron,0.10.1,MIT OR Apache-2.0,licenses/crates/ron-0.10.1/LICENSE-APACHE ; licenses/crates/ron-0.10.1/LICENSE-MIT
+ron,0.11.0,MIT OR Apache-2.0,licenses/crates/ron-0.11.0/LICENSE-APACHE ; licenses/crates/ron-0.11.0/LICENSE-MIT
+roxmltree,0.21.2,MIT OR Apache-2.0,licenses/crates/roxmltree-0.21.2/LICENSE-APACHE ; licenses/crates/roxmltree-0.21.2/LICENSE-MIT
+rustc-hash,1.1.0,Apache-2.0/MIT,licenses/crates/rustc-hash-1.1.0/LICENSE-APACHE ; licenses/crates/rustc-hash-1.1.0/LICENSE-MIT
+rustc_version,0.4.1,MIT OR Apache-2.0,licenses/crates/rustc_version-0.4.1/LICENSE-APACHE ; licenses/crates/rustc_version-0.4.1/LICENSE-MIT
+rustix,0.38.44,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,licenses/crates/rustix-0.38.44/COPYRIGHT ; licenses/crates/rustix-0.38.44/LICENSE-APACHE ; licenses/crates/rustix-0.38.44/LICENSE-Apache-2.0_WITH_LLVM-exception ; licenses/crates/rustix-0.38.44/LICENSE-MIT
+rustix,1.1.6,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,licenses/crates/rustix-1.1.6/COPYRIGHT ; licenses/crates/rustix-1.1.6/LICENSE-APACHE ; licenses/crates/rustix-1.1.6/LICENSE-Apache-2.0_WITH_LLVM-exception ; licenses/crates/rustix-1.1.6/LICENSE-MIT
+rustversion,1.0.23,MIT OR Apache-2.0,licenses/crates/rustversion-1.0.23/LICENSE-APACHE ; licenses/crates/rustversion-1.0.23/LICENSE-MIT
+rustybuzz,0.14.1,MIT,licenses/crates/rustybuzz-0.14.1/LICENSE
+same-file,1.0.6,Unlicense/MIT,licenses/crates/same-file-1.0.6/COPYING ; licenses/crates/same-file-1.0.6/LICENSE-MIT ; licenses/crates/same-file-1.0.6/UNLICENSE
+scopeguard,1.2.0,MIT OR Apache-2.0,licenses/crates/scopeguard-1.2.0/LICENSE-APACHE ; licenses/crates/scopeguard-1.2.0/LICENSE-MIT
+self_cell,1.3.0,Apache-2.0 OR GPL-2.0-only,licenses/crates/self_cell-1.3.0/LICENSE-APACHE ; licenses/crates/self_cell-1.3.0/LICENSE-GPLv2
+semver,1.0.28,MIT OR Apache-2.0,licenses/crates/semver-1.0.28/LICENSE-APACHE ; licenses/crates/semver-1.0.28/LICENSE-MIT
+send_wrapper,0.6.0,not downloaded for these targets,
+serde,1.0.229,MIT OR Apache-2.0,licenses/crates/serde-1.0.229/LICENSE-APACHE ; licenses/crates/serde-1.0.229/LICENSE-MIT
+serde_core,1.0.229,MIT OR Apache-2.0,licenses/crates/serde_core-1.0.229/LICENSE-APACHE ; licenses/crates/serde_core-1.0.229/LICENSE-MIT
+serde_derive,1.0.229,MIT OR Apache-2.0,licenses/crates/serde_derive-1.0.229/LICENSE-APACHE ; licenses/crates/serde_derive-1.0.229/LICENSE-MIT
+serde_json,1.0.156,MIT OR Apache-2.0,licenses/crates/serde_json-1.0.156/LICENSE-APACHE ; licenses/crates/serde_json-1.0.156/LICENSE-MIT
+sharded-slab,0.1.7,MIT,licenses/crates/sharded-slab-0.1.7/LICENSE
+shlex,2.0.1,MIT OR Apache-2.0,licenses/crates/shlex-2.0.1/LICENSE-APACHE ; licenses/crates/shlex-2.0.1/LICENSE-MIT
+simd-adler32,0.3.10,MIT,licenses/crates/simd-adler32-0.3.10/LICENSE.md
+simd_cesu8,1.2.0,Apache-2.0 OR MIT,licenses/crates/simd_cesu8-1.2.0/LICENSE-APACHE ; licenses/crates/simd_cesu8-1.2.0/LICENSE-MIT
+simdutf8,0.1.5,MIT OR Apache-2.0,licenses/crates/simdutf8-0.1.5/LICENSE-Apache ; licenses/crates/simdutf8-0.1.5/LICENSE-MIT
+skrifa,0.44.0,MIT OR Apache-2.0,licenses/crates/skrifa-0.44.0/LICENSE-APACHE ; licenses/crates/skrifa-0.44.0/LICENSE-MIT
+slab,0.4.12,MIT,licenses/crates/slab-0.4.12/LICENSE
+slotmap,1.1.1,Zlib,licenses/crates/slotmap-1.1.1/LICENSE
+smallvec,1.16.6,MIT OR Apache-2.0,licenses/crates/smallvec-1.16.6/LICENSE-APACHE ; licenses/crates/smallvec-1.16.6/LICENSE-MIT
+smol_str,0.2.2,MIT OR Apache-2.0,licenses/crates/smol_str-0.2.2/LICENSE-APACHE ; licenses/crates/smol_str-0.2.2/LICENSE-MIT
+spin,0.10.1,MIT,licenses/crates/spin-0.10.1/LICENSE
+spirv,0.3.0+sdk-1.3.268.0,Apache-2.0,
+stable_deref_trait,1.2.1,not downloaded for these targets,
+stackfuture,0.3.1,MIT,licenses/crates/stackfuture-0.3.1/LICENSE.txt
+static_assertions,1.1.0,MIT OR Apache-2.0,licenses/crates/static_assertions-1.1.0/LICENSE-APACHE ; licenses/crates/static_assertions-1.1.0/LICENSE-MIT
+svg_fmt,0.4.5,MIT/Apache-2.0,
+swash,0.2.10,Apache-2.0 OR MIT,licenses/crates/swash-0.2.10/LICENSE-APACHE ; licenses/crates/swash-0.2.10/LICENSE-MIT
+syn,2.0.119,MIT OR Apache-2.0,licenses/crates/syn-2.0.119/LICENSE-APACHE ; licenses/crates/syn-2.0.119/LICENSE-MIT
+syn,3.0.10,MIT OR Apache-2.0,licenses/crates/syn-3.0.10/LICENSE-APACHE ; licenses/crates/syn-3.0.10/LICENSE-MIT
+sys-locale,0.3.2,MIT OR Apache-2.0,licenses/crates/sys-locale-0.3.2/LICENSE-APACHE ; licenses/crates/sys-locale-0.3.2/LICENSE-MIT
+taffy,0.7.7,MIT,
+termcolor,1.4.1,Unlicense OR MIT,licenses/crates/termcolor-1.4.1/COPYING ; licenses/crates/termcolor-1.4.1/LICENSE-MIT ; licenses/crates/termcolor-1.4.1/UNLICENSE
+thiserror,1.0.69,MIT OR Apache-2.0,licenses/crates/thiserror-1.0.69/LICENSE-APACHE ; licenses/crates/thiserror-1.0.69/LICENSE-MIT
+thiserror,2.0.21,MIT OR Apache-2.0,licenses/crates/thiserror-2.0.21/LICENSE-APACHE ; licenses/crates/thiserror-2.0.21/LICENSE-MIT
+thiserror-impl,1.0.69,MIT OR Apache-2.0,licenses/crates/thiserror-impl-1.0.69/LICENSE-APACHE ; licenses/crates/thiserror-impl-1.0.69/LICENSE-MIT
+thiserror-impl,2.0.21,MIT OR Apache-2.0,licenses/crates/thiserror-impl-2.0.21/LICENSE-APACHE ; licenses/crates/thiserror-impl-2.0.21/LICENSE-MIT
+thread_local,1.1.10,MIT OR Apache-2.0,licenses/crates/thread_local-1.1.10/LICENSE-APACHE ; licenses/crates/thread_local-1.1.10/LICENSE-MIT
+tinyvec,1.13.3,Zlib OR Apache-2.0 OR MIT,licenses/crates/tinyvec-1.13.3/LICENSE-APACHE.md ; licenses/crates/tinyvec-1.13.3/LICENSE-MIT.md ; licenses/crates/tinyvec-1.13.3/LICENSE-ZLIB.md
+tokio,1.54.1,not downloaded for these targets,
+toml_datetime,0.7.5+spec-1.1.0,MIT OR Apache-2.0,licenses/crates/toml_datetime-0.7.5+spec-1.1.0/LICENSE-APACHE ; licenses/crates/toml_datetime-0.7.5+spec-1.1.0/LICENSE-MIT
+toml_datetime,1.1.3+spec-1.1.0,MIT OR Apache-2.0,licenses/crates/toml_datetime-1.1.3+spec-1.1.0/LICENSE-APACHE ; licenses/crates/toml_datetime-1.1.3+spec-1.1.0/LICENSE-MIT
+toml_edit,0.23.10+spec-1.0.0,MIT OR Apache-2.0,licenses/crates/toml_edit-0.23.10+spec-1.0.0/LICENSE-APACHE ; licenses/crates/toml_edit-0.23.10+spec-1.0.0/LICENSE-MIT
+toml_edit,0.25.21+spec-1.1.0,MIT OR Apache-2.0,licenses/crates/toml_edit-0.25.21+spec-1.1.0/LICENSE-APACHE ; licenses/crates/toml_edit-0.25.21+spec-1.1.0/LICENSE-MIT
+toml_parser,1.1.7+spec-1.1.0,MIT OR Apache-2.0,licenses/crates/toml_parser-1.1.7+spec-1.1.0/LICENSE-APACHE ; licenses/crates/toml_parser-1.1.7+spec-1.1.0/LICENSE-MIT
+tracing,0.1.44,MIT,licenses/crates/tracing-0.1.44/LICENSE
+tracing-attributes,0.1.31,MIT,licenses/crates/tracing-attributes-0.1.31/LICENSE
+tracing-core,0.1.36,MIT,licenses/crates/tracing-core-0.1.36/LICENSE
+tracing-log,0.2.0,MIT,licenses/crates/tracing-log-0.2.0/LICENSE
+tracing-oslog,0.3.0,not downloaded for these targets,
+tracing-subscriber,0.3.23,MIT,licenses/crates/tracing-subscriber-0.3.23/LICENSE
+tracing-wasm,0.2.1,not downloaded for these targets,
+ttf-parser,0.20.0,MIT OR Apache-2.0,licenses/crates/ttf-parser-0.20.0/LICENSE-APACHE ; licenses/crates/ttf-parser-0.20.0/LICENSE-MIT
+ttf-parser,0.21.1,MIT OR Apache-2.0,licenses/crates/ttf-parser-0.21.1/LICENSE-APACHE ; licenses/crates/ttf-parser-0.21.1/LICENSE-MIT
+typeid,1.0.3,MIT OR Apache-2.0,licenses/crates/typeid-1.0.3/LICENSE-APACHE ; licenses/crates/typeid-1.0.3/LICENSE-MIT
+typewit,1.15.2,Zlib,licenses/crates/typewit-1.15.2/LICENSE-ZLIB.md
+unicode-bidi,0.3.18,MIT OR Apache-2.0,licenses/crates/unicode-bidi-0.3.18/COPYRIGHT ; licenses/crates/unicode-bidi-0.3.18/LICENSE-APACHE ; licenses/crates/unicode-bidi-0.3.18/LICENSE-MIT
+unicode-bidi-mirroring,0.2.0,MIT/Apache-2.0,licenses/crates/unicode-bidi-mirroring-0.2.0/LICENSE-APACHE ; licenses/crates/unicode-bidi-mirroring-0.2.0/LICENSE-MIT
+unicode-ccc,0.2.0,MIT/Apache-2.0,licenses/crates/unicode-ccc-0.2.0/LICENSE-APACHE ; licenses/crates/unicode-ccc-0.2.0/LICENSE-MIT
+unicode-ident,1.0.27,(MIT OR Apache-2.0) AND Unicode-3.0,licenses/crates/unicode-ident-1.0.27/LICENSE-APACHE ; licenses/crates/unicode-ident-1.0.27/LICENSE-MIT ; licenses/crates/unicode-ident-1.0.27/LICENSE-UNICODE
+unicode-linebreak,0.1.5,Apache-2.0,licenses/crates/unicode-linebreak-0.1.5/LICENSE
+unicode-properties,0.1.5,(MIT OR Apache-2.0) AND Unicode-3.0,licenses/crates/unicode-properties-0.1.5/COPYRIGHT ; licenses/crates/unicode-properties-0.1.5/LICENSE-APACHE ; licenses/crates/unicode-properties-0.1.5/LICENSE-MIT ; licenses/crates/unicode-properties-0.1.5/LICENSE-UNICODE
+unicode-script,0.5.9,MIT OR Apache-2.0,licenses/crates/unicode-script-0.5.9/LICENSE-APACHE ; licenses/crates/unicode-script-0.5.9/LICENSE-MIT
+unicode-segmentation,1.13.3,MIT OR Apache-2.0,licenses/crates/unicode-segmentation-1.13.3/COPYRIGHT ; licenses/crates/unicode-segmentation-1.13.3/LICENSE-APACHE ; licenses/crates/unicode-segmentation-1.13.3/LICENSE-MIT
+unicode-width,0.2.3,MIT OR Apache-2.0,licenses/crates/unicode-width-0.2.3/COPYRIGHT ; licenses/crates/unicode-width-0.2.3/LICENSE-APACHE ; licenses/crates/unicode-width-0.2.3/LICENSE-MIT
+unicode-xid,0.2.6,MIT OR Apache-2.0,licenses/crates/unicode-xid-0.2.6/COPYRIGHT ; licenses/crates/unicode-xid-0.2.6/LICENSE-APACHE ; licenses/crates/unicode-xid-0.2.6/LICENSE-MIT
+uuid,1.29.3,Apache-2.0 OR MIT,licenses/crates/uuid-1.29.3/LICENSE-APACHE ; licenses/crates/uuid-1.29.3/LICENSE-MIT
+valuable,0.1.1,not downloaded for these targets,
+variadics_please,1.1.0,MIT OR Apache-2.0,licenses/crates/variadics_please-1.1.0/LICENSE-APACHE ; licenses/crates/variadics_please-1.1.0/LICENSE-MIT
+version_check,0.9.5,MIT/Apache-2.0,licenses/crates/version_check-0.9.5/LICENSE-APACHE ; licenses/crates/version_check-0.9.5/LICENSE-MIT
+walkdir,2.5.1,Unlicense/MIT,licenses/crates/walkdir-2.5.1/COPYING ; licenses/crates/walkdir-2.5.1/LICENSE-MIT ; licenses/crates/walkdir-2.5.1/UNLICENSE
+wasip2,1.0.4+wasi-0.2.12,not downloaded for these targets,
+wasm-bindgen,0.2.130,not downloaded for these targets,
+wasm-bindgen-futures,0.4.80,not downloaded for these targets,
+wasm-bindgen-macro,0.2.130,not downloaded for these targets,
+wasm-bindgen-macro-support,0.2.130,not downloaded for these targets,
+wasm-bindgen-shared,0.2.130,not downloaded for these targets,
+web-sys,0.3.107,not downloaded for these targets,
+web-time,1.1.0,not downloaded for these targets,
+wgpu,26.0.1,MIT OR Apache-2.0,licenses/crates/wgpu-26.0.1/LICENSE.APACHE ; licenses/crates/wgpu-26.0.1/LICENSE.MIT
+wgpu-core,26.0.1,MIT OR Apache-2.0,licenses/crates/wgpu-core-26.0.1/LICENSE.APACHE ; licenses/crates/wgpu-core-26.0.1/LICENSE.MIT
+wgpu-core-deps-apple,26.0.0,not downloaded for these targets,
+wgpu-core-deps-emscripten,26.0.0,not downloaded for these targets,
+wgpu-core-deps-windows-linux-android,26.0.0,MIT OR Apache-2.0,
+wgpu-hal,26.0.6,MIT OR Apache-2.0,licenses/crates/wgpu-hal-26.0.6/LICENSE.APACHE ; licenses/crates/wgpu-hal-26.0.6/LICENSE.MIT
+wgpu-types,26.0.0,MIT OR Apache-2.0,licenses/crates/wgpu-types-26.0.0/LICENSE.APACHE ; licenses/crates/wgpu-types-26.0.0/LICENSE.MIT
+winapi-util,0.1.11,not downloaded for these targets,
+windows,0.58.0,not downloaded for these targets,
+windows,0.61.3,not downloaded for these targets,
+windows-collections,0.2.0,not downloaded for these targets,
+windows-core,0.58.0,not downloaded for these targets,
+windows-core,0.61.2,not downloaded for these targets,
+windows-future,0.2.1,not downloaded for these targets,
+windows-implement,0.58.0,not downloaded for these targets,
+windows-implement,0.60.2,not downloaded for these targets,
+windows-interface,0.58.0,not downloaded for these targets,
+windows-interface,0.59.3,not downloaded for these targets,
+windows-link,0.1.3,not downloaded for these targets,
+windows-link,0.2.1,not downloaded for these targets,
+windows-link,0.101.0,not downloaded for these targets,
+windows-numerics,0.2.0,not downloaded for these targets,
+windows-result,0.2.0,not downloaded for these targets,
+windows-result,0.3.4,not downloaded for these targets,
+windows-strings,0.1.0,not downloaded for these targets,
+windows-strings,0.4.2,not downloaded for these targets,
+windows-sys,0.52.0,not downloaded for these targets,
+windows-sys,0.59.0,not downloaded for these targets,
+windows-sys,0.61.2,not downloaded for these targets,
+windows-sys,0.101.0,not downloaded for these targets,
+windows-targets,0.52.6,not downloaded for these targets,
+windows-threading,0.1.0,not downloaded for these targets,
+windows_aarch64_gnullvm,0.52.6,not downloaded for these targets,
+windows_aarch64_msvc,0.52.6,not downloaded for these targets,
+windows_i686_gnu,0.52.6,not downloaded for these targets,
+windows_i686_gnullvm,0.52.6,not downloaded for these targets,
+windows_i686_msvc,0.52.6,not downloaded for these targets,
+windows_x86_64_gnu,0.52.6,not downloaded for these targets,
+windows_x86_64_gnullvm,0.52.6,not downloaded for these targets,
+windows_x86_64_msvc,0.52.6,not downloaded for these targets,
+winit,0.30.13,Apache-2.0,licenses/crates/winit-0.30.13/LICENSE
+winnow,0.7.15,MIT,licenses/crates/winnow-0.7.15/LICENSE-MIT
+winnow,1.0.5,MIT,licenses/crates/winnow-1.0.5/LICENSE-MIT
+wit-bindgen,0.57.1,not downloaded for these targets,
+x11-dl,2.21.0,MIT,licenses/crates/x11-dl-2.21.0/LICENSE-MIT
+x11rb,0.13.2,MIT OR Apache-2.0,licenses/crates/x11rb-0.13.2/LICENSE-APACHE ; licenses/crates/x11rb-0.13.2/LICENSE-MIT
+x11rb-protocol,0.13.2,MIT OR Apache-2.0,licenses/crates/x11rb-protocol-0.13.2/LICENSE-APACHE ; licenses/crates/x11rb-protocol-0.13.2/LICENSE-MIT
+xkbcommon-dl,0.4.2,MIT,licenses/crates/xkbcommon-dl-0.4.2/LICENSE
+xkeysym,0.2.1,MIT OR Apache-2.0 OR Zlib,licenses/crates/xkeysym-0.2.1/LICENSE-APACHE ; licenses/crates/xkeysym-0.2.1/LICENSE-MIT ; licenses/crates/xkeysym-0.2.1/LICENSE-ZLIB
+xml-rs,0.8.29,not downloaded for these targets,
+yazi,0.2.2,Apache-2.0 OR MIT,licenses/crates/yazi-0.2.2/LICENSE-APACHE ; licenses/crates/yazi-0.2.2/LICENSE-MIT
+zeno,0.3.3,Apache-2.0 OR MIT,licenses/crates/zeno-0.3.3/LICENSE-APACHE ; licenses/crates/zeno-0.3.3/LICENSE-MIT
+zerocopy,0.8.66,BSD-2-Clause OR Apache-2.0 OR MIT,licenses/crates/zerocopy-0.8.66/LICENSE-APACHE ; licenses/crates/zerocopy-0.8.66/LICENSE-BSD ; licenses/crates/zerocopy-0.8.66/LICENSE-MIT
+zerocopy-derive,0.8.66,BSD-2-Clause OR Apache-2.0 OR MIT,licenses/crates/zerocopy-derive-0.8.66/LICENSE-APACHE ; licenses/crates/zerocopy-derive-0.8.66/LICENSE-BSD ; licenses/crates/zerocopy-derive-0.8.66/LICENSE-MIT
+zlib-rs,0.6.9,Zlib,licenses/crates/zlib-rs-0.6.9/LICENSE
+zmij,1.0.23,MIT,licenses/crates/zmij-1.0.23/LICENSE-MIT

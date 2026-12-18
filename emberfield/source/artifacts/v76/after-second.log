@@ -1,0 +1,31 @@
+   Compiling emberfield v0.75.0 (/home/user/emberfield/crates/game)
+warning: function `rear` is never used
+  --> crates/game/src/cavern_graphics73.rs:71:15
+   |
+71 | pub(super) fn rear(p: &mut Paint, g: &Cave, ox: i32, oy: i32) {
+   |               ^^^^
+   |
+   = note: `#[warn(dead_code)]` on by default
+
+warning: function `hero` is never used
+   --> crates/game/src/cavern_graphics73.rs:115:15
+    |
+115 | pub(super) fn hero(p: &mut Paint, g: &Cave, at: (i32, i32)) -> bool {
+    |               ^^^^
+
+warning: `emberfield` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized] target(s) in 18.52s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-6496eb88b5f47bd7)
+
+running 8 tests
+test cavern::style76_tests::bubble_rim_does_not_escape_its_liquid ... ok
+test cavern::style76_tests::fixtures_restore_caller_terrain_mask ... ok
+test cavern::style76_tests::own_trace_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero ... ok
+test cavern::style76_tests::object_layer_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility ... ok
+test cavern::style76_tests::zero_length_line_blends_once_not_twice ... ok
+test cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 243 filtered out; finished in 0.88s
+

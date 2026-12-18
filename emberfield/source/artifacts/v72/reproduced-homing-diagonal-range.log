@@ -1,0 +1,19 @@
+   Compiling emberfield-sim v0.72.0 (/home/user/emberfield/crates/sim)
+    Finished `test` profile [unoptimized] target(s) in 2.74s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-99c4eea01060f3e0)
+
+running 1 test
+
+thread 'cave::spells72::tests::homing_range_is_not_accidentally_shorter_on_diagonals' panicked at crates/sim/src/cave_spells72_tests.rs:585:5:
+assertion failed: s.vel.y > 0.
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cave::spells72::tests::homing_range_is_not_accidentally_shorter_on_diagonals ... FAILED
+
+failures:
+
+failures:
+    cave::spells72::tests::homing_range_is_not_accidentally_shorter_on_diagonals
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 643 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p emberfield-sim --lib`

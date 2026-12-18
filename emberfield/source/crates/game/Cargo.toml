@@ -1,0 +1,33 @@
+[package]
+name = "emberfield"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "emberfield"
+path = "src/main.rs"
+
+[features]
+default = ["desktop"]
+desktop = ["bevy/x11"]
+android = ["bevy/android-native-activity"]
+gles = ["bevy_render/gles"]
+
+[dependencies]
+serde_json = "1"
+emberfield-sim = { path = "../sim" }
+bevy = { version = "=0.17.3", default-features = false, features = [
+  "std", "async_executor", "multi_threaded", "bevy_asset", "bevy_color",
+  "bevy_core_pipeline", "bevy_render", "bevy_image", "bevy_camera", "bevy_mesh",
+  "bevy_sprite", "bevy_sprite_render", "bevy_text", "bevy_ui", "bevy_ui_render",
+  "bevy_window", "bevy_winit", "bevy_log", "default_font", "png"
+] }
+
+[dependencies.bevy_render]
+version = "=0.17.3"
+default-features = false

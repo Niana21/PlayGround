@@ -1,0 +1,98 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/src/db.rs",
+    "cache_path": "vitaminmoo/crates/noita-materials/src/db.rs",
+    "sha256": "0cbf25a013676e0493d9e437eba3cf18bb1697a15d2d69946fb7c808a8e56ab8",
+    "bytes": 29448,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/src/db.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/src/raw.rs",
+    "cache_path": "vitaminmoo/crates/noita-materials/src/raw.rs",
+    "sha256": "1b21c8adac12a6ddfa594e4174bb29d4a61c95de61ac66dc337ff1f0b47c8bb0",
+    "bytes": 27923,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/src/raw.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/tests/real_install.rs",
+    "cache_path": "vitaminmoo/crates/noita-materials/tests/real_install.rs",
+    "sha256": "067483362e07b2d4aaa1d08be1f42a7b0b4f8f4fe869323f9e5aba90b8aa4ade",
+    "bytes": 9874,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/tests/real_install.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-rng/tests/game_accuracy.rs",
+    "cache_path": "vitaminmoo/crates/noita-rng/tests/game_accuracy.rs",
+    "sha256": "adf8760b94d7a06a6cd2467ae4ae7b1c216a78f3202279990fef80f49a230ee4",
+    "bytes": 37388,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-rng/tests/game_accuracy.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-worldgen/src/coords.rs",
+    "cache_path": "vitaminmoo/crates/noita-worldgen/src/coords.rs",
+    "sha256": "b8e6d8e5fe5aa59ee64eefafb5f9ae3dc0001ae521e67166fa22b4ceb487eabd",
+    "bytes": 8162,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-worldgen/src/coords.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-worldgen/src/wang.rs",
+    "cache_path": "vitaminmoo/crates/noita-worldgen/src/wang.rs",
+    "sha256": "ec052f7ab3e9a69837aa1568c69f9d2d7eb4803520d0489fc05c4165c728e57f",
+    "bytes": 11381,
+    "status": "selected_sections_reviewed_not_full_engine_validation",
+    "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-worldgen/src/wang.rs",
+    "pinned_bytes_verified": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/nsew/nsew/world_ffi.lua",
+    "cache_path": "NoitaPatcher/nsew/nsew/world_ffi.lua",
+    "sha256": "6a7e044b93ea8aa6646382d71aa746f6a6a9ac27bc5120828e79f300cddfc23c",
+    "bytes": 12895,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/nsew/nsew/world.lua",
+    "cache_path": "NoitaPatcher/nsew/nsew/world.lua",
+    "sha256": "368227f2b1ca18b8fa85e416dbf36aa0536c06f364f6dfde5e64c6c8a4391c17",
+    "bytes": 8689,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/Documentation/index.rst",
+    "cache_path": "NoitaPatcher/Documentation/index.rst",
+    "sha256": "40ee7c2a48b2895c663cef1a2a3194d775d6b8449f6dbc7547e9c1d06c0126d9",
+    "bytes": 232,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/materials.xml",
+    "cache_path": "vexx32/materials.xml",
+    "sha256": "6599377e185eab44e2e3f8db27a6a6e94aa21169a07e3922ca67bc0dc363c98f",
+    "bytes": 369824,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/biome/coalmine.xml",
+    "cache_path": "vexx32/biome/coalmine.xml",
+    "sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+    "bytes": 10305,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/enemies_gfx/player.xml",
+    "cache_path": "vexx32/enemies_gfx/player.xml",
+    "sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+    "bytes": 18453,
+    "status": "selected_sections_reviewed_not_full_engine_validation"
+  }
+]

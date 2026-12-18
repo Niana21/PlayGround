@@ -1,0 +1,312 @@
+{
+  "version": "0.76.0",
+  "baseline": "delivered0.75.0/code76/gen14,324 SHA-pinned inputs frozen before edits",
+  "features": [
+    {
+      "id": "76-01",
+      "title": "Нулевая линия: один blend",
+      "cause": "Совпавшие концы линии смешивали пиксель дважды",
+      "code": "crates/game/src/cavern.rs",
+      "change": "Paint::line: один write для совпавших концов",
+      "verification": "zero_length_line_blends_once_not_twice",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-02",
+      "title": "Дробная alpha исходного спрайта",
+      "cause": "Любая ненулевая source alpha считалась непрозрачной",
+      "code": "crates/game/src/cavern.rs",
+      "change": "write_coverage объединяет source alpha, visibility и opacity",
+      "verification": "sprite_uses_source_alpha_not_just_nonzero",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-03",
+      "title": "Маска механизмов не теряется",
+      "cause": "fixtures затирал terrain_clip вызывающей стороны",
+      "code": "crates/game/src/cavern_graphics74.rs",
+      "change": "Сохранение и восстановление исходной маски",
+      "verification": "fixtures_restore_caller_terrain_mask",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-04",
+      "title": "Маска собственного следа не теряется",
+      "cause": "trail сбрасывал исходный terrain_clip",
+      "code": "crates/game/src/cavern_graphics74.rs",
+      "change": "Возврат прежней маски после маркеров следа",
+      "verification": "own_trace_restores_caller_terrain_mask",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-05",
+      "title": "Маска объектного прохода не теряется",
+      "cause": "Объектный проход возвращал None вместо caller mask",
+      "code": "crates/game/src/cavern_view66.rs",
+      "change": "draw_style возвращает clip и visibility floor вызывающей стороны",
+      "verification": "object_layer_restores_caller_terrain_mask",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-06",
+      "title": "Преломление не раскрывает невидимое",
+      "cause": "Water refraction писал напрямую без visibility destination/source",
+      "code": "crates/game/src/cavern_graphics74.rs",
+      "change": "Проверка обеих alpha и ослабление по destination alpha/opacity",
+      "verification": "water_refraction_does_not_ignore_zero_visibility",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-07",
+      "title": "Обод пузыря остаётся в жидкости",
+      "cause": "Проверялся центр, но не каждый пиксель обода",
+      "code": "crates/game/src/cavern_graphics73.rs",
+      "change": "Проверка liquid для каждого пикселя обода",
+      "verification": "bubble_rim_does_not_escape_its_liquid",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-08",
+      "title": "Видимый снаряд получает emissive slot",
+      "cause": "Первые четыре невидимых снаряда съедали весь бюджет",
+      "code": "crates/game/src/cavern_art52.rs",
+      "change": "Бюджет расходуется только на конечные видимые on-screen источники",
+      "verification": "visible_emissive_not_starved_by_offscreen_shots",
+      "classification": "reproduced_fix"
+    },
+    {
+      "id": "76-09",
+      "title": "Световой ореол не проходит сквозь преграду",
+      "cause": "Air за тонкой стенкой мог получить прямое свечение",
+      "code": "crates/game/src/cavern_art52.rs",
+      "change": "sight::clear для пары источник–пиксель",
+      "verification": "emissive_respects_solid_shadow_and_caller_opacity",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-10",
+      "title": "Сдержанный радиальный emissive",
+      "cause": "Грубые ступени интенсивности и прямой write без opacity",
+      "code": "crates/game/src/cavern_art52.rs",
+      "change": "Целочисленный radial falloff с source/destination visibility и caller opacity",
+      "verification": "emissive_respects_solid_shadow_and_caller_opacity",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-11",
+      "title": "Внутренний выборочный контур персонажей",
+      "cause": "Плоские кластеры тела сливались с грунтом",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "sprite: затемнение нижней/теневой и подсветка верхней кромки внутри alpha",
+      "verification": "selective_contour_changes_values_not_body_coverage",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-12",
+      "title": "Одинаковая реакция на урон во всех позах",
+      "cause": "Раздельные idle/action банки давали несовместимый hurt signal",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Единый tint применяется после выбора позы без изменения silhouette",
+      "verification": "all_hero_pose_banks_receive_the_same_invulnerability_signal",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-13",
+      "title": "Влага и масло на теле героя",
+      "cause": "Фиксированные точки не совпадали с повёрнутым телом и action-позами",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "coat использует source pixels выбранного кадра и facing",
+      "verification": "hero_finish_stays_inside_authored_silhouette",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-14",
+      "title": "Покрытия на телах врагов",
+      "cause": "У enemy coatings не было согласованного силуэтного отображения",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Влажные/масляные отметки ограничены alpha enemy frame и terrain clip",
+      "verification": "enemy_coating_and_contour_keep_solid_pixels_untouched",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-15",
+      "title": "Плавное ослабление покрытий",
+      "cause": "Слабая остаточная wetness выглядела как полная влажность",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Coverage покрытия масштабируется реальной оставшейся силой",
+      "verification": "coating_strength_follows_authoritative_remaining_amount",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-16",
+      "title": "Индивидуальные часы тела и придатков врага",
+      "cause": "Общий tick синхронизировал соседних противников",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "enemy_clock учитывает origin/kind/state и передаётся телу/anatomy",
+      "verification": "individual_idle_clocks_reach_distinct_rendered_frames",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-17",
+      "title": "Разворот тела по атаке",
+      "cause": "Тело всегда смотрело в одну сторону независимо от locked aim",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Flip по locked aim при warning/recovery, иначе по remembered target",
+      "verification": "aiming_left_flips_enemy_body_coverage",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-18",
+      "title": "Объёмные кластеры предметов",
+      "cause": "Тринадцать prop-банков не имели согласованной светотеневой кромки",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Оригинальные prop banks проходят inside finish без расширения силуэта",
+      "verification": "prop_finish_preserves_all_thirteen_authored_silhouettes",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-19",
+      "title": "Жезл не пересекает стену от руки",
+      "cause": "Проверка nozzle не гарантировала видимость всего отрезка от hand",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "wand_tip проверяет видимость полного hand–tip segment",
+      "verification": "hand_to_wand_segment_cannot_cross_a_wall",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-20",
+      "title": "Даже одна клетка содержимого видна",
+      "cause": "Округление вниз рисовало почти пустую колбу пустой",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Ceil occupancy в диапазоне 1..6 для любого amount>0",
+      "verification": "one_real_liquid_cell_is_not_drawn_as_an_empty_bottle",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-21",
+      "title": "Правильное соотношение воды и масла",
+      "cause": "Water rows относительно полной ёмкости искажали неполные смеси",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Строки воды выводятся из fraction water/actual amount",
+      "verification": "mixed_bottle_is_quantized_from_real_fraction_not_capacity",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-22",
+      "title": "Длина хвоста зависит от скорости",
+      "cause": "Почти неподвижный shot имел ложный фиксированный хвост",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "tail_length=clamp(speed/35,0,7)",
+      "verification": "stationary_projectile_has_no_false_four_pixel_tail",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-23",
+      "title": "Хвост обрывается у первой стены",
+      "cause": "Линия могла возобновляться на воздухе за препятствием",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Пошаговый backwards trace останавливается на первом перекрытии",
+      "verification": "projectile_trail_stops_at_first_obstruction",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-24",
+      "title": "Различимые головки payload",
+      "cause": "Огонь, spark и drill имели одинаковую геометрию значка",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Компактные отдельные fire/drill кластеры",
+      "verification": "spark_fire_and_drill_do_not_share_the_same_head_icon",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-25",
+      "title": "Руны полёта ориентированы по движению",
+      "cause": "Экранные боковые метки теряли смысл при вертикальном выстреле",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Homing/bounce/pierce glyphs строятся в tangent/normal basis velocity",
+      "verification": "flight_modifiers_rotate_with_velocity_not_screen_axes",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-26",
+      "title": "Исчезновение частиц по реальному lifetime",
+      "cause": "Motes обрывались с полной интенсивности",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Coverage плавно уменьшается в последние0.18s с возвратом caller opacity",
+      "verification": "particle_expiry_fades_and_restores_caller_opacity",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-27",
+      "title": "Пыль шага соответствует опоре",
+      "cause": "Одинаковая пыль скрывала различие Soil/Sand/Wood/Rock",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Реальный Step event выбирает локальный support material",
+      "verification": "footstep_dust_uses_the_actual_support_material",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-28",
+      "title": "Приземление: контактный веер",
+      "cause": "Сплошная линия выглядела как платформа/геометрия",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Восемь разлетающихся частиц только в Air по реальному Land event",
+      "verification": "landing_is_a_contact_fan_not_a_solid_horizontal_bar",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-29",
+      "title": "Масляные и водяные всплески различаются",
+      "cause": "Splash не отражал фактическую среду",
+      "code": "crates/game/src/cavern_style76.rs",
+      "change": "Material-aware palette и симметричные траектории с lifetime fade",
+      "verification": "oil_splash_is_not_painted_like_water",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-30",
+      "title": "Ленивая отдельная фактура Rock/Soil",
+      "cause": "Cache промаха вычислял обе дорогие фактуры для одной требуемой породы",
+      "code": "crates/game/src/cavern.rs",
+      "change": "Запрашивается только нужная ink family; обе инвалидируются при смене ring key",
+      "verification": "lazy_ink_can_switch_material_without_stale_or_speculative_family",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-31",
+      "title": "Нет открытой полосы восточной опоры",
+      "cause": "Физическая Bedrock опора получала яркую exposed skin",
+      "code": "crates/game/src/cavern_surface54.rs",
+      "change": "Подавление только декоративной skin на известной восточной опоре; физика неизменна",
+      "verification": "buried_east_buttress_does_not_draw_a_bright_exposed_stripe",
+      "classification": "visual_or_pipeline_improvement"
+    },
+    {
+      "id": "76-32",
+      "title": "Титульная дымка не перечёркивает гору",
+      "cause": "Движущиеся горизонтальные полосы рисовались поверх массива/ближних деревьев",
+      "code": "crates/game/src/cavern_graphics74.rs",
+      "change": "Слабая дымка только над общей ridge geometry и вне тёмных foreground pixels",
+      "verification": "title_motion_is_bounded_deterministic_and_separate",
+      "classification": "visual_or_pipeline_improvement"
+    }
+  ],
+  "excluded_from_count": [
+    "tests",
+    "documentation",
+    "version bump",
+    "source research",
+    "reverted underside wetness experiment",
+    "neighbor sample reuse",
+    "diagnostic atlas",
+    "flask pose refactor",
+    "style bubble palette"
+  ],
+  "limits": [
+    "Exact Noita engine/art parity is not established. Original assets only.",
+    "No physical Android install/touch/lifecycle/thermal/FPS proof.",
+    "No disk save; local near-player material simulation remains bounded.",
+    "Visual head/glyph/cue changes do not add gameplay impacts.",
+    "Download receipt remains unconfirmed."
+  ]
+}

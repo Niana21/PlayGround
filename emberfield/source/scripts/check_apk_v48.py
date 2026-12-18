@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Independent checks of this actual APK; no phone/performance claims."""
+from pathlib import Path
+from zipfile import ZipFile
+import hashlib,json,os,re,subprocess,tempfile
+R=Path(__file__).resolve().parents[1];A=R/'artifacts/v48';APK=R.parent/'EMBERFIELD-0.48.0.apk'
+SDK=Path(os.environ['ANDROID_HOME']);BT=SDK/'build-tools/36.0.0';NDK=Path(os.environ['ANDROID_NDK_HOME']);TC=NDK/'toolchains/llvm/prebuilt/linux-x86_64/bin'
+def sha(b):return hashlib.sha256(b).hexdigest()
+def run(args,name):
+ p=subprocess.run(list(map(str,args)),capture_output=True,text=True);(A/name).write_text(p.stdout+p.stderr);assert p.returncode==0,(name,p.stderr);return p.stdout+p.stderr
+sign=run([BT/'apksigner','verify','--verbose','--print-certs',APK],'apk-signature.log')
+cert=re.search(r'certificate SHA-256 digest: (\w+)',sign).group(1)
+assert cert=='6afc39f2780cf7ef46cd89fd229d6c23b4a2df8a5044503ba54c409f0edc8c1b'
+run([BT/'zipalign','-c','-P','16','-v','4',APK],'apk-zipalign.log')
+badging=run([BT/'aapt','dump','badging',APK],'apk-badging.log')
+for s in ["name='org.emberfield.prototype.remains'","versionName='0.48.0'","versionCode='49'","sdkVersion:'26'","targetSdkVersion:'36'","application-label:'Emberfield Atmosphere 0.48'","LauncherActivity"]:assert s in badging,s
+manifest=run([BT/'aapt','dump','xmltree',APK,'AndroidManifest.xml'],'apk-manifest.log')
+for s in ['GameActivity','LauncherActivity',':engine','android.hardware.vulkan.version']:assert s in manifest,s
+with ZipFile(APK) as z:
+ assert z.testzip() is None
+ names=z.namelist();assert len(names)==len(set(names));assert {n.split('/')[1] for n in names if n.startswith('lib/')}=={'arm64-v8a'}
+ assert not any(n.endswith(('.p12','.pfx','.jks','.keystore','.key','.pem')) for n in names)
+ payload=sum(i.compress_size for i in z.infolist());overhead=APK.stat().st_size-payload;assert 0<overhead<256*1024
+ dex=b''.join(z.read(n) for n in names if re.fullmatch(r'classes\d*\.dex',n))
+ for s in [b'LauncherActivity;',b'GameActivity;',b'RefreshPolicy;',b'setFrameRate']:assert s in dex,s
+ native=z.read('lib/arm64-v8a/libemberfield.so')
+compiled=Path(os.environ['CARGO_TARGET_DIR'])/'aarch64-linux-android/android/libemberfield.so'
+assert compiled.read_bytes()==(R/'android/app/src/main/jniLibs/arm64-v8a/libemberfield.so').read_bytes()
+with tempfile.TemporaryDirectory(prefix='ember-v33-elf-',dir='/var/tmp') as td:
+ so=Path(td)/'libemberfield.so';so.write_bytes(compiled.read_bytes())
+ run([TC/'llvm-strip','--strip-unneeded',so],'elf-strip.log');assert so.read_bytes()==native
+ headers=run([TC/'llvm-readelf','-lW',so],'elf-program-headers.log')
+ align=[l.split()[-1] for l in headers.splitlines() if l.strip().startswith('LOAD ')];assert align and all(int(v,16)>=16384 for v in align)
+ symbols=run([TC/'llvm-readelf','--dyn-syms',so],'elf-symbols.log')
+ run([TC/'llvm-readelf','-dW',so],'elf-needed.log')
+ for s in ['ANativeActivity_onCreate','android_main','Java_org_emberfield_prototype_remains_GameActivity_nativeSetInsets','Java_org_emberfield_prototype_remains_GameActivity_nativeSetRefresh']:assert s in symbols,s
+assert b'nativeSetMode' not in dex and b'--classic' not in native
+assert 'Java_org_emberfield_prototype_remains_GameActivity_nativeSetMode' not in symbols
+for s in [b'EMBERFIELD_WALK_LAB',b'WALK_LAB_PREPARED',b'EMBERFIELD_BODY_LAB',b'BODY_LAB_PREPARED',b'PHYSICS_AUDIT48',b'EMBERFIELD_FLORA_LAB',b'FLORA_LAB_PREPARED',b'FLORA_AUDIT',b'EMBERFIELD_ENEMY_LAB',b'ENEMY_LAB_PREPARED',b'ENEMY_AUDIT',b'EMBERFIELD_DEPTH_LAB',b'DEPTH_LAB_PREPARED',b'EMBERFIELD_WAND_LAB',b'WAND_LAB_PREPARED',b'WAND_AUDIT',b'EMBERFIELD_FRAME_DELAY_MS',b'EMBERFIELD_TEMPO_LAB',b'TEMPO_LAB_PREPARED',b'tick_reference42',b'conduct_reference42',b'RASTER_FROZEN_REUSE',b'EMBERFIELD_BLAST_LAB',b'BLAST_LAB_PREPARED',b'BLAST_AUDIT',b'EMBERFIELD_SMOKE_',b'EMBERFIELD_CAVE_CHECK',b'CAVE_CHECK_PREPARED:',b'EMBERFIELD_WORLD_SEED',b'EMBERFIELD_WORLD_INSPECT',b'WORLD_INSPECT_PREPARED',b'EMBERFIELD_LOOT_INSPECT',b'EMBERFIELD_LOOT_GOLD',b'LOOT_INSPECT_PREPARED',b'EMBERFIELD_UI_AUDIT',b'UI_LAYOUT_AUDIT',b'EMBERFIELD_TOUCH_PREVIEW',b'EMBERFIELD_TOUCH_REPLAY',b'TOUCH_REPLAY_SAMPLE',b'EMBERFIELD_COMBAT_INSPECT',b'COMBAT_AUDIT',b'COMBAT_INSPECT_PREPARED',b'EMBERFIELD_MATERIAL_LAB',b'MATERIAL_LAB_PREPARED',b'MATERIAL_AUDIT']:assert s not in native,s
+for n in ['assets/cave/hero33.rgba','assets/cave/foes41.rgba','assets/cave/stone48.idx','assets/cave/soil48.idx','assets/fonts/EmberfieldPixel.ttf']:assert (R/n).read_bytes() in native,n
+assert sha(native)!=json.loads((R/'artifacts/v43/apk-integrity.json').read_text())['native_sha256']
+pins=json.loads((A/'compiled-inputs.json').read_text())
+for n,h in pins.items():assert sha((R/n).read_bytes())==h,n
+log=(A/'tests-all.log').read_text();assert 'FAILED' not in log and 'test result: ok.' in log
+count=sum(map(int,re.findall(r'test result: ok\. (\d+) passed',log)))
+assert count>=920,count
+assert 'Finished `dev`' in (A/'clippy.log').read_text() and 'error:' not in (A/'clippy.log').read_text()
+assert (A/'fmt.log').read_text()==''
+assert len(re.findall(r'OUTCOME Escaped', (A/'routes.log').read_text()))==8
+report=dict(version='0.48.0',version_code=49,file=APK.name,apk_bytes=APK.stat().st_size,apk_sha256=sha(APK.read_bytes()),native_sha256=sha(native),compiled_native_sha256=sha(compiled.read_bytes()),certificate_sha256=cert,signature_valid=True,same_certificate_as_previous=True,application_id='org.emberfield.prototype.remains',min_sdk=26,target_sdk=36,abi='arm64-v8a',apk_crc_ok=True,zipalign_16k=True,elf_load_alignments=align,zip_overhead_bytes=overhead,packaged_native_matches_reproduced_compile_and_strip=True,debug_hooks_absent=True,side_view_only=True,cave_assets_embedded=True,compiled_input_pins_verified=len(pins),tests=count,natural_input_simulation_routes_escaped=8,debug_apk=True,physical_android_tested=False,minimum_120fps_verified=False,refresh_request_implemented=True,twin_sticks_implemented=True,internal_resolution=[384,216],swappy_integrated=False,limits=['Not installed on phone/emulator; no touch/lifecycle/update/FPS/PSS/thermal proof','Bounded near-player material window, not whole-world fluid physics','Original graph-first generator, not Noita Herringbone Wang; seven section modes, three-depth graph/54 logical sites; not unconstrained geology','No disk save; gatedfloorcarry implemented;3slots/7runes, no trigger/shuffle/payload'])
+(A/'apk-integrity.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+(R.parent/'EMBERFIELD-0.48.0-SHA256.txt').write_text(report['apk_sha256']+'  '+APK.name+'\n')
+print('PASS APK0.48/code49: signing/CRC/16K/native/assets/no-debug-hooks/source-pins/tests',count)
+print(report['apk_bytes'],report['apk_sha256'])

@@ -1,0 +1,28 @@
+{
+  "version": "0.54.0",
+  "origin": "Hand-specified original shapes; visual reference study only; no imported reference pixels",
+  "file": "props54.rgba",
+  "frames": 13,
+  "size": [
+    32,
+    32
+  ],
+  "names": [
+    "chest",
+    "bench",
+    "seal0",
+    "seal1",
+    "seal2",
+    "gate_closed",
+    "gate_open",
+    "offer_spring",
+    "offer_vessel",
+    "offer_ember",
+    "bolt",
+    "bomb",
+    "minecart"
+  ],
+  "alpha": "binary",
+  "sha256": "274676873192710acdb459b72c8d56f914b76ae4a2d39d0b03f9672a41aa316c",
+  "prior_actor_art_retained": true
+}

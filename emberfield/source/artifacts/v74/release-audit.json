@@ -1,0 +1,323 @@
+{
+  "version": "0.74.0",
+  "version_code": 75,
+  "status": "PASS",
+  "release_ready": true,
+  "substantive_improvements": [
+    {
+      "id": 1,
+      "title": "Контактный толчок и собственная анимация",
+      "modules": "cave_fieldwork74.rs; cavern_graphics74.rs",
+      "implementation": "Один ближайший объект в переднем конусе: конечный импульс и вращение обломка или короткое проверяемое смещение врага. Стена, масса, cooldown и poise обязательны. Не копает, не создаёт урон или золото.",
+      "evidence": "kick_impulse_is_finite_and_no_duplicate; kick_cannot_act_through_cover; kick_foe_moves_no_terrain_or_resource_and_has_poise_grace",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 2,
+      "title": "Локальный щуп с архивом настоящих проб",
+      "modules": "cave_fieldwork74.rs; cavern_field_ui74.rs",
+      "implementation": "Первая открытая клетка на луче до24px: материал, тепло, энтальпия, топливо и время. Сохраняется историческая проба, не удалённый датчик. Не видит за преградой и ничего не извлекает.",
+      "evidence": "probe_only_near_face_not_behind_wall; probe_does_not_cross_diagonal_touching_cover; sample_is_historical_not_remote_live_view; client21",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 3,
+      "title": "Собственный след пути",
+      "modules": "cave_fieldwork74.rs; cavern_field_ui74.rs",
+      "implementation": "Ограниченные128 отсчётов фактически пройденного пути с дистанционным порогом, отдельная схема этажа без рельефа/скрытых объектов. По желанию masked точки в мире.",
+      "evidence": "trace_and_marks_have_strict_caps; client06",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 4,
+      "title": "Личные метки возвращения",
+      "modules": "cave_fieldwork74.rs; cavern_graphics74.rs",
+      "implementation": "До6 меток только в текущей позиции; запрет дублей, замена старейшей, относительное смещение в журнале. Этажные координаты не переносятся глубже.",
+      "evidence": "trace_and_marks_have_strict_caps; floor_carries_knowledge_but_not_positions; client06",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 5,
+      "title": "Ресурсная сверка вылазки от убежища",
+      "modules": "cave_fieldwork74.rs; cavern_field_ui74.rs",
+      "implementation": "Снимок только после настоящего отдыха; разница HP/воды/золота/кастов/времени и прямая дистанция. Не лечит, не указывает ещё неизвестное убежище.",
+      "evidence": "carried_rest_count_does_not_invent_refuge_on_new_floor; client12",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 6,
+      "title": "Хроника событий и учёт обменов",
+      "modules": "cave_fieldwork74.rs; cave_loot.rs",
+      "implementation": "Последние16 симуляционных событий с этажом и временем; траты/покупки за всю экспедицию. Нет кадрового спама и повторной выдачи наград.",
+      "evidence": "log_never_allocates_beyond_cap; client11/12",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 7,
+      "title": "Шесть локальных сюжетных записей контуров",
+      "modules": "cave_fieldwork74.rs; cavern_field_ui74.rs",
+      "implementation": "Собственные эпизоды последней смены по шести существующим провинциям; открываются реальным входом под землю и дополняют основную историю, не создают новые биомы.",
+      "evidence": "fieldwork_tick Region once; client09 locked",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 8,
+      "title": "Справочник действительно встреченных противников",
+      "modules": "cave_fieldwork74.rs; cavern_field_ui74.rs",
+      "implementation": "Пять страниц с поведением и подтверждёнными победами; близкое прямое наблюдение либо реальная победа. Не показывает популяцию, HP или позиции скрытых врагов.",
+      "evidence": "observation_requires_near_uncovered_foe; client10 locked",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 9,
+      "title": "Полевой протокол исследования",
+      "modules": "cave_fieldwork74.rs; cave_engineering74.rs; cave.rs",
+      "implementation": "Шесть необязательных задач фиксируются настоящими пробами, контактом тушения, толчком и изменением рун. Переносятся глубже, сбрасываются новым забегом, без материальной награды из воздуха.",
+      "evidence": "tasks set only confirmed production commits; flask/kick/edit tests; client07",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 10,
+      "title": "Прямой выбор карты у верстака",
+      "modules": "cave_engineering74.rs; cavern_field_ui74.rs",
+      "implementation": "Две страницы по8 рун, выбор конкретного слота вместо обязательного прокручивания16вариантов. Повторная проверка доступа, цена маны рядом; прежний Z/X/C сохранён.",
+      "evidence": "explicit_choice_and_undo_do_not_refill_or_shorten_wait; no_op_cannot_add_history; client17/18",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 11,
+      "title": "Ограниченная отмена редактирования",
+      "modules": "cave_engineering74.rs; cave_loot.rs",
+      "implementation": "8 последних операций только над deck. Мана и таймеры не восстанавливаются из снимка. Доступ к верстаку обязателен; смена владельца/этаж чистят историю.",
+      "evidence": "undo_requires_access_and_is_bounded; explicit_choice_and_undo_do_not_refill_or_shorten_wait; client19",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 12,
+      "title": "Временная шкала настоящих попыток каста",
+      "modules": "cavern_forecast74.rs",
+      "implementation": "Первые8 готовых попыток за5с: время, снаряды, мана и следующее ожидание на клоне production-интерпретатора. Холостой цикл не скрывается.",
+      "evidence": "timeline_uses_wait_not_every_frame; client20",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 13,
+      "title": "Диагностика ограничения маной",
+      "modules": "cavern_forecast74.rs",
+      "implementation": "Реальное5секундное использование сравнено с явно условным неограниченным запасом маны. Отличает отсутствие снаряда в колоде от нехватки ресурса. Не обещает попадания/DPS.",
+      "evidence": "diagnostic_cannot_mutate_loadout; client20",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 14,
+      "title": "Осмысленный осмотр оставленного жезла",
+      "modules": "cavern_field_ui74.rs; cavern.rs",
+      "implementation": "Перед обменом обратно видны точная оставшаяся мана, карта/таймеры/статы и прогноз после reset_cycle, рядом текущее снаряжение. Нельзя обменяться удалённо через панель.",
+      "evidence": "exchange_in_reach production guard; reclaim-preservation regression; client25",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 15,
+      "title": "Дозированный слив конечного сосуда",
+      "modules": "cave_flask.rs",
+      "implementation": "Один удерживаемый слив выдаёт до16 настоящих клеток, затем требует отпустить действие. Засор не тратит бюджет; обливание не ограничивается этим обычным режимом. В мире различимы два слоя.",
+      "evidence": "metered_hold_moves_exactly_sixteen_until_release; blocked_dose_does_not_spend_budget; client13/14",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 16,
+      "title": "Резерв воды для себя",
+      "modules": "cave_flask.rs",
+      "implementation": "Опциональный запрет обычным сливом опускать запас воды ниже16. Масло не превращается в воду; прямое обливание вправе использовать резерв. Совместим с дозой и выбором слоя.",
+      "evidence": "reserve_holds_sixteen_but_douse_can_use_it; combined_locks_preserve_mass_enthalpy_and_partial_burst; client13/14",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 17,
+      "title": "Анатомическая анимация пяти семейств врагов",
+      "modules": "cavern_graphics74.rs; cavern_view66.rs",
+      "implementation": "Различные движения крыльев, руки, споровых мешков, ног рывка и пластин стража. От реальных warning/recovery/stagger, поверх сохранённых собственных базовых спрайтов, с прежней пиксельной маской.",
+      "evidence": "unobstructed65_pixels_change_only_inside_documented74_anatomy_and_are_read_only; existing visibility tests",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 18,
+      "title": "Читаемые модификаторы летящего снаряда",
+      "modules": "cavern_graphics74.rs",
+      "implementation": "Уже видимый снаряд несёт различные пиксельные признаки наведения, оставшихся отскоков и пробоя. Нет маркера цели или пролёта подсказки через стену.",
+      "evidence": "existing hidden-object/partial-pixel masks; Flight fields read only",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 19,
+      "title": "Визуальное состояние механизмов и убежищ",
+      "modules": "cavern_graphics74.rs",
+      "implementation": "Три отдельных контакта ворот следуют настоящим печатям; открытые ворота двигаются. Убежище имеет лампу/сиденье и закрытые створки после расхода. Без свечения сквозь стену и без RGB перекраски грунта.",
+      "evidence": "markers_and_fixtures_respect_zero_visibility; existing material70 tests",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 20,
+      "title": "Живой автономный титульный план",
+      "modules": "cavern_graphics74.rs; cavern.rs",
+      "implementation": "Медленные водные блики и туман на собственной иллюстрации, отдельный10Hzкосметический кадр. Не запускает симуляцию и не показывает карту. В фоне/спокойном режиме перестаёт перерисовываться.",
+      "evidence": "title_motion_is_bounded_deterministic_and_separate; client01/02/03",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 21,
+      "title": "Спокойное представление без потери угроз",
+      "modules": "cavern_view66.rs; cavern_expedition73.rs",
+      "implementation": "Пользователь может отключить декоративные вспышки/реакции и движение титула; снаряды, фитили, огонь, подготовка атак и реальные индикаторы остаются. Отдельно включается собственный след. Настройки только в процессе.",
+      "evidence": "quiet predicate excludes Blast/Land and never skips shots/foes; client03",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    },
+    {
+      "id": 22,
+      "title": "Ограниченная оптика воды и поверхности масла",
+      "modules": "cavern_graphics74.rs",
+      "implementation": "Преломляется только уже нарисованный фон внутри Water с повторной проверкой displaced sample. Масляный мениск только на Oil/Air. Актёры рисуются позже; твёрдые пиксели и физика не двигаются.",
+      "evidence": "liquid_optics_never_changes_solids_or_world; render-order review",
+      "classification": "Original Emberfield adaptation, not closed Noita engine parity"
+    }
+  ],
+  "confirmed_baseline_fixes": [
+    {
+      "test": "bug74_fatal_environment_cannot_commit_player_cast",
+      "description": "После смертельного воздействия среды герой успевал сделать каст и потратить ману",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    },
+    {
+      "test": "bug74_edit_mirror_is_immediate",
+      "description": "Таймер активного жезла после редактирования отставал до следующего тика",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    },
+    {
+      "test": "bug74_buried_bench_is_not_accessible",
+      "description": "Точка замурованного верстака считалась доступной из-за пропуска endpoint в старом LOS",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    },
+    {
+      "test": "bug74_douse_does_not_depend_on_aim",
+      "description": "Обливание отклонялось при нулевом направлении прицела, хотя направление ему не нужно",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    },
+    {
+      "test": "bug74_real_side_contact_unlocks_water_note",
+      "description": "Реальный боковой контакт наносил водное покрытие, но не открывал запись о воде",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    },
+    {
+      "test": "bug74_escape_objective_is_not_find_gate",
+      "description": "После достижения выхода HUD продолжал просить найти уже открытые врата",
+      "before": "bugs-before.log (6 FAILED/1already passed)",
+      "after": "release-tests-all.log"
+    }
+  ],
+  "deepened_mechanics": [
+    "Physical contact: kick cone/nearest target/swept push/debris mass+rotation/poise/cooldown",
+    "Finite carried fluids: selective outlet +16-cell hold burst +protected water reserve +real douse",
+    "Wand engineering: explicit physical slot selection +bounded deck-only undo +live resource/timer ownership",
+    "Wand interpretation: actual tick/ready/paid empty timeline +clearly counterfactual funding comparison",
+    "Field research: near-face material sampling +historical notebook +actual observation/protocol progression",
+    "Return planning: actual bounded trace +own marks +refuge resource checkpoint +chronological exchange spending"
+  ],
+  "tests": 1332,
+  "compiled_input_pins": 322,
+  "actual_linux_captures": 28,
+  "worlds_checked_unchanged": 66,
+  "main_routes_escaped": 8,
+  "natural_roundtrips": 5,
+  "natural_attempts": 7,
+  "previous_natural_roundtrips": 5,
+  "prepared_roundtrips": 12,
+  "prepared_attempts": 26,
+  "all_previously_successful_attempts_preserved": true,
+  "wand_decks": 4096,
+  "wand_oracle_states": 1978368,
+  "paired_cpu_summary": [
+    {
+      "scene": "idle71",
+      "baseline73_p50_ms": 0.520153,
+      "candidate74_p50_ms": 0.521225,
+      "candidate74_p95_ms": 0.68578,
+      "delta_ms": 0.001072000000000073
+    },
+    {
+      "scene": "combat71",
+      "baseline73_p50_ms": 0.523984,
+      "candidate74_p50_ms": 0.527911,
+      "candidate74_p95_ms": 0.706176,
+      "delta_ms": 0.003927000000000014
+    },
+    {
+      "scene": "crowd71",
+      "baseline73_p50_ms": 0.613997,
+      "candidate74_p50_ms": 0.609196,
+      "candidate74_p95_ms": 0.818489,
+      "delta_ms": -0.004801000000000055
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline73_p50_ms": 0.652091,
+      "candidate74_p50_ms": 0.645081,
+      "candidate74_p95_ms": 0.824791,
+      "delta_ms": -0.007009999999999961
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline73_p50_ms": 1.000123,
+      "candidate74_p50_ms": 0.998512,
+      "candidate74_p95_ms": 1.197777,
+      "delta_ms": -0.00161100000000014
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline73_p50_ms": 0.558924,
+      "candidate74_p50_ms": 0.551578,
+      "candidate74_p95_ms": 0.765153,
+      "delta_ms": -0.007345999999999964
+    }
+  ],
+  "paired_cpu_not_rendering_or_android_fps": true,
+  "apk_sha256": "0aae8a776e1dc306e4d6196c69c7d2ba215351a4bc08532ca8648949933b83e8",
+  "rejected_changes": [],
+  "physical_android_tested": false,
+  "exact_noita_parity": false,
+  "download_problem_resolved": false,
+  "limits": [
+    "No new biome geometry/worldgen/physics engine; gen13 preserved",
+    "No disk run save/settings persistence/audio backend",
+    "No exact closed Noita parity; coefficients/art/story original",
+    "No physical Android install/update/touch/lifecycle/FPS/thermal/PSS proof",
+    "Field protocol gives knowledge flags, not quests with external rewards",
+    "Markers/trace are own floor memory, not automatic pathfinding",
+    "Probe is historical local measurement, not live remote sensor",
+    "Kick gives bounded instantaneous push, not a continuous body-body solver"
+  ],
+  "evidence_hashes": {
+    "artifacts/v74/release-build-android.log": "293dd594fd1c9352d10f1e28ca640f0931f0d8a4489d72c282b8c861e6e3fd06",
+    "artifacts/v74/release-build-desktop.log": "3477054b741d9b8e6bc8269b8e401583461c3593dbb5ae747c4d688166bc7e18",
+    "artifacts/v74/release-clippy-audit42.log": "733a3ac5cfc7013be183bf2051b8e3ff73cb840eeaeebafbb9d4d02dcd52ceca",
+    "artifacts/v74/release-clippy.log": "04d0ba0ec7e365b22e4c57a310d598a8f4b12683b0f734b78ac69065fea98a28",
+    "artifacts/v74/release-combat-material-audit.log": "5bdb936a3fd2a5b40eaa6b6cc2267b4ce36d7fc982ba98d50dfe673ff2736c60",
+    "artifacts/v74/release-depth-routes.log": "7007dfb1debe34c552481f0ab852e8590afa97338e80b2c57e18432dcb1e4851",
+    "artifacts/v74/release-flask-audit.log": "0365fc3f14874fa4a3de45521b886a62d4e2d55f189814d71cc958443bbf45f2",
+    "artifacts/v74/release-fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/v74/release-generation-audit.log": "ab844fbf36322574c9b592ee48a709b87dbabcdb337e5d544414900514562497",
+    "artifacts/v74/release-light-cpu.log": "e0dacc66eae9d4a994770830d9bfe6003992544f7ca84c6b4d3003ae2db96087",
+    "artifacts/v74/release-light-sequence.log": "bbc5e1434c4eb49bbdc3d4adb5159c99947727d521d68ba5f5fc42a76f77c738",
+    "artifacts/v74/release-natural-exploration.log": "808c4b1684c73ba54980f386b11cae778d451cbd8e81d3629232f600763c6602",
+    "artifacts/v74/release-reach-routes.log": "9155a307bc86c8f4afdd7f95aee6759c1872f8149bd3d8278f5972aabc4faf7d",
+    "artifacts/v74/release-routes-safe.log": "f2f9ae9d6318c41247da7e072f851573bd421578722749cc2336620e25ab368d",
+    "artifacts/v74/release-routes.log": "7e5c26029a217354a8b1179aa892cef26f897dbb99fc5117f4f692e6111ce66b",
+    "artifacts/v74/release-seam-roundtrips.log": "6d7fad2f5e66d12061d8775dea406f4e17ed192da19a4a686c7b50506c6e5ad4",
+    "artifacts/v74/release-tests-all.log": "38416b7732ae8f31ec1d298032078d3a8ba70914a3e717cb91b236badea08b66",
+    "artifacts/v74/release-wand-audit.log": "c87ec113a05afaf4920beebd49dd40cc001d275f05c418ab89072a1f09c2a6cc"
+  }
+}

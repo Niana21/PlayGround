@@ -1,0 +1,58 @@
+   Compiling emberfield v0.75.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 18.85s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-6496eb88b5f47bd7)
+
+running 8 tests
+
+thread 'cavern::style76_tests::fixtures_restore_caller_terrain_mask' panicked at crates/game/src/cavern_style76_tests.rs:9:191:
+assertion failed: p.terrain_clip.is_some_and(|(_, x, y)| x == 11 && y == 13)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cavern::style76_tests::fixtures_restore_caller_terrain_mask ... FAILED
+
+thread 'cavern::style76_tests::bubble_rim_does_not_escape_its_liquid' panicked at crates/game/src/cavern_style76_tests.rs:17:354:
+bubble escaped medium at40/39
+test cavern::style76_tests::bubble_rim_does_not_escape_its_liquid ... FAILED
+
+thread 'cavern::style76_tests::own_trace_restores_caller_terrain_mask' panicked at crates/game/src/cavern_style76_tests.rs:11:190:
+assertion failed: p.terrain_clip.is_some_and(|(_, x, y)| x == 11 && y == 13)
+test cavern::style76_tests::own_trace_restores_caller_terrain_mask ... FAILED
+
+thread 'cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero' panicked at crates/game/src/cavern_style76_tests.rs:7:158:
+assertion `left == right` failed
+  left: 200
+ right: 110
+test cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero ... FAILED
+
+thread 'cavern::style76_tests::object_layer_restores_caller_terrain_mask' panicked at crates/game/src/cavern_style76_tests.rs:13:188:
+assertion failed: p.terrain_clip.is_some_and(|(_, x, y)| x == 11 && y == 13)
+test cavern::style76_tests::object_layer_restores_caller_terrain_mask ... FAILED
+
+thread 'cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots' panicked at crates/game/src/cavern_style76_tests.rs:19:390:
+visible shot lost bounded emissive slot to offscreen sources
+test cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots ... FAILED
+
+thread 'cavern::style76_tests::zero_length_line_blends_once_not_twice' panicked at crates/game/src/cavern_style76_tests.rs:5:279:
+assertion `left == right` failed
+  left: [155, 155, 155, 255]
+ right: [110, 110, 110, 255]
+test cavern::style76_tests::zero_length_line_blends_once_not_twice ... FAILED
+
+thread 'cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility' panicked at crates/game/src/cavern_style76_tests.rs:15:351:
+refraction leaked across zero-alpha destination
+test cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility ... FAILED
+
+failures:
+
+failures:
+    cavern::style76_tests::bubble_rim_does_not_escape_its_liquid
+    cavern::style76_tests::fixtures_restore_caller_terrain_mask
+    cavern::style76_tests::object_layer_restores_caller_terrain_mask
+    cavern::style76_tests::own_trace_restores_caller_terrain_mask
+    cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero
+    cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots
+    cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility
+    cavern::style76_tests::zero_length_line_blends_once_not_twice
+
+test result: FAILED. 0 passed; 8 failed; 0 ignored; 0 measured; 243 filtered out; finished in 1.03s
+
+error: test failed, to rerun pass `-p emberfield --lib`

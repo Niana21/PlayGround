@@ -1,0 +1,135 @@
+{
+  "version": "0.75.0",
+  "features": [
+    {
+      "id": "competent-host",
+      "title": "Каменный массив вместо пересечения коротких случайных полей пород",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "competent_host_is_the_majority_in_each_province"
+    },
+    {
+      "id": "finite-powder",
+      "title": "Подвижный песок только в конечных осыпях/сценах, не во всём host",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "intact_host_rock_does_not_contain_mobile_sand_everywhere"
+    },
+    {
+      "id": "floor-weathering",
+      "title": "Настоящий ограниченный почвенный покров на верхних опорных гранях",
+      "code": "crates/sim/src/cave_geology.rs",
+      "related_test": "floor_cover_does_not_paint_air_roofs_or_real_liquids"
+    },
+    {
+      "id": "province-roofs",
+      "title": "Контекстная геометрия кровли вместо одинаковых сталактитов повсюду",
+      "code": "crates/sim/src/cave_nature.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "rock-ramp",
+      "title": "Различимые спокойные палитры камня/почвы/песка без глубинной радуги грунта",
+      "code": "crates/game/src/cavern.rs",
+      "related_test": "clay_or_humus_does_not_paint_competent_rock_like_soil"
+    },
+    {
+      "id": "material-textures",
+      "title": "Новая тихая слоистая/трещиноватая фактура камня и комковатая почва вместо конфетти",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "geological-contact",
+      "title": "Один связный контакт семейств текстуры вместо случайной смеси2×2",
+      "code": "crates/game/src/cavern_regions56.rs",
+      "related_test": "region_contact_is_one_boundary_not_a_salt_and_pepper_zone"
+    },
+    {
+      "id": "deposit-honesty",
+      "title": "Clay/Humus меняют только Soil и больше не выдают Rock за землю",
+      "code": "crates/game/src/cavern_look57.rs",
+      "related_test": "clay_or_humus_does_not_paint_competent_rock_like_soil"
+    },
+    {
+      "id": "mountain-profile",
+      "title": "Уступчатая физическая гора вместо одной прямой диагонали",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "mountain_profile_is_not_one_straight_diagonal_cut"
+    },
+    {
+      "id": "shared-sky",
+      "title": "Небо и коллизия используют единый профиль/домен поверхности",
+      "code": "crates/game/src/cavern_surface54.rs",
+      "related_test": "sky_uses_the_same_ridge_as_physical_generation"
+    },
+    {
+      "id": "mineable-massif",
+      "title": "Разрушаемая Rock-внутренность горы с тонкой жёсткой внешней оболочкой",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab"
+    },
+    {
+      "id": "forest-subsoil",
+      "title": "Конечная почва переменной мощности над настоящим подслоем Rock",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "forest_topsoil_has_real_rock_subsoil_not_a_bedrock_slab"
+    },
+    {
+      "id": "vaulted-mouth",
+      "title": "Объёмный сводчатый вход с сохранённым actor-tube спуска",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "structural-entrance",
+      "title": "Физическая деревянная перемычка в своде и боковая стойка вне прохода",
+      "code": "crates/sim/src/cave_surface.rs",
+      "related_test": "landscape_keeps_existing_actor_route_and_finite_physics_contracts"
+    },
+    {
+      "id": "roof-aware-growth",
+      "title": "Наружная растительность не размещается под непрозрачной кровлей как освещённая",
+      "code": "crates/sim/src/cave_habitat.rs",
+      "related_test": "underground_shallow_soil_does_not_grow_sunlit_forms_through_a_roof"
+    },
+    {
+      "id": "flora-draw-clip",
+      "title": "Гнущиеся растения/колонии/останки не закрашивают твёрдую породу",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "flora_layer_cannot_overpaint_solids_or_change_the_world"
+    },
+    {
+      "id": "regional-depth",
+      "title": "Разные крупные тёмные задние планы провинций без скрытых объектов/коллизии",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "surface-texture-continuity",
+      "title": "Устранён оставшийся гравийный путь текстуры выше GRID_TOP",
+      "code": "crates/game/src/cavern_pixel.rs",
+      "related_test": "material_families_have_quiet_bodies_without_one_pixel_confetti"
+    },
+    {
+      "id": "landscape-title",
+      "title": "Собственная титульная гора согласована с новой формой; сухая дымка вместо воды",
+      "code": "crates/game/src/cavern_landscape75.rs",
+      "related_test": "sky_uses_the_same_ridge_as_physical_generation"
+    },
+    {
+      "id": "interbed-shortcuts",
+      "title": "Естественные Soil-прослойки больше не уничтожают кандидаты исследовательских перемычек; ресурсы/порошки защищены",
+      "code": "crates/sim/src/cave_seams64.rs",
+      "related_test": "candidate_rejects_liquids_resources_and_unclosed_middle"
+    }
+  ],
+  "counting_policy": "20 code-level user-visible changes; province variants counted together. Tests, reports, audit pilot, version bump, source checks and build scripts not counted. Related tests are partial contracts, not proof of every artistic property.",
+  "limits": [
+    "Собственная адаптация, не закрытый движок Noita и не импорт оригинальных ассетов",
+    "Gen14 меняет terrain-fingerprints; граф96узлов и цели сохранены",
+    "Неподвижная Soil и локальное обрушение не повторяют вязкость/прилипание Noita",
+    "Гора ограниченного мира без открытой вершины/тележки/бесконечного overworld",
+    "Нет новой полной системы анимаций/спрайтов/событий; сохранённые механики не посчитаны новыми",
+    "CPU Linux не FPS телефона; физическая Android-проверка не выполнялась",
+    "Сбой скачивания предыдущих версий не считается устранённым без подтверждения пользователя"
+  ]
+}

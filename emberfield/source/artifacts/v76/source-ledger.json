@@ -1,0 +1,1735 @@
+{
+  "checked_date": "2026-12-07",
+  "snapshot": "ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00",
+  "head_recheck": {
+    "returncode": 0,
+    "stdout": "ref: refs/heads/main\tHEAD\nce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00\tHEAD\n"
+  },
+  "files": [
+    {
+      "path": "data/enemies_gfx/miner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/miner.xml",
+      "sha256": "bc497a112ab92f6d9b09810a15e453c69ac1997f1b1b292386bbc42dd94cc688",
+      "bytes": 7451,
+      "root": "Sprite",
+      "attributes": {
+        "filename": "data/enemies_gfx/miner.png",
+        "hotspots_filename": "data/enemies_gfx/miner_hotspots.png",
+        "offset_x": "7",
+        "offset_y": "12",
+        "default_animation": "stand"
+      },
+      "animation": [
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.2",
+          "frame_width": "18",
+          "frames_per_row": "6",
+          "name": "stand",
+          "pos_x": "0",
+          "pos_y": "1",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "7",
+          "frame_height": "16",
+          "frame_wait": "0.05",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "attack",
+          "pos_x": "0",
+          "pos_y": "17",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "7",
+          "frame_height": "16",
+          "frame_wait": "0.12",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "attack_ranged",
+          "pos_x": "0",
+          "pos_y": "17",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.15",
+          "frame_width": "18",
+          "frames_per_row": "6",
+          "name": "walk",
+          "pos_x": "0",
+          "pos_y": "33",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.15",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "name": "run",
+          "pos_x": "0",
+          "pos_y": "33",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "16",
+          "frame_wait": "0.09",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "jump_up",
+          "pos_x": "0",
+          "pos_y": "49",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "1",
+          "frame_height": "16",
+          "frame_wait": "0.055",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "name": "knockback",
+          "pos_x": "0",
+          "pos_y": "65",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "1",
+          "frame_height": "16",
+          "frame_wait": "0.01",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "lower_head",
+          "pos_x": "0",
+          "pos_y": "81",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.068",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "eat",
+          "pos_x": "0",
+          "pos_y": "81",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "1",
+          "frame_height": "16",
+          "frame_wait": "0.01",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "raise_head",
+          "pos_x": "0",
+          "pos_y": "81",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "2",
+          "frame_height": "16",
+          "frame_wait": "0.09",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "alert",
+          "pos_x": "0",
+          "pos_y": "97",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.1",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "name": "burn",
+          "pos_x": "0",
+          "pos_y": "113",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "16",
+          "frame_wait": "0.09",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "jump_fall",
+          "pos_x": "0",
+          "pos_y": "129",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "2",
+          "frame_height": "16",
+          "frame_wait": "0.08",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "land",
+          "pos_x": "0",
+          "pos_y": "145",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.085",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "name": "swim_idle",
+          "pos_x": "0",
+          "pos_y": "161",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "16",
+          "frame_wait": "0.08",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "name": "swim_move",
+          "pos_x": "0",
+          "pos_y": "161",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "2",
+          "frame_height": "16",
+          "frame_wait": "0.08",
+          "frame_width": "18",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "jump_prepare",
+          "pos_x": "0",
+          "pos_y": "177",
+          "shrink_by_one_pixel": "1"
+        }
+      ],
+      "events": [
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "attack_melee",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "voc_attack",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "throw",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "5",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "5",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "jump",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "attack_stomp",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "voc_stomp",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "5",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "paddle",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "5",
+          "max_distance": "500",
+          "name": "paddle",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "paddle",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "5",
+          "max_distance": "500",
+          "name": "paddle",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "voc_jump",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "jump_start",
+          "on_finished": "0",
+          "probability": "1"
+        }
+      ],
+      "status": "fetched"
+    },
+    {
+      "path": "data/enemies_gfx/shotgunner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/shotgunner.xml",
+      "sha256": "23e3b06b1f05e01810fb9aec0c8c95d1de7b09d2268edb0e672dbf87a7d0dc04",
+      "bytes": 4889,
+      "root": "Sprite",
+      "attributes": {
+        "filename": "data/enemies_gfx/shotgunner.png",
+        "hotspots_filename": "data/enemies_gfx/shotgunner_hotspots.png",
+        "offset_x": "8",
+        "offset_y": "7.5",
+        "default_animation": "stand"
+      },
+      "animation": [
+        {
+          "name": "stand",
+          "pos_x": "0",
+          "pos_y": "0",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.16",
+          "frames_per_row": "6",
+          "loop": "1"
+        },
+        {
+          "name": "walk",
+          "pos_x": "0",
+          "pos_y": "17",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.11",
+          "frames_per_row": "6",
+          "loop": "1"
+        },
+        {
+          "name": "run",
+          "pos_x": "0",
+          "pos_y": "17",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.11",
+          "frames_per_row": "8",
+          "loop": "1"
+        },
+        {
+          "name": "burn",
+          "pos_x": "0",
+          "pos_y": "102",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.08",
+          "frames_per_row": "8",
+          "loop": "1"
+        },
+        {
+          "name": "attack",
+          "pos_x": "0",
+          "pos_y": "68",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.07",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "attack_ranged",
+          "pos_x": "0",
+          "pos_y": "85",
+          "frame_count": "7",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.15",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "jump_up",
+          "pos_x": "0",
+          "pos_y": "34",
+          "frame_count": "3",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.09",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "jump_fall",
+          "pos_x": "0",
+          "pos_y": "51",
+          "frame_count": "3",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.09",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "land",
+          "pos_x": "34",
+          "pos_y": "51",
+          "frame_count": "1",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.03",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "lower_head",
+          "pos_x": "0",
+          "pos_y": "68",
+          "frame_count": "1",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.01",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "eat",
+          "pos_x": "0",
+          "pos_y": "68",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.07",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "raise_head",
+          "pos_x": "0",
+          "pos_y": "68",
+          "frame_count": "1",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.01",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "swim_idle",
+          "pos_x": "0",
+          "pos_y": "119",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.12",
+          "frames_per_row": "8",
+          "loop": "1"
+        },
+        {
+          "name": "swim_move",
+          "pos_x": "0",
+          "pos_y": "119",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.09",
+          "frames_per_row": "8",
+          "loop": "1"
+        },
+        {
+          "name": "jump_prepare",
+          "pos_x": "0",
+          "pos_y": "136",
+          "frame_count": "3",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.07",
+          "frames_per_row": "8",
+          "loop": "0"
+        },
+        {
+          "name": "alert",
+          "pos_x": "0",
+          "pos_y": "153",
+          "frame_count": "6",
+          "frame_width": "17",
+          "frame_height": "17",
+          "frame_wait": "0.09",
+          "frames_per_row": "8",
+          "loop": "0"
+        }
+      ],
+      "events": [
+        {
+          "frame": "2",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "5",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "2",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "5",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "2",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "5",
+          "name": "step",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "3",
+          "name": "attack_melee",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "4",
+          "name": "voc_attack",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "0",
+          "name": "shotgun_cock",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "4",
+          "name": "shoot_bullet",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "0",
+          "name": "throw"
+        },
+        {
+          "frame": "0",
+          "name": "jump",
+          "probability": "1",
+          "check_physics_material": "1"
+        },
+        {
+          "frame": "0",
+          "name": "voc_jump"
+        },
+        {
+          "frame": "3",
+          "name": "attack_melee",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "0",
+          "name": "voc_stomp",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "2",
+          "name": "paddle",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "5",
+          "name": "paddle",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "2",
+          "name": "paddle",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "5",
+          "name": "paddle",
+          "probability": "1",
+          "check_physics_material": "0"
+        },
+        {
+          "frame": "3",
+          "name": "jump_start"
+        }
+      ],
+      "status": "fetched"
+    },
+    {
+      "path": "data/enemies_gfx/player.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/player.xml",
+      "sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+      "bytes": 18453,
+      "root": "Sprite",
+      "attributes": {
+        "filename": "data/enemies_gfx/player.png",
+        "hotspots_filename": "data/enemies_gfx/player_hotspots.png",
+        "offset_x": "6",
+        "offset_y": "14",
+        "default_animation": "stand"
+      },
+      "animation": [
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.2",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "stand",
+          "pos_x": "0",
+          "pos_y": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.105",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "walk",
+          "pos_x": "0",
+          "pos_y": "21"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.105",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "run",
+          "pos_x": "0",
+          "pos_y": "21"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.095",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "burn",
+          "pos_x": "0",
+          "pos_y": "21"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.082",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "jump_up",
+          "pos_x": "0",
+          "pos_y": "41"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.082",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "jump_fall",
+          "pos_x": "0",
+          "pos_y": "61"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.075",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "land",
+          "pos_x": "0",
+          "pos_y": "81"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "fly_idle",
+          "pos_x": "0",
+          "pos_y": "101"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "20",
+          "frame_wait": "0.12",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "name": "fly_move",
+          "pos_x": "0",
+          "pos_y": "121",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "20",
+          "frame_wait": "0.06",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "name": "knockback",
+          "pos_x": "0",
+          "pos_y": "141",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "20",
+          "frame_wait": "0.08",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "name": "swim_idle",
+          "pos_x": "0",
+          "pos_y": "161",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "name": "swim_move",
+          "pos_x": "0",
+          "pos_y": "181",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "attack",
+          "pos_x": "0",
+          "pos_y": "201",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "kick",
+          "pos_x": "0",
+          "pos_y": "201",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "kick_alt",
+          "pos_x": "0",
+          "pos_y": "221",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.05",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "lower_head",
+          "pos_x": "0",
+          "pos_y": "241"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.05",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "raise_head",
+          "pos_x": "0",
+          "pos_y": "261"
+        },
+        {
+          "frame_count": "11",
+          "frame_height": "19",
+          "frame_wait": "0.07",
+          "frame_width": "12",
+          "frames_per_row": "11",
+          "name": "eat",
+          "pos_x": "0",
+          "pos_y": "281"
+        },
+        {
+          "frame_count": "1",
+          "frame_height": "19",
+          "frame_wait": "0.14",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "crouch",
+          "pos_x": "0",
+          "pos_y": "281"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.105",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "walk_backwards",
+          "pos_x": "0",
+          "pos_y": "301"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "19",
+          "frame_wait": "0.07",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "move_item_stash",
+          "pos_x": "0",
+          "pos_y": "321"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "move_item",
+          "pos_x": "0",
+          "pos_y": "341"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "throw_old",
+          "pos_x": "0",
+          "pos_y": "361"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.2",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "stand_crouched",
+          "pos_x": "0",
+          "pos_y": "381"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.095",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "walk_crouched",
+          "pos_x": "0",
+          "pos_y": "401"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.095",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "run_crouched",
+          "pos_x": "0",
+          "pos_y": "401"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.095",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "walk_backwards_crouched",
+          "pos_x": "0",
+          "pos_y": "421"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "kick_crouched",
+          "pos_x": "0",
+          "pos_y": "441",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "20",
+          "frame_wait": "0.11",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "kick_alt_crouched",
+          "pos_x": "0",
+          "pos_y": "461",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "throw_crouched",
+          "pos_x": "0",
+          "pos_y": "481"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "19",
+          "frame_wait": "0.11",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "rise",
+          "pos_x": "0",
+          "pos_y": "501"
+        },
+        {
+          "frame_count": "5",
+          "frame_height": "19",
+          "frame_wait": "0.07",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "throw",
+          "pos_x": "0",
+          "pos_y": "521"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "slide",
+          "pos_x": "0",
+          "pos_y": "541"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.06",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "slide_end",
+          "pos_x": "0",
+          "pos_y": "561"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "slide_crouched",
+          "pos_x": "0",
+          "pos_y": "581"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.06",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "slide_end_crouched",
+          "pos_x": "0",
+          "pos_y": "601"
+        },
+        {
+          "frame_count": "2",
+          "frame_height": "19",
+          "frame_wait": "0.05",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "slide_start",
+          "pos_x": "0",
+          "pos_y": "621"
+        },
+        {
+          "frame_count": "2",
+          "frame_height": "19",
+          "frame_wait": "0.05",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "slide_start_crouched",
+          "pos_x": "0",
+          "pos_y": "641"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "hurt",
+          "pos_x": "0",
+          "pos_y": "661"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "hurt_swim",
+          "pos_x": "0",
+          "pos_y": "681"
+        },
+        {
+          "frame_count": "3",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "hurt_fly",
+          "pos_x": "0",
+          "pos_y": "681"
+        },
+        {
+          "frame_count": "9",
+          "frame_height": "19",
+          "frame_wait": "0.1",
+          "frame_width": "12",
+          "frames_per_row": "9",
+          "loop": "0",
+          "name": "grab_item",
+          "pos_x": "0",
+          "pos_y": "701"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.24",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "idle_hold",
+          "pos_x": "0",
+          "pos_y": "721"
+        },
+        {
+          "frame_count": "10",
+          "frame_height": "20",
+          "frame_wait": "0.07",
+          "frame_width": "13",
+          "frames_per_row": "10",
+          "loop": "0",
+          "name": "throw_item",
+          "pos_x": "0",
+          "pos_y": "741",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "push_start",
+          "pos_x": "0",
+          "pos_y": "761"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.12",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "name": "push",
+          "pos_x": "0",
+          "pos_y": "781"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.09",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "cough",
+          "pos_x": "0",
+          "pos_y": "801"
+        },
+        {
+          "frame_count": "21",
+          "frame_wait": "0.15",
+          "frame_width": "20",
+          "frame_height": "22",
+          "frames_per_row": "21",
+          "loop": "0",
+          "name": "intro_stand_up",
+          "pos_x": "0",
+          "pos_y": "840",
+          "has_offset": "1",
+          "offset_x": "10",
+          "offset_y": "14",
+          "next_animation": "stand"
+        },
+        {
+          "frame_count": "6",
+          "frame_wait": "0.15",
+          "frame_width": "20",
+          "frame_height": "22",
+          "frames_per_row": "8",
+          "loop": "1",
+          "name": "intro_sleep",
+          "pos_x": "0",
+          "pos_y": "862",
+          "has_offset": "1",
+          "offset_x": "10",
+          "offset_y": "14"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "19",
+          "frame_wait": "0.08",
+          "frame_width": "12",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "throw_small",
+          "pos_x": "0",
+          "pos_y": "821"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.06",
+          "frame_width": "15",
+          "frames_per_row": "12",
+          "loop": "0",
+          "name": "telekinesis_grab_start",
+          "pos_x": "0",
+          "pos_y": "884"
+        },
+        {
+          "frame_count": "6",
+          "frame_height": "19",
+          "frame_wait": "0.06",
+          "frame_width": "15",
+          "frames_per_row": "12",
+          "loop": "0",
+          "name": "telekinesis_grab_start_crouched",
+          "pos_x": "0",
+          "pos_y": "903"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "20",
+          "frame_wait": "0.06",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "telekinesis_throw",
+          "pos_x": "26",
+          "pos_y": "201",
+          "shrink_by_one_pixel": "1"
+        },
+        {
+          "frame_count": "4",
+          "frame_height": "20",
+          "frame_wait": "0.06",
+          "frame_width": "13",
+          "frames_per_row": "8",
+          "loop": "0",
+          "name": "telekinesis_throw_crouched",
+          "pos_x": "26",
+          "pos_y": "441",
+          "shrink_by_one_pixel": "1"
+        }
+      ],
+      "events": [
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "jump",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "land_NOEVENT",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "swim",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "1",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "throw_release",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "sprite_visible",
+          "on_finished": "1",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "throw",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "step",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "throw_release",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "sprite_visible",
+          "on_finished": "1",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "throw",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "throw_release",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "4",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "sprite_visible",
+          "on_finished": "1",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "throw",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "swim",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "1",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "throw_release",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "sprite_invisible",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "0",
+          "max_distance": "500",
+          "name": "sprite_visible",
+          "on_finished": "1",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "2",
+          "max_distance": "500",
+          "name": "throw",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "1",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        },
+        {
+          "check_physics_material": "0",
+          "frame": "3",
+          "max_distance": "500",
+          "name": "kick",
+          "on_finished": "0",
+          "probability": "1"
+        }
+      ],
+      "status": "fetched"
+    },
+    {
+      "path": "data/entities/projectiles/deck/light_bullet.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/projectiles/deck/light_bullet.xml",
+      "sha256": "23f0ae07e8dfb9ae28149f697a95f288395d3439ae6899fd29c663374ec73a1e",
+      "bytes": 4597,
+      "root": "Entity",
+      "attributes": {
+        "name": "$projectile_default",
+        "tags": "projectile_player"
+      },
+      "animation": [],
+      "events": [],
+      "status": "fetched"
+    },
+    {
+      "path": "data/entities/projectiles/deck/bullet.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/projectiles/deck/bullet.xml",
+      "sha256": "efcaadba427bd55a931cb0fc093b9feea0ecfd0ce92551737f992b0412a12e25",
+      "bytes": 3170,
+      "root": "Entity",
+      "attributes": {
+        "name": "$projectile_default",
+        "tags": "projectile_player"
+      },
+      "animation": [],
+      "events": [],
+      "status": "fetched"
+    },
+    {
+      "path": "data/entities/projectiles/deck/grenade.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/projectiles/deck/grenade.xml",
+      "sha256": "7f1fbf36bc7db385ab48a84dabee3d7e57ac3afee565773c63736a19752703c8",
+      "bytes": 4914,
+      "root": "Entity",
+      "attributes": {
+        "name": "$projectile_default",
+        "tags": "projectile_player"
+      },
+      "animation": [],
+      "events": [],
+      "status": "fetched"
+    },
+    {
+      "path": "data/particles/explosion_032.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/particles/explosion_032.xml",
+      "sha256": "757112a4fb434c562d372cb7b2080be00f440e743c2791b0c5dd19d8ea2bdf79",
+      "bytes": 314,
+      "root": "Sprite",
+      "attributes": {
+        "filename": "data/particles/explosion_032.png",
+        "offset_x": "16",
+        "offset_y": "16",
+        "default_animation": "explosion"
+      },
+      "animation": [
+        {
+          "name": "explosion",
+          "pos_x": "0",
+          "pos_y": "0",
+          "frame_count": "9",
+          "frame_width": "32",
+          "frame_height": "32",
+          "frame_wait": "0.021",
+          "frames_per_row": "9",
+          "loop": "0"
+        }
+      ],
+      "events": [],
+      "status": "fetched"
+    },
+    {
+      "path": "data/entities/props/physics_barrel_oil.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/props/physics_barrel_oil.xml",
+      "sha256": "c1aff3aa197904945fd1d16c9a752a05655bbeaae492ca505243ba3b1acf6d3f",
+      "bytes": 3132,
+      "root": "Entity",
+      "attributes": {
+        "tags": "mortal"
+      },
+      "animation": [],
+      "events": [],
+      "status": "fetched"
+    }
+  ],
+  "scope": "XML declarations/frames/events/hotspots, not native renderer/solver or latest game build; original assets not imported"
+}

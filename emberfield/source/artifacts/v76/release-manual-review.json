@@ -1,0 +1,536 @@
+{
+  "version": "0.76.0",
+  "method": "Visual review of both contact sheets covering41 captured frames; full-resolution title and mycelium plus diagnostic actual-renderer atlas inspected. UI target/layout assertions are separate automated evidence, not a physical touch test.",
+  "manifest_hashes": {
+    "reports/v0.76-release/client-checks.json": "48b4f6b8590fae901606935fb796299ccfd271037f3a55ed13c8501f7c33d0df",
+    "reports/v0.76-landscape/surface-checks.json": "57249d1b6c863014e790e31b8c8969f00929e042ec26f304e04938fd30e0a55c",
+    "reports/v0.76-landscape/province-checks.json": "235f0041b8373f380277d74df969fe80177d237401c8ad003892fa86fbadce7c"
+  },
+  "frames": [
+    {
+      "file": "reports/v0.76-release/01-title-desktop.png",
+      "sha256": "a49fd6df4c3dadb69243b642b25acc51fad83e7ec9615970ef7abab05073d46d",
+      "size": [
+        1280,
+        720
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/02-title-small.png",
+      "sha256": "947b209fbb021f2f04461083c4fb50c4d3fe700decc23579e0e25aa622e33db2",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/03-settings-small.png",
+      "sha256": "b51bff67d5498bb0b24d64e9afd01bfcb7ca6c81e92d203c307d71433ca29d1b",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/04-natural-entry.png",
+      "sha256": "bde166368375f3ced084508ebaa9eb4151565e0698824a3c8655cc1f222cbd81",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/05-field-hub-small.png",
+      "sha256": "b7806a531d10c52df0f69a28b6401c24bba8aa8f89b7bab55365d2bfbfc2fa3b",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/06-own-trace-and-marks.png",
+      "sha256": "de5dd22d585a20566a0e487acf1aa102f4193c52c3b532efa10524afca8ecfa2",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/07-field-tasks.png",
+      "sha256": "952a786b80018dad473807f83459389eea5ebdb22361e342adc23dd0f7f40163",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/08-unknown-sample.png",
+      "sha256": "c0c25a5964aa4e09695370706758e5e797f7fa9b5c2748c61de18560708e265c",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/09-locked-region-story.png",
+      "sha256": "6bf9b5d8e4be074090e5fcbfc56c8a491d3a59a1e2fbe29636e54315c5ee50a9",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/10-locked-bestiary.png",
+      "sha256": "38c8abb5d2d6596123f0a10cc60c7d9a5fc1e996fee642e3d912f3fa89f81c04",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/11-real-chronology.png",
+      "sha256": "ca951a0c535942aeeb4675401c651603cd981c196bc1b2045845d40e5d4b6a81",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/12-expedition-logistics.png",
+      "sha256": "9dafefe4613076e41e52b8fb6af8649f6059ef580aad8f82900605a6df3e096f",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/13-reserve-and-metered-small.png",
+      "sha256": "138a413a5a1a4609baac2081b417335e26ebe43bc432d73fe1f0b748290773e3",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/14-reserve-settings.png",
+      "sha256": "464d2af0a0ccdfb31855c7acf7294058208bf9507d03bad4ee618b634efde7d3",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/15a-local-kick-attempt.png",
+      "sha256": "886dd4af9e0738173b60fe990b1db04339bc2f6fd7d852691a6fec7fd3ebc818",
+      "size": [
+        768,
+        432
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/15-return-menu.png",
+      "sha256": "bd71924ba6363de1a78e0b473d52a33531e80c51732c068dd9aac697e89549bb",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": false,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/16-workshop-small.png",
+      "sha256": "1b4d39306a90d0cb0fd89610d827596f830764b721f4742d9bf07b33ebd404e0",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/17-rune-palette-small.png",
+      "sha256": "f8f93bcc607a0f8b10124850e2ce019544ba36f062de5cafd60e5ca8c36dfe40",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/18-rune-palette-modifiers.png",
+      "sha256": "37f9f744173baba2cdac6dd36cf95778cc74d1315511c8de6f1daedcf0070d5c",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/19-edited-and-undo.png",
+      "sha256": "2205f484f2d34bdd4bdac6399f6c847fea3c1ee0f220026c70eaaff88024c6e4",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/20-cast-timeline-and-mana.png",
+      "sha256": "7f66874a3061af8e5bc8a619bca156066eee4405fe2841d27ed39a7d17af3772",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/21-prepared-real-water-probe.png",
+      "sha256": "4a6ca4e3d67eaff4fb65e48137492345ff218d4c260c6928aeb1a00365655b1b",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/26-contact-region-story.png",
+      "sha256": "874c7ab1bca1a4bd04d73b0df5e78a89452231cfd1c923fe75a997e80b5a7772",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/27-confirmed-water-protocol.png",
+      "sha256": "68c8fb48bb89d7a8c18301411d72b866c95ad1c6a388bf4db67b184f679d1e04",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/22-real-reservoir.png",
+      "sha256": "44fc37f351d075cf1f0388edffb246485cd4e94bb60d10c78a894aae36ca9c55",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/23-trade-small.png",
+      "sha256": "be4a7463533ba7e4f9e4f1af74ef33fc095bb18504a1d9905ea2ecc2b5c384d4",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/24-reclaim-small.png",
+      "sha256": "b8aaef196f4d0441b616be483bf4a05ac5f3eac493784759b06ba27e2e96ef40",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-release/25-exchange-detail-small.png",
+      "sha256": "8746937af08f22e4d86fe0aa8a1109fe2f94cf710cee5c3946701de6d43470fa",
+      "size": [
+        640,
+        360
+      ],
+      "prepared": true,
+      "source": "Actual Linux client / keyboard and mouse / software Vulkan. Not physical Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/surface-start.png",
+      "sha256": "e0b71ec29b08f80c33c980602bf88e9c0e1f1bb855a3179ff3201d8fb582add1",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          299.0,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 33
+      }
+    },
+    {
+      "file": "reports/v0.76-landscape/surface-chart-compact.png",
+      "sha256": "624cb90cae339eb6084f7df3edd2744df2aebdab77290036d9a78da0ebc4b839",
+      "size": [
+        768,
+        432
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          299.0,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 39
+      }
+    },
+    {
+      "file": "reports/v0.76-landscape/surface-entrance.png",
+      "sha256": "145ed8be6f292824fd976de64b519ddc5f6b49bd533c5d202b0bc2b5c68a3893",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          523.4003295898438,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 174
+      }
+    },
+    {
+      "file": "reports/v0.76-landscape/surface-descent.png",
+      "sha256": "bbbe4eeb0729f05d0f437f000fefff41538b2656438141065a1bf13acf09fe89",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": false,
+        "hero": [
+          581.9581909179688,
+          284.7109375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 234
+      }
+    },
+    {
+      "file": "reports/v0.76-landscape/surface-ridge-flight.png",
+      "sha256": "9be6b402fe0882e136a5ea1367b21cf7549365ef37d843d524f9bebdf9e9a345",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 0.0,
+        "grounded": false,
+        "hero": [
+          531.712158203125,
+          80.22419738769531
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 165
+      }
+    },
+    {
+      "file": "reports/v0.76-landscape/province-timber.png",
+      "sha256": "036489e1211adca16cb7fe17b80a1fe3078bd516ef0fdcd3e7d7cf5655ca1fc0",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 13,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 13. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-shale.png",
+      "sha256": "1d2ade397dbc04e42791f98dfe48139dc252676b77902b4ba9f68ed51ce3da50",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 11,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 11. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-karst.png",
+      "sha256": "167e148f6931b15ce91999287d1135d5287c2f4e6de3a11296d016e7831d672d",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 54,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 54. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-mycelium.png",
+      "sha256": "b64b71a6912b76673d475d750563b2532012a4b37ce289f698601d85fdada063",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 40,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 40. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-mycelium-alive.png",
+      "sha256": "d8cf8576847a170f1278b099c459838a4ae3ef5ccf529499553c33ade3c3636c",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 40,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 40. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-basalt.png",
+      "sha256": "73e17c14c5f5dac2c912d7975a729e8e13ee1b0f1da3ffd38c7824560305a468",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 76,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 76. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-oil.png",
+      "sha256": "6f7e4a4aef09f02a9fbbe1aaea6ea2f5f7c72f6ac8e23118ec4e63914164fbb7",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 72,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 72. Terrain/materials/props not edited; NOT natural progression/Android."
+    },
+    {
+      "file": "reports/v0.76-landscape/province-boundary.png",
+      "sha256": "42adda155fca52d069825c9e128213e3607a632d4e37e884266b6ab987b3bf00",
+      "size": [
+        1536,
+        864
+      ],
+      "seed": 41,
+      "prepared_room": 52,
+      "source": "Actual generated-world Linux renderer seed41; prepared camera 52. Terrain/materials/props not edited; NOT natural progression/Android."
+    }
+  ],
+  "observations": [
+    "Title foreground/massif no longer crossed by moving haze line. Text and checked modal panels contained at small sizes.",
+    "Hero, chest, enemy silhouettes remain readable; inner contour does not inflate collision geometry.",
+    "Surface entrance/descent and ridge probe remain limited-world geometry. East buttress stays a dark physical edge, not an open-world mountain.",
+    "Six biome palettes, planted/giant-tree structure, shadows and prepared camera provenance preserved.",
+    "Diagnostic atlas confirms distinct pose banks, wet finish, props and payloads; it is a prepared renderer test, not an in-game screenshot."
+  ],
+  "limits": [
+    "No exactNoita art/engine parity",
+    "No phone install, thermal or FPS evidence",
+    "Contact sheets do not establish readability on every phone or every frame"
+  ]
+}

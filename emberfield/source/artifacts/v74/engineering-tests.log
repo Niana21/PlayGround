@@ -1,0 +1,10 @@
+    Finished `test` profile [unoptimized] target(s) in 0.16s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield_sim-002323b66020c7f2)
+
+running 3 tests
+test cave::engineering74::tests::no_op_cannot_add_history ... ok
+test cave::engineering74::tests::explicit_choice_and_undo_do_not_refill_or_shorten_wait ... ok
+test cave::engineering74::tests::undo_requires_access_and_is_bounded ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 685 filtered out; finished in 0.68s
+

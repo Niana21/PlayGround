@@ -1,0 +1,469 @@
+{
+  "checked_date": "2026-12-07",
+  "raw_cache_persistent": false,
+  "raw_game_assets_in_apk_or_zip": false,
+  "scope": "Selected-file audit. Downloaded does NOT mean every line fully studied. Closed-engine and live-game equivalence NOT verified.",
+  "files": [
+    {
+      "path": "data/biome/_biomes_all.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/_biomes_all.xml",
+      "bytes": 19844,
+      "sha256": "a5ece6d258f33d94bc7284e16106ed0caeab8fcdab423b58e85f86b29e10e101",
+      "cache_path": "data/biome/_biomes_all.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/coalmine.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/coalmine.xml",
+      "bytes": 10305,
+      "sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+      "cache_path": "data/biome/coalmine.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/excavationsite.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/excavationsite.xml",
+      "bytes": 9993,
+      "sha256": "70c5f997833b0d90faf901407ccfac13d85036032a55b46effe33b6e579c2571",
+      "cache_path": "data/biome/excavationsite.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/snowcave.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/snowcave.xml",
+      "bytes": 3553,
+      "sha256": "5904e333dce7069b23797ef7a89d8bfdbab895947d0d4caafdf4693c785a1730",
+      "cache_path": "data/biome/snowcave.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/snowcastle.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/snowcastle.xml",
+      "bytes": 3577,
+      "sha256": "477b3258cee4797e8f5a13aa567cb371e5cb222a2bbbdd3e8884b07d370a2834",
+      "cache_path": "data/biome/snowcastle.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/rainforest.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/rainforest.xml",
+      "bytes": 11695,
+      "sha256": "b169c92105958e98779c7fc8042370791e912a2b6d75cdb49b93a64c696780b2",
+      "cache_path": "data/biome/rainforest.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/vault.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/vault.xml",
+      "bytes": 6858,
+      "sha256": "e1104b8f6eb2c5c181fd70fe37d3cf4a6a6b21b8d712bb9a7003b25516f181ba",
+      "cache_path": "data/biome/vault.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/biome/crypt.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/crypt.xml",
+      "bytes": 6549,
+      "sha256": "6849f9cb70343dc1054a29261755ec6a2c25294837ee5b9dee0e9040184820e9",
+      "cache_path": "data/biome/crypt.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/materials.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/materials.xml",
+      "bytes": 401698,
+      "sha256": "768fc676009e48ad181af8befebad9cf091e2aca66f9ab86b8cd05d420b010ac",
+      "cache_path": "data/materials.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/enemies_gfx/player.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/player.xml",
+      "bytes": 18453,
+      "sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+      "cache_path": "data/enemies_gfx/player.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/entities/player.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/player.xml",
+      "bytes": 829,
+      "sha256": "2d135eeb4b0e57fce0103f971387ecf10d5b360fdb4274e8254a4f70b2fc5c88",
+      "cache_path": "data/entities/player.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/entities/animals/miner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/animals/miner.xml",
+      "bytes": 3001,
+      "sha256": "7dcfd68dc39425adf4c0bc37ecea8c6840cc57209d76c674a04e5dc732d2f791",
+      "cache_path": "data/entities/animals/miner.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/entities/animals/shotgunner.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/animals/shotgunner.xml",
+      "bytes": 3202,
+      "sha256": "67966f2984eae2f216bc058ccfdd79d75c7b1ce00735323029289be50656fb0c",
+      "cache_path": "data/entities/animals/shotgunner.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/entities/props/physics_barrel_oil.xml",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/props/physics_barrel_oil.xml",
+      "bytes": 3132,
+      "sha256": "c1aff3aa197904945fd1d16c9a752a05655bbeaae492ca505243ba3b1acf6d3f",
+      "cache_path": "data/entities/props/physics_barrel_oil.xml",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/biomes/coalmine.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/coalmine.lua",
+      "bytes": 29046,
+      "sha256": "5f6bda7f0a6094be0614855f8372f2e9e8e70084f7eba5ad0f1d9eff2dada1c2",
+      "cache_path": "data/scripts/biomes/coalmine.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/biome_modifiers.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biome_modifiers.lua",
+      "bytes": 40325,
+      "sha256": "cc830150b7381b29acf5bee8f19c39fc7f36e627b291c6cea57e5eeda3d5f155",
+      "cache_path": "data/scripts/biome_modifiers.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/items/potion.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/items/potion.lua",
+      "bytes": 3757,
+      "sha256": "90707edf5e15794448292c60c32e51d3fddd9a47bf5dd5a6d4098cc338f4c916",
+      "cache_path": "data/scripts/items/potion.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/items/potion_starting.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/items/potion_starting.lua",
+      "bytes": 1676,
+      "sha256": "739ff6a597a5cbae3972bd1bd7b9592adfe8d147ff61d1c83a1c0e1c3fe8913c",
+      "cache_path": "data/scripts/items/potion_starting.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/magic/fungal_shift.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/magic/fungal_shift.lua",
+      "bytes": 9271,
+      "sha256": "38ddff8aea7c8cc0f5dc0beab142e25d90102988b1b1bb2a0963266e83dcdbf6",
+      "cache_path": "data/scripts/magic/fungal_shift.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/gun/gun.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/gun/gun.lua",
+      "bytes": 15440,
+      "sha256": "5b73f9745f095bd6b5e679989666d39f9bf3c11d6f3151f5fd336ce2e695f1cf",
+      "cache_path": "data/scripts/gun/gun.lua",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "path": "data/scripts/gun/gun_actions.lua",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/gun/gun_actions.lua",
+      "bytes": 410637,
+      "sha256": "e50adca4efe62d000ca5ed3d3d78fd96968d07f1ee86c74dbe52efb7edba9e46",
+      "cache_path": "data/scripts/gun/gun_actions.lua",
+      "review_scope": "download/hash only; full action catalogue NOT reviewed"
+    },
+    {
+      "path": "data/shaders/post_final.frag",
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/shaders/post_final.frag",
+      "bytes": 25435,
+      "sha256": "c2568a5e54f6b2b35f61c78d5785985c749bfe93bc97814f4208cc2d0ef6779b",
+      "cache_path": "data/shaders/post_final.frag",
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biome_scripts.lua",
+      "cache_path": "data/scripts/biome_scripts.lua",
+      "sha256": "1921f79cffcb19e7894f5283736fea91b77c516853526cfc59b2db8b3dee043f",
+      "bytes": 7182,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/director_helpers.lua",
+      "cache_path": "data/scripts/director_helpers.lua",
+      "sha256": "ff3e7d8b3e7738507edd4d5046eeb9e150e470c2545bc12a56a1daa9e21c4e9c",
+      "bytes": 10521,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/director_helpers_design.lua",
+      "cache_path": "data/scripts/director_helpers_design.lua",
+      "sha256": "54ebf516670aba82838e961b5dabb2a937b300c752360e9b2db7dad61891bfa2",
+      "bytes": 3599,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/wang_scripts.csv",
+      "cache_path": "data/scripts/wang_scripts.csv",
+      "sha256": "f1c8d466aa2755934ee6ab6d693a2704e9927c4ee19375119d1e0433e7076a91",
+      "bytes": 1205,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/player_base.xml",
+      "cache_path": "data/entities/player_base.xml",
+      "sha256": "1f69af58a0abeeab18c90a2bc7aaf5ded06bce3fd8753536fc5f23772d8e4ebc",
+      "bytes": 14854,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/base_enemy_basic.xml",
+      "cache_path": "data/entities/base_enemy_basic.xml",
+      "sha256": "8712d923f7ebfe82b6ddf3665239c58b32669459c2de5b6fd2b6f057b95f3db5",
+      "bytes": 2268,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/entities/base_item_physics2.xml",
+      "cache_path": "data/entities/base_item_physics2.xml",
+      "sha256": "004615096fb302dc48669c905db853e219cea87e5af614a8106fc618cc6ce5c5",
+      "bytes": 387,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/snowcave.lua",
+      "cache_path": "data/scripts/biomes/snowcave.lua",
+      "sha256": "18d5cf0517f7827973e8ac0d61280a401f15c8bee92e3222fa08fe4fccdc374d",
+      "bytes": 26353,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/snowcastle.lua",
+      "cache_path": "data/scripts/biomes/snowcastle.lua",
+      "sha256": "55226df94a5fc76cf9d57557685735f24e3c50286b2b9c86d5ed01f3af3d3fa3",
+      "bytes": 32346,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/vault.lua",
+      "cache_path": "data/scripts/biomes/vault.lua",
+      "sha256": "799d0aff2a791b9580f8a385248a1a050d453fd88fa16108907d3648e5ff355a",
+      "bytes": 27261,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome/_pixel_scenes.xml",
+      "cache_path": "data/biome/_pixel_scenes.xml",
+      "sha256": "09fd4c11e3e5959fc0c9987b6062c1e07bb4b8cd2f41c5ff0635384eb3373b3b",
+      "bytes": 19830,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/perks/perk.lua",
+      "cache_path": "data/scripts/perks/perk.lua",
+      "sha256": "9445f687dbcd5f3dd462e8d195d31aa3d404355fe50519eff756156f51547d94",
+      "bytes": 23880,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/gun/gun_extra_modifiers.lua",
+      "cache_path": "data/scripts/gun/gun_extra_modifiers.lua",
+      "sha256": "7c3de88bd5cb593d77c450ab181402bca84e0a9cbbc7d2a9256c468770995258",
+      "bytes": 4497,
+      "review_scope": "download/hash only; full modifier catalogue NOT reviewed"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/scripts/biomes/temple_shared.lua",
+      "cache_path": "data/scripts/biomes/temple_shared.lua",
+      "sha256": "0e8d80bb81ceff2173d8689a635a4306aae7d938cb090bad20dc607b15e0fcc8",
+      "bytes": 2365,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/miner.xml",
+      "cache_path": "data/enemies_gfx/miner.xml",
+      "sha256": "bc497a112ab92f6d9b09810a15e453c69ac1997f1b1b292386bbc42dd94cc688",
+      "bytes": 7451,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/shotgunner.xml",
+      "cache_path": "data/enemies_gfx/shotgunner.xml",
+      "sha256": "23e3b06b1f05e01810fb9aec0c8c95d1de7b09d2268edb0e672dbf87a7d0dc04",
+      "bytes": 4889,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/enemies_gfx/player.png",
+      "cache_path": "data/enemies_gfx/player.png",
+      "sha256": "b4cc51b69754647fd82faddbc1da6b9c67db0540eccbbada3116f1d0f7fb0d1e",
+      "bytes": 18680,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/wang_tiles/coalmine.png",
+      "cache_path": "data/wang_tiles/coalmine.png",
+      "sha256": "7e45205c7eb1e7a804e73f1ae7d7c3bbb37436d41f530e769c3921544041c8dc",
+      "bytes": 29390,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/wang_tiles/snowcave.png",
+      "cache_path": "data/wang_tiles/snowcave.png",
+      "sha256": "8f52475c4057d16b1334cb1a69441dc1c7972014318391807d51dbd83a89987d",
+      "bytes": 48210,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/wang_tiles/snowcastle.png",
+      "cache_path": "data/wang_tiles/snowcastle.png",
+      "sha256": "4609c78bc15dab9fc085dd7cd425649c76f47ce378c5e956147a7c83a1a2e3fb",
+      "bytes": 19299,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/biome_impl/biome_map.png",
+      "cache_path": "data/biome_impl/biome_map.png",
+      "sha256": "e3505adc86a09cc5e5415e511b38f02d8adffd6bfc6932d9f8a9f4a26d29dd50",
+      "bytes": 17612,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/NathanSnail/noitadata/ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00/data/materials_gfx/rock.png",
+      "cache_path": "data/materials_gfx/rock.png",
+      "sha256": "df3ccb53f58ead2f26ba97161424a8e53de45e6cc0c12c9b1b823a20ec9c8c9e",
+      "bytes": 588,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hedede/noita-reversing/ae5db9f4ca8e9501afedc98b136530aa719cf105/grid/Cell.h",
+      "cache_path": "Hedede/grid/Cell.h",
+      "sha256": "ec1298bb4300d4ba89b7b4e77ac7791d0a4e42c9e6689479bb5442c5b2360c42",
+      "bytes": 938,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hedede/noita-reversing/ae5db9f4ca8e9501afedc98b136530aa719cf105/grid/CellData.h",
+      "cache_path": "Hedede/grid/CellData.h",
+      "sha256": "f7dc2168360a642aaf1a08ff131ed2bcba8971bed62a14a370aff9cd1445f505",
+      "bytes": 3724,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hedede/noita-reversing/ae5db9f4ca8e9501afedc98b136530aa719cf105/grid/WorldChunk.h",
+      "cache_path": "Hedede/grid/WorldChunk.h",
+      "sha256": "050b4e23d6a032a2c6df12ec086d94f458957b6ce3f54ef1e585b6074acb43fd",
+      "bytes": 2110,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hedede/noita-reversing/ae5db9f4ca8e9501afedc98b136530aa719cf105/grid/ChunkGeometry.h",
+      "cache_path": "Hedede/grid/ChunkGeometry.h",
+      "sha256": "e2030fdb33604cb26b5bafe4fa33d7769d3d70f78836613beee1400412fd4a4f",
+      "bytes": 119,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hedede/noita-reversing/ae5db9f4ca8e9501afedc98b136530aa719cf105/grid/WorldChunksContainer.h",
+      "cache_path": "Hedede/grid/WorldChunksContainer.h",
+      "sha256": "41cc0a1cdeda63b2364ab9d91d1446101f204a13129feae46d4a2f87dfce6ce5",
+      "bytes": 289,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/src/db.rs",
+      "cache_path": "vitaminmoo/crates/noita-materials/src/db.rs",
+      "sha256": "0cbf25a013676e0493d9e437eba3cf18bb1697a15d2d69946fb7c808a8e56ab8",
+      "bytes": 29448,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/src/db.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/src/raw.rs",
+      "cache_path": "vitaminmoo/crates/noita-materials/src/raw.rs",
+      "sha256": "1b21c8adac12a6ddfa594e4174bb29d4a61c95de61ac66dc337ff1f0b47c8bb0",
+      "bytes": 27923,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/src/raw.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-materials/tests/real_install.rs",
+      "cache_path": "vitaminmoo/crates/noita-materials/tests/real_install.rs",
+      "sha256": "067483362e07b2d4aaa1d08be1f42a7b0b4f8f4fe869323f9e5aba90b8aa4ade",
+      "bytes": 9874,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-materials/tests/real_install.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-rng/tests/game_accuracy.rs",
+      "cache_path": "vitaminmoo/crates/noita-rng/tests/game_accuracy.rs",
+      "sha256": "adf8760b94d7a06a6cd2467ae4ae7b1c216a78f3202279990fef80f49a230ee4",
+      "bytes": 37388,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-rng/tests/game_accuracy.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-worldgen/src/coords.rs",
+      "cache_path": "vitaminmoo/crates/noita-worldgen/src/coords.rs",
+      "sha256": "b8e6d8e5fe5aa59ee64eefafb5f9ae3dc0001ae521e67166fa22b4ceb487eabd",
+      "bytes": 8162,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-worldgen/src/coords.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-worldgen/src/wang.rs",
+      "cache_path": "vitaminmoo/crates/noita-worldgen/src/wang.rs",
+      "sha256": "ec052f7ab3e9a69837aa1568c69f9d2d7eb4803520d0489fc05c4165c728e57f",
+      "bytes": 11381,
+      "original_mutable_url": "https://raw.githubusercontent.com/vitaminmoo/noita-tools/main/crates/noita-worldgen/src/wang.rs",
+      "pinned_bytes_verified": true,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/nsew/nsew/world_ffi.lua",
+      "cache_path": "NoitaPatcher/nsew/nsew/world_ffi.lua",
+      "sha256": "6a7e044b93ea8aa6646382d71aa746f6a6a9ac27bc5120828e79f300cddfc23c",
+      "bytes": 12895,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/nsew/nsew/world.lua",
+      "cache_path": "NoitaPatcher/nsew/nsew/world.lua",
+      "sha256": "368227f2b1ca18b8fa85e416dbf36aa0536c06f364f6dfde5e64c6c8a4391c17",
+      "bytes": 8689,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dextercd/NoitaPatcher/bbcc587d2f1ffe82905431b4518ba43c8f56e075/Documentation/index.rst",
+      "cache_path": "NoitaPatcher/Documentation/index.rst",
+      "sha256": "40ee7c2a48b2895c663cef1a2a3194d775d6b8449f6dbc7547e9c1d06c0126d9",
+      "bytes": 232,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/materials.xml",
+      "cache_path": "vexx32/materials.xml",
+      "sha256": "6599377e185eab44e2e3f8db27a6a6e94aa21169a07e3922ca67bc0dc363c98f",
+      "bytes": 369824,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/biome/coalmine.xml",
+      "cache_path": "vexx32/biome/coalmine.xml",
+      "sha256": "9edf825598ad06182c4c335d3cd35f6a5135f74a78743658ca03629c7c81fd68",
+      "bytes": 10305,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vexx32/noita-data/7b6eca945caa3f2fad7f759142cdd44033d80e5b/enemies_gfx/player.xml",
+      "cache_path": "vexx32/enemies_gfx/player.xml",
+      "sha256": "44ca34d5a6e96962083a3880800279bf9e6c4a4d4d0cc82bf89791cb04e6702b",
+      "bytes": 18453,
+      "review_scope": "selected structural/semantic sections; not a full execution or closed-engine validation"
+    }
+  ]
+}

@@ -1,0 +1,1725 @@
+{
+  "compiled_input_pins_sha256": "ccfaec5f08060ab30314944712202003921d11c24169ae5a261685c0c8d86e72",
+  "physical_android_tested": false,
+  "phone_fps_verified": false,
+  "version": "0.77.0",
+  "pairs": [
+    {
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1660757,
+          "p50_ns": 521371,
+          "p95_ns": 695900,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 784083,
+          "p50_ns": 554359,
+          "p95_ns": 685054,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 968098,
+          "p50_ns": 671347,
+          "p95_ns": 878656,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 892168,
+          "p50_ns": 594977,
+          "p95_ns": 770523,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 908778,
+          "p50_ns": 671632,
+          "p95_ns": 833935,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 800017,
+          "p50_ns": 535513,
+          "p95_ns": 689955,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1118264,
+          "p50_ns": 647230,
+          "p95_ns": 833183,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2391168,
+          "p50_ns": 1113629,
+          "p95_ns": 1963753,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 833831,
+          "p50_ns": 557238,
+          "p95_ns": 729955,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 710727,
+          "p50_ns": 519151,
+          "p95_ns": 664581,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 721160,
+          "p50_ns": 525302,
+          "p95_ns": 669581,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 914583,
+          "p50_ns": 602988,
+          "p95_ns": 811478,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 879254,
+          "p50_ns": 529204,
+          "p95_ns": 725764,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1169495,
+          "p50_ns": 627832,
+          "p95_ns": 1008987,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 779561,
+          "p50_ns": 539309,
+          "p95_ns": 713235,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1330569,
+          "p50_ns": 651128,
+          "p95_ns": 1222061,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1765825,
+          "p50_ns": 998124,
+          "p95_ns": 1370611,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 763447,
+          "p50_ns": 548595,
+          "p95_ns": 742975,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 861396,
+          "p50_ns": 521162,
+          "p95_ns": 682434,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 975708,
+          "p50_ns": 530680,
+          "p95_ns": 695228,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2973685,
+          "p50_ns": 611062,
+          "p95_ns": 1172744,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 996580,
+          "p50_ns": 536722,
+          "p95_ns": 752034,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1657191,
+          "p50_ns": 863105,
+          "p95_ns": 1201314,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 910597,
+          "p50_ns": 534089,
+          "p95_ns": 700382,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 955968,
+          "p50_ns": 644285,
+          "p95_ns": 837456,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2331415,
+          "p50_ns": 992904,
+          "p95_ns": 1227054,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 943790,
+          "p50_ns": 552325,
+          "p95_ns": 726405,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 715984,
+          "p50_ns": 527215,
+          "p95_ns": 702798,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 899809,
+          "p50_ns": 531089,
+          "p95_ns": 760358,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1218942,
+          "p50_ns": 626709,
+          "p95_ns": 1049189,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 856949,
+          "p50_ns": 535406,
+          "p95_ns": 710989,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1387548,
+          "p50_ns": 628570,
+          "p95_ns": 1090926,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 818014,
+          "p50_ns": 535828,
+          "p95_ns": 713800,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1197411,
+          "p50_ns": 686717,
+          "p95_ns": 1091957,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1588930,
+          "p50_ns": 1039079,
+          "p95_ns": 1306999,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1331582,
+          "p50_ns": 561252,
+          "p95_ns": 922377,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 800026,
+          "p50_ns": 522849,
+          "p95_ns": 711790,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 812591,
+          "p50_ns": 540607,
+          "p95_ns": 727611,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 913256,
+          "p50_ns": 612250,
+          "p95_ns": 820721,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 890445,
+          "p50_ns": 542613,
+          "p95_ns": 739479,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 930602,
+          "p50_ns": 634179,
+          "p95_ns": 848225,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1271530,
+          "p50_ns": 562601,
+          "p95_ns": 886299,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1429828,
+          "p50_ns": 647809,
+          "p95_ns": 1209612,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1262982,
+          "p50_ns": 996395,
+          "p95_ns": 1198630,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 770000,
+          "p50_ns": 557242,
+          "p95_ns": 725652,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 691614,
+          "p50_ns": 518420,
+          "p95_ns": 688418,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 725015,
+          "p50_ns": 524357,
+          "p95_ns": 684318,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 904156,
+          "p50_ns": 603579,
+          "p95_ns": 813911,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 987552,
+          "p50_ns": 530337,
+          "p95_ns": 956415,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 874712,
+          "p50_ns": 620403,
+          "p95_ns": 833215,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 705593,
+          "p50_ns": 530264,
+          "p95_ns": 696976,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 865663,
+          "p50_ns": 632952,
+          "p95_ns": 802830,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1730128,
+          "p50_ns": 979793,
+          "p95_ns": 1234820,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 808399,
+          "p50_ns": 547517,
+          "p95_ns": 717371,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 903746,
+          "p50_ns": 520596,
+          "p95_ns": 697993,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 781431,
+          "p50_ns": 521083,
+          "p95_ns": 694993,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1127427,
+          "p50_ns": 601259,
+          "p95_ns": 851525,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1114872,
+          "p50_ns": 821218,
+          "p95_ns": 1003071,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 869091,
+          "p50_ns": 619232,
+          "p95_ns": 830471,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1301815,
+          "p50_ns": 900769,
+          "p95_ns": 1120902,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 863458,
+          "p50_ns": 630290,
+          "p95_ns": 787873,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1246636,
+          "p50_ns": 975853,
+          "p95_ns": 1189023,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 736335,
+          "p50_ns": 550869,
+          "p95_ns": 724172,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 680483,
+          "p50_ns": 521475,
+          "p95_ns": 676442,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1211687,
+          "p50_ns": 535085,
+          "p95_ns": 724219,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1244186,
+          "p50_ns": 613618,
+          "p95_ns": 862209,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 968581,
+          "p50_ns": 527057,
+          "p95_ns": 685692,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 856832,
+          "p50_ns": 619435,
+          "p95_ns": 824475,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 709235,
+          "p50_ns": 533554,
+          "p95_ns": 704926,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 859169,
+          "p50_ns": 644408,
+          "p95_ns": 819824,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 2212129,
+          "p50_ns": 1010255,
+          "p95_ns": 1915791,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 759667,
+          "p50_ns": 552204,
+          "p95_ns": 723833,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 710316,
+          "p50_ns": 520040,
+          "p95_ns": 699529,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 837985,
+          "p50_ns": 530297,
+          "p95_ns": 698952,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1389455,
+          "p50_ns": 614391,
+          "p95_ns": 1106561,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 746171,
+          "p50_ns": 530609,
+          "p95_ns": 711277,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1317200,
+          "p50_ns": 621777,
+          "p95_ns": 829475,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 740274,
+          "p50_ns": 534391,
+          "p95_ns": 708311,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 867468,
+          "p50_ns": 643727,
+          "p95_ns": 817367,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1912376,
+          "p50_ns": 1001279,
+          "p95_ns": 1333159,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 764464,
+          "p50_ns": 552842,
+          "p95_ns": 729234,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 716059,
+          "p50_ns": 520597,
+          "p95_ns": 689007,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 739694,
+          "p50_ns": 520599,
+          "p95_ns": 709542,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1180856,
+          "p50_ns": 598891,
+          "p95_ns": 1034136,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 736561,
+          "p50_ns": 520097,
+          "p95_ns": 725917,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 871527,
+          "p50_ns": 615883,
+          "p95_ns": 817748,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 742973,
+          "p50_ns": 533628,
+          "p95_ns": 701011,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 856546,
+          "p50_ns": 634956,
+          "p95_ns": 811089,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1879151,
+          "p50_ns": 1013625,
+          "p95_ns": 1349785,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 816292,
+          "p50_ns": 547891,
+          "p95_ns": 751729,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1761569,
+          "p50_ns": 524285,
+          "p95_ns": 688548,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1087937,
+          "p50_ns": 551382,
+          "p95_ns": 941575,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1035870,
+          "p50_ns": 606308,
+          "p95_ns": 891172,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1796886,
+          "p50_ns": 590457,
+          "p95_ns": 1149477,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1860979,
+          "p50_ns": 1074115,
+          "p95_ns": 1288976,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1075517,
+          "p50_ns": 543346,
+          "p95_ns": 737038,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1275245,
+          "p50_ns": 657962,
+          "p95_ns": 1132796,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 3233419,
+          "p50_ns": 1490286,
+          "p95_ns": 2071524,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 756405,
+          "p50_ns": 552692,
+          "p95_ns": 721789,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 889576,
+          "p50_ns": 523546,
+          "p95_ns": 699913,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 700700,
+          "p50_ns": 526788,
+          "p95_ns": 692936,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1525815,
+          "p50_ns": 666050,
+          "p95_ns": 1137421,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 792355,
+          "p50_ns": 532530,
+          "p95_ns": 715719,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1121379,
+          "p50_ns": 620571,
+          "p95_ns": 1045200,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 719681,
+          "p50_ns": 536312,
+          "p95_ns": 706289,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1526501,
+          "p50_ns": 668833,
+          "p95_ns": 978507,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1629656,
+          "p50_ns": 1017840,
+          "p95_ns": 1331478,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 760210,
+          "p50_ns": 556523,
+          "p95_ns": 716328,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 997814,
+          "p50_ns": 521475,
+          "p95_ns": 694880,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 762114,
+          "p50_ns": 529612,
+          "p95_ns": 699903,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 915261,
+          "p50_ns": 610516,
+          "p95_ns": 835988,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 706050,
+          "p50_ns": 522785,
+          "p95_ns": 680744,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1125345,
+          "p50_ns": 615878,
+          "p95_ns": 831341,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 736462,
+          "p50_ns": 533618,
+          "p95_ns": 702169,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1193695,
+          "p50_ns": 643096,
+          "p95_ns": 816199,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1834650,
+          "p50_ns": 1006431,
+          "p95_ns": 1231260,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 795149,
+          "p50_ns": 555623,
+          "p95_ns": 725286,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 718774,
+          "p50_ns": 514551,
+          "p95_ns": 686280,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 749807,
+          "p50_ns": 516505,
+          "p95_ns": 725614,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 873748,
+          "p50_ns": 610037,
+          "p95_ns": 811404,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1125369,
+          "p50_ns": 525050,
+          "p95_ns": 777815,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1193427,
+          "p50_ns": 615023,
+          "p95_ns": 848889,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 762163,
+          "p50_ns": 540000,
+          "p95_ns": 706995,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 839652,
+          "p50_ns": 629664,
+          "p95_ns": 803787,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1445194,
+          "p50_ns": 979170,
+          "p95_ns": 1188900,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 778982,
+          "p50_ns": 545776,
+          "p95_ns": 720912,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 689752,
+          "p50_ns": 522315,
+          "p95_ns": 688599,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1104726,
+          "p50_ns": 522829,
+          "p95_ns": 730568,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1048520,
+          "p50_ns": 605335,
+          "p95_ns": 845049,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 710281,
+          "p50_ns": 525529,
+          "p95_ns": 692092,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1006022,
+          "p50_ns": 629417,
+          "p95_ns": 868666,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1223571,
+          "p50_ns": 564114,
+          "p95_ns": 990079,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1413852,
+          "p50_ns": 642271,
+          "p95_ns": 1170320,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1932988,
+          "p50_ns": 1003257,
+          "p95_ns": 1237700,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 911876,
+          "p50_ns": 548700,
+          "p95_ns": 724161,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 961942,
+          "p50_ns": 529346,
+          "p95_ns": 917682,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1123969,
+          "p50_ns": 534790,
+          "p95_ns": 907692,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1090016,
+          "p50_ns": 626293,
+          "p95_ns": 914744,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1091403,
+          "p50_ns": 534643,
+          "p95_ns": 989632,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1114761,
+          "p50_ns": 620180,
+          "p95_ns": 828583,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 776390,
+          "p50_ns": 530960,
+          "p95_ns": 740956,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1075364,
+          "p50_ns": 642201,
+          "p95_ns": 811021,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1328697,
+          "p50_ns": 1000087,
+          "p95_ns": 1214015,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 814994,
+          "p50_ns": 554737,
+          "p95_ns": 726485,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    },
+    {
+      "76": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1078939,
+          "p50_ns": 521812,
+          "p95_ns": 731821,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 729889,
+          "p50_ns": 523303,
+          "p95_ns": 695387,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 881169,
+          "p50_ns": 608043,
+          "p95_ns": 812004,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 793981,
+          "p50_ns": 523870,
+          "p95_ns": 723739,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1074868,
+          "p50_ns": 619184,
+          "p95_ns": 827415,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 754579,
+          "p50_ns": 531225,
+          "p95_ns": 701879,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 969290,
+          "p50_ns": 645571,
+          "p95_ns": 815962,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1608044,
+          "p50_ns": 994157,
+          "p95_ns": 1251190,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1017388,
+          "p50_ns": 553737,
+          "p95_ns": 744905,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ],
+      "77": [
+        {
+          "flask_bytes": 1184,
+          "max_ns": 908279,
+          "p50_ns": 524741,
+          "p95_ns": 688303,
+          "peak_shots": 0,
+          "scene": "idle71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 874141,
+          "p50_ns": 524004,
+          "p95_ns": 720591,
+          "peak_shots": 9,
+          "scene": "combat71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1047386,
+          "p50_ns": 652220,
+          "p95_ns": 983230,
+          "peak_shots": 0,
+          "scene": "crowd71",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 794169,
+          "p50_ns": 526299,
+          "p95_ns": 721757,
+          "peak_shots": 6,
+          "scene": "dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1072514,
+          "p50_ns": 621628,
+          "p95_ns": 833825,
+          "peak_shots": 1,
+          "scene": "homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1478644,
+          "p50_ns": 559491,
+          "p95_ns": 1266903,
+          "peak_shots": 24,
+          "scene": "bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1098407,
+          "p50_ns": 643219,
+          "p95_ns": 889143,
+          "peak_shots": 160,
+          "scene": "stress-dig72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1693210,
+          "p50_ns": 998088,
+          "p95_ns": 1293990,
+          "peak_shots": 160,
+          "scene": "stress-homing72",
+          "shot_bytes": 64,
+          "ticks": 120
+        },
+        {
+          "flask_bytes": 1184,
+          "max_ns": 1222295,
+          "p50_ns": 558253,
+          "p95_ns": 1014818,
+          "peak_shots": 160,
+          "scene": "stress-bounce72",
+          "shot_bytes": 64,
+          "ticks": 120
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "scene": "idle71",
+      "baseline76_p50_ms": 0.521812,
+      "candidate77_p50_ms": 0.520597,
+      "candidate77_p95_ms": 0.688418
+    },
+    {
+      "scene": "combat71",
+      "baseline76_p50_ms": 0.531089,
+      "candidate77_p50_ms": 0.524004,
+      "candidate77_p95_ms": 0.709542
+    },
+    {
+      "scene": "crowd71",
+      "baseline76_p50_ms": 0.614391,
+      "candidate77_p50_ms": 0.605335,
+      "candidate77_p95_ms": 0.851525
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline76_p50_ms": 0.645571,
+      "candidate77_p50_ms": 0.642271,
+      "candidate77_p95_ms": 0.837456
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline76_p50_ms": 1.006431,
+      "candidate77_p50_ms": 0.998088,
+      "candidate77_p95_ms": 1.2377
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline76_p50_ms": 0.555623,
+      "candidate77_p50_ms": 0.5487,
+      "candidate77_p95_ms": 0.724172
+    }
+  ],
+  "binaries": {
+    "76": "7b63a836704cf03f716b9bbc8a12da0aadad5e30bc39458c6a2ffb4edff32c4b",
+    "77": "fbc63d15c2afddc82cf362a949e344355ab4d987512f02bbb973f7a4dc99d3b4"
+  },
+  "scope": "Cave.step CPU only; same initial gen14 fixtures,30warm+120measured ticks,9alternating pairs. Includes intentional timer/cosmetic/feedback changes. Not rendered frame/GPU/Android/FPS."
+}

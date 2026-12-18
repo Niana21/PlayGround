@@ -1,0 +1,9 @@
+{
+  "status": "LOCAL_HTTP_BODY_HASH_PASS",
+  "base_url": "https://8769-i3xcykv46sebsj82no5le.e2b.app",
+  "apk_sha256": "88631274961e5005de20fe75b665f9b384f3c86d72174697273086018ee7abf5",
+  "bundle_sha256": "626c3c7ac516a5c9fa24bd1355959f591c390784726d830a2b39b03d379ee989",
+  "local_http_download_bodies_match": true,
+  "public_download_from_sandbox": "403 at platform proxy; user external browser not tested",
+  "server_is_temporary": true
+}

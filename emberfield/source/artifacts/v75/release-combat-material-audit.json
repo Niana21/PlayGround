@@ -1,0 +1,1153 @@
+{
+  "coating_is_abstract_surface_state_not_particle_mass": true,
+  "direct_contact_and_afterburn_do_not_stack": true,
+  "enemy_health_speed_accuracy_unchanged": true,
+  "minimum_120fps_verified": false,
+  "new_damage_to_hero": false,
+  "physical_android_tested": false,
+  "scenes": [
+    {
+      "afterburn_damage_six_active_seconds": 3.7999985218048096,
+      "kind": 0,
+      "mode": "dry",
+      "samples": [
+        {
+          "burning": 1.2166666984558105,
+          "damage": 0.10000000894069672,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8500000834465027,
+          "damage": 1.2000001668930054,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8166667222976685,
+          "damage": 1.3000001907348633,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.24999982118606567,
+          "damage": 2.9999992847442627,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 37
+    },
+    {
+      "afterburn_damage_six_active_seconds": 17.666671752929688,
+      "kind": 0,
+      "mode": "oil",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.066667079925537,
+          "damage": 2.1666665077209473,
+          "oil": 0.8916667699813843,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 2.5000009536743164,
+          "damage": 4.999999523162842,
+          "oil": 0.7500002384185791,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.5000019073486328,
+          "damage": 10.0,
+          "oil": 0.5000004768371582,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.989305019378662e-6,
+          "damage": 17.5000057220459,
+          "oil": 0.12500083446502686,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 17.666671752929688,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 105
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 0,
+      "mode": "wet",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.7446666955947876
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.6860003471374512
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.6806670427322388
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.5900008678436279
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.43000131845474243
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.19000127911567688
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 1.999999761581421,
+      "kind": 0,
+      "mode": "washed",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.7966667413711548,
+          "tick": 13,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 1.0
+        }
+      ],
+      "suppressed_attack_ticks": 12
+    },
+    {
+      "afterburn_damage_six_active_seconds": 3.7999985218048096,
+      "kind": 1,
+      "mode": "dry",
+      "samples": [
+        {
+          "burning": 1.2166666984558105,
+          "damage": 0.10000000894069672,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8500000834465027,
+          "damage": 1.2000001668930054,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8166667222976685,
+          "damage": 1.3000001907348633,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.24999982118606567,
+          "damage": 2.9999992847442627,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 37
+    },
+    {
+      "afterburn_damage_six_active_seconds": 17.666671752929688,
+      "kind": 1,
+      "mode": "oil",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.066667079925537,
+          "damage": 2.1666665077209473,
+          "oil": 0.8916667699813843,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 2.5000009536743164,
+          "damage": 4.999999523162842,
+          "oil": 0.7500002384185791,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.5000019073486328,
+          "damage": 10.0,
+          "oil": 0.5000004768371582,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.989305019378662e-6,
+          "damage": 17.5000057220459,
+          "oil": 0.12500083446502686,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 17.666671752929688,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 105
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 1,
+      "mode": "wet",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.7446666955947876
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.6860003471374512
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.6806670427322388
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.5900008678436279
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.43000131845474243
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.19000127911567688
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 1.999999761581421,
+      "kind": 1,
+      "mode": "washed",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.7966667413711548,
+          "tick": 13,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 1.0
+        }
+      ],
+      "suppressed_attack_ticks": 12
+    },
+    {
+      "afterburn_damage_six_active_seconds": 3.7999985218048096,
+      "kind": 2,
+      "mode": "dry",
+      "samples": [
+        {
+          "burning": 1.2166666984558105,
+          "damage": 0.10000000894069672,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8500000834465027,
+          "damage": 1.2000001668930054,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8166667222976685,
+          "damage": 1.3000001907348633,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.24999982118606567,
+          "damage": 2.9999992847442627,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 37
+    },
+    {
+      "afterburn_damage_six_active_seconds": 17.666671752929688,
+      "kind": 2,
+      "mode": "oil",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.066667079925537,
+          "damage": 2.1666665077209473,
+          "oil": 0.8916667699813843,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 2.5000009536743164,
+          "damage": 4.999999523162842,
+          "oil": 0.7500002384185791,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.5000019073486328,
+          "damage": 10.0,
+          "oil": 0.5000004768371582,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.989305019378662e-6,
+          "damage": 17.5000057220459,
+          "oil": 0.12500083446502686,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 17.666671752929688,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 105
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 2,
+      "mode": "wet",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.7446666955947876
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.6860003471374512
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.6806670427322388
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.5900008678436279
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.43000131845474243
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.19000127911567688
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 1.999999761581421,
+      "kind": 2,
+      "mode": "washed",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.7966667413711548,
+          "tick": 13,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 1.0
+        }
+      ],
+      "suppressed_attack_ticks": 12
+    },
+    {
+      "afterburn_damage_six_active_seconds": 3.7999985218048096,
+      "kind": 3,
+      "mode": "dry",
+      "samples": [
+        {
+          "burning": 1.2166666984558105,
+          "damage": 0.10000000894069672,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8500000834465027,
+          "damage": 1.2000001668930054,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.8166667222976685,
+          "damage": 1.3000001907348633,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.24999982118606567,
+          "damage": 2.9999992847442627,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 3.7999985218048096,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 37
+    },
+    {
+      "afterburn_damage_six_active_seconds": 17.666671752929688,
+      "kind": 3,
+      "mode": "oil",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.066667079925537,
+          "damage": 2.1666665077209473,
+          "oil": 0.8916667699813843,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 2.5000009536743164,
+          "damage": 4.999999523162842,
+          "oil": 0.7500002384185791,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.5000019073486328,
+          "damage": 10.0,
+          "oil": 0.5000004768371582,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 1.989305019378662e-6,
+          "damage": 17.5000057220459,
+          "oil": 0.12500083446502686,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 17.666671752929688,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 105
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 3,
+      "mode": "wet",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.7446666955947876
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.6860003471374512
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.6806670427322388
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.5900008678436279
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.43000131845474243
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.19000127911567688
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 1.999999761581421,
+      "kind": 3,
+      "mode": "washed",
+      "samples": [
+        {
+          "burning": 3.4666666984558105,
+          "damage": 0.1666666716337204,
+          "oil": 0.9916666746139526,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 3.1000003814697266,
+          "damage": 1.999999761581421,
+          "oil": 0.9000000953674316,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.7966667413711548,
+          "tick": 13,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 1.999999761581421,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 1.0
+        }
+      ],
+      "suppressed_attack_ticks": 12
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 4,
+      "mode": "dry",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 4,
+      "mode": "oil",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.996666669845581,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.9600000381469727,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.9566667079925537,
+          "tick": 13,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.9000000953674316,
+          "tick": 30,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.8000001907348633,
+          "tick": 60,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.6500003337860107,
+          "tick": 105,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.40000057220458984,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 4,
+      "mode": "wet",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 1,
+          "wet": 0.7446666955947876
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 12,
+          "wet": 0.6860003471374512
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 13,
+          "wet": 0.6806670427322388
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 0.5900008678436279
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 0.43000131845474243
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 0.19000127911567688
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 0.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    },
+    {
+      "afterburn_damage_six_active_seconds": 0.0,
+      "kind": 4,
+      "mode": "washed",
+      "samples": [
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.996666669845581,
+          "tick": 1,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.9600000381469727,
+          "tick": 12,
+          "wet": 0.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.8566666841506958,
+          "tick": 13,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 30,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 60,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 105,
+          "wet": 1.0
+        },
+        {
+          "burning": 0.0,
+          "damage": 0.0,
+          "oil": 0.0,
+          "tick": 180,
+          "wet": 1.0
+        }
+      ],
+      "suppressed_attack_ticks": 0
+    }
+  ],
+  "scope": "20 isolated fixedContacthistoriesx180ticks;NOTnaturalcombat/Android/FPS;realclientarenaandunitintegrationcoveredseparately",
+  "status": "PASS",
+  "version": "0.75.0"
+}

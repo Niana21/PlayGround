@@ -1,0 +1,213 @@
+{
+  "reason": "Keep persistent workspace below127MiB after verified74ZIP. Superseded73downloads and historical generated59/60/52/53/54/66/67 screenshots may be retired; current72/73/74evidence, source, assets and signing key untouched.",
+  "cache_persistence_guaranteed": false,
+  "old_downloads": [
+    {
+      "file": "EMBERFIELD-0.73.0.apk",
+      "sha256": "c0f6a944750d4ea285dc84e2a561a047a6191cc6f147c542be3d78d5875f9f78"
+    },
+    {
+      "file": "emberfield73.zip",
+      "sha256": "9e623601d74db08655208a35b476ed64d3d096c6204bbda00de9aaa3ac13e0b4"
+    }
+  ],
+  "evidence": [
+    {
+      "folder": "reports/v0.59-fluids",
+      "archive_name": "v0.59-fluids-evidence.zip",
+      "archive_sha256": "19aba8e4c6484207e191860f9920b0e4684fb82aa3732f15a3669c8b8856681f",
+      "files": {
+        "reports/v0.59-fluids/flask-oil-checks.json": "0bcf1e355659140560c3765ef48357cb8fa872b98bd2ed23841ce87243b332e7",
+        "reports/v0.59-fluids/flask-touch-checks.json": "de0cd78f3abb631a218609751d65ebad8cf5c0409573003ef221bef3dac6d2f0",
+        "reports/v0.59-fluids/flask-water-checks.json": "f3242bcda83e272474126637346759920393e9ea95184907c23277068a15f674",
+        "reports/v0.59-fluids/oil-carried-over-wall.png": "d16aaa96024a0bdaf2a47b619cbec6c7fa8122f6736631d46901bb4efe0653f2",
+        "reports/v0.59-fluids/oil-chain-after-burn.png": "76db794e232249e24f875284ee3ce1002ab4320375a5e493f44829355a44015a",
+        "reports/v0.59-fluids/oil-finite-fuel-burning.png": "13c8ef561a756caadae06510734e4595a539d5e751af3c6d237dfc038c60b53b",
+        "reports/v0.59-fluids/oil-ignited-by-actual-ember.png": "5f964106272700eebd3596faba2a53f37fdbddce4cde8b008629865d2e2da6c1",
+        "reports/v0.59-fluids/oil-vessel-emptied.png": "bd7d8d5cece9f57f2177704628db8eaee790b85c181de2075891bad197c0025a",
+        "reports/v0.59-fluids/oil-vessel-empty-selected.png": "69e1469f532211397994a1460742cd726710599db5e3fbed9332a6d880b64bec",
+        "reports/v0.59-fluids/oil-vessel-filling.png": "ff110e01c2f304b2c5d3540686c7acb3de013966fc910185c5a2ab8c531588b9",
+        "reports/v0.59-fluids/oil-vessel-full.png": "475aa5379e8b12a8f34a5f048cc7b4995e88c7595e7533a933350dceea922c2d",
+        "reports/v0.59-fluids/oil-vessel-pouring.png": "fe62d5cb7d791921e464d13dd7145c41577561fb7b28680b4f2437b6b50fd674",
+        "reports/v0.59-fluids/surface-chart-compact.png": "8c69adaa761f5a0fa9a94085c0fbb6d1f9859b48b53fd2774a069c7a06e9815b",
+        "reports/v0.59-fluids/surface-checks.json": "9415d8ae29ce97ba33499a78cb774080afde3a61fdc58cab2799dc9f02ab174b",
+        "reports/v0.59-fluids/surface-descent.png": "d1fcc3d87d31f25aad5b083f9d0fc079aa95f669955b93758cfd5bf05c31f91c",
+        "reports/v0.59-fluids/surface-entrance.png": "3583af66b43661d7cd55b4646792dc8a3eb24cd14dc2cdb9e9e4aed71895ebe0",
+        "reports/v0.59-fluids/surface-ridge-flight.png": "21f24be2bfe13881ae574f4c39051a54ee22fdc17b9184362a81daf83ae15034",
+        "reports/v0.59-fluids/surface-start.png": "cae9b2b1ff79bf1703c839b44739ca16e1d6ea85bd775f19376aaefbc595ba88",
+        "reports/v0.59-fluids/touch-flask-cancelled.png": "c7dea667ca257caa19d0c62abdf14299f1426379d4cd659aa873923539b0483c",
+        "reports/v0.59-fluids/touch-flask-filling.png": "5d042d71a3d3907e659fae769f5ae5bcb8cb40e27f90db15fcb9327ba6118c77",
+        "reports/v0.59-fluids/touch-flask-pouring.png": "af0ce59ecdd9af99bc460065c097c9dbc16558133c5885c607ded23922ae8af7",
+        "reports/v0.59-fluids/touch-flask-released.png": "f258c963152718ef40e865728570d00f5d06baded6a2d6e173ab245401ece750",
+        "reports/v0.59-fluids/vessel-carried-over-wall.png": "e76388dfffc3b427d908added11df363e9d28b9e9f8e1e5087f4f9471f0bb731",
+        "reports/v0.59-fluids/vessel-compact-back-to-wand.png": "d698c7d02d003c4806ca24b08da6571571a278d3dfc843b13e181855e4e47df5",
+        "reports/v0.59-fluids/vessel-compact-fill-dock.png": "d61e53916f4261fc406c926592c65e14e0d1ac2b9d5d9ba16c53360e76ddf3c5",
+        "reports/v0.59-fluids/vessel-empty-selected.png": "4b550c505e97557577ff25d6b2206fa3b5896b3fd978d1601f5b515116b7a472",
+        "reports/v0.59-fluids/vessel-water-emptied.png": "a3082a5253289180cb3250047cbf649211b277d2dfb308e69a34fd88a57f239a",
+        "reports/v0.59-fluids/vessel-water-filling.png": "39de407c38ebf218c88b3b8d11f2badb31807f791145f5b70595b3be91dfb1ea",
+        "reports/v0.59-fluids/vessel-water-full.png": "afb710c71c2d36dd35e8a13d98c024d70f9a94decd4d00675d9d0f713854478e",
+        "reports/v0.59-fluids/vessel-water-pouring.png": "e8c085ee0f0109d4fe7c660afe0775595e9c92ddbebd912e1248656441806b84"
+      }
+    },
+    {
+      "folder": "reports/v0.60-combat",
+      "archive_name": "v0.60-combat-evidence.zip",
+      "archive_sha256": "2200a76967e2580779295a8f115cf3116dd4b5910d2244d83617ae7b829b699f",
+      "files": {
+        "reports/v0.60-combat/combat-material-checks.json": "855420b869cd0e19e8116bc3e97a0a6eaa967eacf34f54e4a1094fbcc6b8ab0c",
+        "reports/v0.60-combat/dry-after-actual-ember.png": "588399bb4fb0c1bc972053e8de70f97c7c42c5a3272fbf7959e22a86bcdeddfa",
+        "reports/v0.60-combat/dry-before-ember.png": "faa3fa706153f333a49e5011376453a51fb7315c2a369bf9b4e0c811b9f4ced4",
+        "reports/v0.60-combat/dry-four-seconds-later.png": "3c39443c719044e83765518bf322dfdc7aa3e9cc087f78b87fdd60e2844930fa",
+        "reports/v0.60-combat/flask-water-checks.json": "1162b610777705a400e287f04859e55e2460c68cb43bfe8757d3d4ab9f043869",
+        "reports/v0.60-combat/guard-after-actual-ember.png": "53525eee2e969659d50689c944914874ff44d2ce91ea1c1dc9c8ba6bab15827b",
+        "reports/v0.60-combat/guard-before-ember.png": "b6e374ca7aec7995e53124889158576ed0189d8ee0b2b9de5d657631839e7e0c",
+        "reports/v0.60-combat/guard-four-seconds-later.png": "aac1fd78502be5db337665b3c2aceebf8a40710cc3476482d079a3b720bdbf7d",
+        "reports/v0.60-combat/oil-after-actual-ember.png": "2d382b8dd893e0307daa2dccd8c575c8683e1ef606f15b25f96485d91d20475d",
+        "reports/v0.60-combat/oil-before-ember.png": "7b29c52d102b717ebda7212f4c2ce1e9eda87aaaf163b9bf9f8b50ba5d78e717",
+        "reports/v0.60-combat/oil-four-seconds-later.png": "1ee03037d501a4dd764f34ceb87e682985a9728a7a3b0452a911fc8552b298d0",
+        "reports/v0.60-combat/surface-chart-compact.png": "ea275e5f205c7ba16cc9b9a7e93857770a0583624a966845b93c46bd1d1f5771",
+        "reports/v0.60-combat/surface-checks.json": "0ac17b962135452071d3a7aac21cb2818976bed2d45522d4fb383579e19207b9",
+        "reports/v0.60-combat/surface-descent.png": "1df07ed0ddf2fd3c3a95d6ff19aa05e35471b1e106c6b9227ff6855abf0e838e",
+        "reports/v0.60-combat/surface-entrance.png": "8dbb3d305c13632eddeba652303a5bf5ead35be61648854b860e5d0f689d51b0",
+        "reports/v0.60-combat/surface-ridge-flight.png": "8769135f2a8105fc177466a236c499a43155b477d17a9f3269ed6ec5dc8be038",
+        "reports/v0.60-combat/surface-start.png": "06a045f2c5c98bbedadf798d92e66aed0a060cd77acc7c5c1a2721dc4af22955",
+        "reports/v0.60-combat/vessel-carried-over-wall.png": "efab1f74e876466e6e234c628bd17010d9da4e88c2cc626657a6f4bbed980e09",
+        "reports/v0.60-combat/vessel-compact-back-to-wand.png": "0a93e149d9fc7b1bc5759edba10fdc8f6be30d84741595bf0a7e53fcee64d9d7",
+        "reports/v0.60-combat/vessel-compact-fill-dock.png": "e8c8a15230e846207715713b5736a9c2cd4f127e73e662a466351eac354caf88",
+        "reports/v0.60-combat/vessel-empty-selected.png": "9fbe8c17ffc4d32a3aa956a6f6bf4068a901a37ede4b2d5ff2ab8ed8ab538222",
+        "reports/v0.60-combat/vessel-water-emptied.png": "c411c995357c603f7be952d832a9b0e06a58ced3495a40d58f3446bb26be3404",
+        "reports/v0.60-combat/vessel-water-filling.png": "adbd29f793254955ccd7cf306e08526b58741485a0027dac045ed3c676a5975e",
+        "reports/v0.60-combat/vessel-water-full.png": "6df133d1d702df1b34325057bc62349d2c98a049e3958f9eed028cfedb54f897",
+        "reports/v0.60-combat/vessel-water-pouring.png": "808a3b2762765704297900ed19fd7cf02d78b2e793595ae76dcbb9785bdf714e",
+        "reports/v0.60-combat/wash-after-actual-ember.png": "453ec01e4662c01c2f577e317f7763ebc5e57290791295b37b459d3c534723a6",
+        "reports/v0.60-combat/wash-before-ember.png": "eb0e794fd26f557832f9be5cbf8022b6203ad79ce4cbe6cbad113076ef8f8c5d",
+        "reports/v0.60-combat/wash-oil-removal-and-recovery.png": "83933a9eb8b3f1b59b8cc636e0b5b89bc6242c0585e4fb74b9912d1d42aefe85",
+        "reports/v0.60-combat/wash-water-stops-burning.png": "f0cdda395cbe98b4c9907ab37cb16ed349b4d53539c395caf97b3e7d77c32764",
+        "reports/v0.60-combat/wet-after-actual-ember.png": "8c7a2e565479824e84c41f715f0b168f9e9b8dac20222eac1d1c6934863abbf6",
+        "reports/v0.60-combat/wet-before-ember.png": "2358ee938429ae61e69f4f08be567ae401fb4d62ed3dd7f401505c3b19cbe284",
+        "reports/v0.60-combat/wet-four-seconds-later.png": "59060c597cb7fb84604cd32c45dc36064752de5646fa078c1217a930dd703fe5"
+      }
+    },
+    {
+      "folder": "reports/v0.52-craft",
+      "archive_name": "v0.52-craft-evidence.zip",
+      "archive_sha256": "cdec8caea3f6f999a20a174ae44b9e821f1f43b95be3a0d20931135384003cad",
+      "files": {
+        "reports/v0.52-craft/ancient-crown.png": "19eedc8a32dcc29215ead0855ac7946e63af06bc530479e46781c89256857eef",
+        "reports/v0.52-craft/depth-enemy-checks.json": "02b9e4a3c0e2e40b52fce55a84c2b71f8cdca4c95dbba1310ddb60b70cad5c52",
+        "reports/v0.52-craft/flora-checks.json": "9ba88669aff45194c3a866189b6d89f2f7b095c05c7dcce07109e90a657b126a",
+        "reports/v0.52-craft/fungal-lake.png": "b55a0985c5b27178bcc1669d4e15b44f5e5e51bad9c53b02704cfa6075454342",
+        "reports/v0.52-craft/living-start.png": "d4f46dcbe0420e8e8dcd49f12a1d599e267c3a52a71f97eaef781de964c83ea4",
+        "reports/v0.52-craft/nature-checks.json": "6574eef126092ab20b48c0d08f576afc477151cad4811a06caaa37f7f34e9d79",
+        "reports/v0.52-craft/physics-checks.json": "a45d27f132bca7e573afa58dbda17ae4c8bd9f87476c4f80f33e87ec7c338efa",
+        "reports/v0.52-craft/sediment-checks.json": "53ed40783907ba82986998119af28054999523015824aaa9cb1c900386c25a6c"
+      }
+    },
+    {
+      "folder": "reports/v0.53-organic",
+      "archive_name": "v0.53-organic-evidence.zip",
+      "archive_sha256": "120e3c05fba3ed59e9226c172b590e100e82a060d7de76be5be1ccca29b8302f",
+      "files": {
+        "reports/v0.53-organic/ancient-crown.png": "c5d52337edfbf707b49ce402218f328f2ba90846814cba3164bf487cdd1fc376",
+        "reports/v0.53-organic/depth-enemy-checks.json": "30493c0a11afe3d44608ed94407ef71f4663eb92ffd52bd28e4354c317e51fa0",
+        "reports/v0.53-organic/flora-checks.json": "a9fcfb341e4b302fd1390d52378173c7f97ea575e8e1a4375ed67c2bb8814f33",
+        "reports/v0.53-organic/fungal-lake.png": "3694acd8d7915152a8d45d730551484c5ec4764c43ced5d01188b3dab5cc72ab",
+        "reports/v0.53-organic/living-start.png": "2180fb84c155be678630577fa8c78500faf2fc520d7a69ce3cb9f6d483c23843",
+        "reports/v0.53-organic/nature-checks.json": "824d3f6a140f41ebff4a317d9ab0c582a968fe6f79529c12d2f279164f464c2e",
+        "reports/v0.53-organic/physics-checks.json": "d5c3bf1c1b57931166a0e3b2ffd83f3ad19af64f85b7e09d2a16777076e66155",
+        "reports/v0.53-organic/sediment-checks.json": "05438c35e0fe039b3c13e82b827e2e1dfe043a2a691fd8f289ef16f279ad1db5"
+      }
+    },
+    {
+      "folder": "reports/v0.54-surface",
+      "archive_name": "v0.54-surface-evidence.zip",
+      "archive_sha256": "0969751b5388ff29c9bdb1bc1c60e59212f5df60f06c847f4c5f53448c4499f0",
+      "files": {
+        "reports/v0.54-surface/ancient-crown.png": "2ad1c542cbe698f4435594ea48fa2eeab54a1106d5fbb74153573dc033479e7c",
+        "reports/v0.54-surface/depth-enemy-checks.json": "74f2bdfdfba38298768c317e514876fe27ef752522e3f996b06041e782a2d556",
+        "reports/v0.54-surface/flora-checks.json": "7bf5c4820eee5203fe53520d36bcf90b0f9194f218ed5169b0a56a530dfb36c5",
+        "reports/v0.54-surface/fungal-lake.png": "ead819dac0ef4b0b459131261d3504386d60686155c4070dbd6b8e026068e3c6",
+        "reports/v0.54-surface/living-start.png": "b0fe51eb78f871c2dc083ac934902745095682ea641ebedb2d6920c75b554dc4",
+        "reports/v0.54-surface/nature-checks.json": "f7c38cd226f02fafb406542cf432f4abaaea9439ccdebdecfdeff2ca24068b31",
+        "reports/v0.54-surface/physics-checks.json": "1eeb45447e2bda8e7be19e7f1b72fa4d2c2fbf0d82dfdb401404ac9634e63a60",
+        "reports/v0.54-surface/sediment-checks.json": "04f4b653c47013658aff7b12632bfcb2140a0b2f2d8538bcd50b2f009040c5a2",
+        "reports/v0.54-surface/surface-checks.json": "95d9da30ab811d3d6e1c31d566bf1f9684981c4617d67c1b287c014b955b380b"
+      }
+    },
+    {
+      "folder": "reports/v0.66-cover",
+      "archive_name": "v0.66-cover-evidence.zip",
+      "archive_sha256": "83782ecf8adf0b3b529855ee0fd2255f7e4d8933354306e6d02e7dfe63338383",
+      "files": {
+        "reports/v0.66-cover/combat-material-checks.json": "704dc245cfc5d5e482b2be4665e640d270af0c0e8347825b1c314fb57dffdd4b",
+        "reports/v0.66-cover/cover-after-opening-and-combat.png": "cc3892ac35c72035d4e843edf5415fdf35db2c701c9459c1e8a6de359ec87f68",
+        "reports/v0.66-cover/cover-before-no-wall-rewards.png": "50f2d24236db65e0303dfdfd3f04dfe29d665b10cb4e9a44fcd0cbc77bfb028e",
+        "reports/v0.66-cover/cover-checks.json": "2086e2c317d509806d4650d55ed0e91a49151b09a333d3788e05c0545ce2bdbd",
+        "reports/v0.66-cover/dry-after-actual-ember.png": "6e2359cfd115bd8715e76e2ac55b933eb609de53cde4866a55e1a03babd45a4c",
+        "reports/v0.66-cover/dry-before-ember.png": "7846c67d7ceec10c92a5d9bb2b6f82592d66ca89c6e486bfea3bc2d368bd71a8",
+        "reports/v0.66-cover/dry-four-seconds-later.png": "e3c339f4cca3280a9fac66516f0b1ea984d8ad60ca7f11005227a7bde1673c96",
+        "reports/v0.66-cover/guard-after-actual-ember.png": "129d31f636d95ae60ff86a9deacd550439b4a5b54e99b869d2b3f0b12315febd",
+        "reports/v0.66-cover/guard-before-ember.png": "9f447eb4b2405f6f3dea92d0dca38b7e466bec79be2507362ba9292a9245f5aa",
+        "reports/v0.66-cover/guard-four-seconds-later.png": "7202ced989d1d5c540e2d84011240aa58747be4b28e33594f601784465698fb6",
+        "reports/v0.66-cover/oil-after-actual-ember.png": "aa52f70a62dc28814b9919b005813e084281b9ee823171384da54933faa3b468",
+        "reports/v0.66-cover/oil-before-ember.png": "52af19d875d0ebad5fdcd8adec920dcdd1b5dd6e197374ef0cfbd3f22d42baa2",
+        "reports/v0.66-cover/oil-four-seconds-later.png": "b9e2950d0ea65e3ff5ce52254a4c34097c2a55053d8e4ebf2c299a94cb7d8b93",
+        "reports/v0.66-cover/surface-chart-compact.png": "d00a21e2aa0869028a934b63e0afc1a6bca64cbd5089dfaf724c34f192ef9f7f",
+        "reports/v0.66-cover/surface-checks.json": "d486df65d75f7ba8a001b4d4bdcad5f4f34cf6f56e3ed1d3c8904be7adf17fa2",
+        "reports/v0.66-cover/surface-descent.png": "e09c6ff90f58879e8072e60e227d47b2110e1460a57e4f2958aaf3a5ce3e5553",
+        "reports/v0.66-cover/surface-entrance.png": "7adf22dbf6aab5392ba62942ada532d691def7eef7fe801cbf20e82bfe8c4bfc",
+        "reports/v0.66-cover/surface-ridge-flight.png": "e2568680fc0a07d3557f0776f4f042b62f6974c29a57b3117582f2c0e270bfa5",
+        "reports/v0.66-cover/surface-start.png": "8e317f37930a70c90c3c4c99e1cd5bdddff02146b8b2abcd6e20da274e6f8b10",
+        "reports/v0.66-cover/wet-after-actual-ember.png": "76701445b29faf33fde20086e1b76204f89d657ab2b854e97231eea5b2227ea2",
+        "reports/v0.66-cover/wet-before-ember.png": "d4b93644e4535ace9db1417f1a4aac6c3cbc547bcfb2677d87513367b8b4a446",
+        "reports/v0.66-cover/wet-four-seconds-later.png": "31bd559392089fd828db605c96b648fd70d6195a739478c4ad9b5ae8d561cc95"
+      }
+    },
+    {
+      "folder": "reports/v0.67-release",
+      "archive_name": "v0.67-release-evidence.zip",
+      "archive_sha256": "d9af49bd5d5b4fa3fc2877d36102708d45126b779d9347df36c469bf52e7a277",
+      "files": {
+        "reports/v0.67-release/00-covered.png": "57492d43e022ba5e392b8212d4d74f953f1e7e4edbaa03d9d088caa4ece3bce4",
+        "reports/v0.67-release/01-first-peek.png": "a4bb5e69606451c3b44b969c05d6e1707af1e6e475ff5cc10e28183d14c31deb",
+        "reports/v0.67-release/02-peek-50ms.png": "4ce8a0614a9e013d95199f880c4fb3ca3a86c992a0a63c4dfa29662d307a53f2",
+        "reports/v0.67-release/03-peek-100ms.png": "f26a3c3c26fadff0ffda61e4fcb2cc9fc11e421e12c18fe2d98d5666d31a0be8",
+        "reports/v0.67-release/04-higher-peek.png": "8bfc96d54d6106bca423a03c3f94d6b1ad548522247d64aa9815af3bfcf79dbb",
+        "reports/v0.67-release/05-clear.png": "e42168dc2fa0e29934ba53e7c88f1c61dea40ce50649494597e1a2ed9766da2b",
+        "reports/v0.67-release/06-return-to-cover.png": "427a6744993942fea91509864d30334bbc16ae8561c365a572771eecc6f985a1",
+        "reports/v0.67-release/client-surface-checks.json": "3b7f446690efb662aa330d6a0a9faab7eae06c51995294dd029610e5a931cb2b",
+        "reports/v0.67-release/light-0-open-fire.png": "ea900ae6064a80106810f90074f3816663cc9861687bcd34aea296a7856546f3",
+        "reports/v0.67-release/light-1-wall-fire.png": "71194c0610a3ee8f7b5f89cdafee65e02f1ed814bcd5e12d01813a3c2316f695",
+        "reports/v0.67-release/light-2-opened-gap.png": "c08e15f46eaafdb1e3c0e5c4ee5eeff0ffca592f7c8310e8938ecd3f299dbc4d",
+        "reports/v0.67-release/light-3-no-fire.png": "f67e60ab8a9b720b14849ac7f415dd19e554c277790386e233d44c953ef79b03",
+        "reports/v0.67-release/lighting-sequence.json": "540c2d3cf6bc1bcd631ade150a412f2df22d8911f60a060d1dbbd1acdfbe2c4a",
+        "reports/v0.67-release/manifest.json": "de217c007545085748aef16ebe839d40338ac614539e8c19b74034aac2cb8da9",
+        "reports/v0.67-release/sequence.json": "0773cba7fb3f5059cba768b0c001924d0e792420cd82320dd9ddead75f2d2562",
+        "reports/v0.67-release/surface-chart-compact.png": "f102efcde88ecc05be2a0b5d8a54294e9e3077ca1b318b4a95248455e18c7cc9",
+        "reports/v0.67-release/surface-descent.png": "8e206aef23bbcf08d5f5ca50a75b3c72b3289c74719b1c625a7e1b34ab87ab04",
+        "reports/v0.67-release/surface-entrance.png": "d246995fa488c6a634aec0923314175200f8843da7cc9749ea12d05608bbf04e",
+        "reports/v0.67-release/surface-start.png": "105270eaafe7696ed2dba1dab6e70f5d3e58ea964689ebcb37d7c63b82ac9fef"
+      }
+    },
+    {
+      "folder": "reports/v0.67-visibility",
+      "archive_name": "v0.67-visibility-evidence.zip",
+      "archive_sha256": "483e7573e8b09f5af386c1924c4ddf70f94120505308b54b29220e299b4162f5",
+      "files": {
+        "reports/v0.67-visibility/00-covered.png": "fcb1a94e526bac633eb9ae96e851f9007bca1d285c9e40a5559bb82b3d5e4970",
+        "reports/v0.67-visibility/01-first-peek.png": "ccf78038b2767ee700cad47fce8f020ac9a3609b2376b31301556c087d575421",
+        "reports/v0.67-visibility/02-peek-50ms.png": "71cf293be64697933668f83718a19f10d1dc4e8cdf0ee2a43d94efa03040e91b",
+        "reports/v0.67-visibility/03-peek-100ms.png": "ddf5bf452ad98f944e5e349d58fa6ac1f8d76aa0135c4cff7b6c18832fe53089",
+        "reports/v0.67-visibility/04-higher-peek.png": "85089f4bc70af415c3edcc8929aa84b62d273175b6bc031947948c00cf1860d8",
+        "reports/v0.67-visibility/05-clear.png": "9547989cd21b269ebc47e228341a7afed1a378a4882a5f73237cf96e903edc7a",
+        "reports/v0.67-visibility/06-return-to-cover.png": "ab3231051f7bc63caadedf4081f0e0592c587d77cf34fa02a96f467ff5ecd387",
+        "reports/v0.67-visibility/client-surface-checks.json": "e915be54d2559e0b6390f333229e8fde4e404a309916ac6e9bd08053ca7cc962",
+        "reports/v0.67-visibility/sequence.json": "d21dc6b6176ecc1e46533d0281f6494502b79106f81543ae1466b253ff82f2f0",
+        "reports/v0.67-visibility/surface-chart-compact.png": "d5dc0e49d8936d14d58d14ba7e32a8a1656b8572659e05e6e707a8fc9b3d3684",
+        "reports/v0.67-visibility/surface-descent.png": "a97e4a6872b3fcb284694aac999670f5b84b7726b87ab1dd8b5705db843b4fb4",
+        "reports/v0.67-visibility/surface-entrance.png": "ecd25adcec59bff3a4ac95bebba80fddd2205ab92d348f5ae1e98e0529f487bb",
+        "reports/v0.67-visibility/surface-start.png": "04490ffc74f8fc3883bc46026bc3b0589eff28086c28a02918feb8798ff4760c"
+      }
+    }
+  ]
+}

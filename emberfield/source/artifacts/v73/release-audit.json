@@ -1,0 +1,333 @@
+{
+  "version": "0.73.0",
+  "version_code": 74,
+  "status": "PASS",
+  "release_ready": true,
+  "substantive_improvements": [
+    {
+      "id": 1,
+      "title": "Главное меню и возврат в действующий забег",
+      "modules": "cavern_expedition73.rs; cavern_graphics73.rs; cavern.rs",
+      "change": "Собственная иллюстрированная заставка, отдельная от мира; возврат в меню не пересоздаёт забег.",
+      "evidence": "UI captures 01/02/12; Gate unchanged-frozen tests",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 2,
+      "title": "Выбор seed экспедиции",
+      "modules": "cavern_expedition73.rs",
+      "change": "8 исходных seeds и детерминированный выбор следующего; выбранный seed применяется только при старте.",
+      "evidence": "UI capture04 + real Seed(41) selection",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 3,
+      "title": "Безопасный новый забег и повтор",
+      "modules": "cavern.rs; cavern_expedition73.rs",
+      "change": "Подтверждение перед уничтожением живой экспедиции; повтор после глубины использует run_seed.",
+      "evidence": "UI capture11; expansion73_retry_replays_root_seed_after_descent",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 4,
+      "title": "Практическое руководство и контекстная помощь",
+      "modules": "cavern_expedition73.rs",
+      "change": "Отдельное доступное с меню руководство; совет на паузе выбирается по реальному риску, не по скрытой карте.",
+      "evidence": "UI capture03/10; source priority checks",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 5,
+      "title": "Сюжетная экспедиция с этапами и развязкой",
+      "modules": "cave_journey73.rs; cavern_expedition73.rs; cavern_hud63.rs",
+      "change": "4 собственных главы открываются настоящими печатями; цель меняется по прогрессу; после ворот можно вернуться с журналом или идти глубже.",
+      "evidence": "Chapter cap test; UI capture06/16; actual seal branches",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 6,
+      "title": "Полевые наблюдения с закрытием неизвестного",
+      "modules": "cave_journey73.rs; cavern_expedition73.rs",
+      "change": "8 тем открываются только от контакта, взаимодействия или победы; журнал не раскрывает материалы/врагов за стеной.",
+      "evidence": "notes_are_bounded_and_contact_specific; UI07",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 7,
+      "title": "Летопись и итоги экспедиции",
+      "modules": "cave_journey73.rs; cave_depth.rs; cavern.rs",
+      "change": "Время активной симуляции, путь, касты, победы, тайники, убежища и глубина сохраняются при спуске; доступны после смерти/возврата.",
+      "evidence": "expansion73_journal_persists_across_floor_not_retry; UI12/16",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 8,
+      "title": "Шесть семейств анимаций действий героя",
+      "modules": "cave_journey73.rs; cavern_graphics73.rs; hero73.rgba",
+      "change": "24 собственные позы полёта, плавания, приземления, урона, каста и смерти. Владение состоянием/возрастом в симуляции; прежние походка/idle сохранены.",
+      "evidence": "own_action_art_has_24_bounded_binary_frames; animation_age_is_simulation_owned; UI13/17",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 9,
+      "title": "Привязка руки, отдача и ограничение жезла стеной",
+      "modules": "cavern_graphics73.rs; cavern.rs",
+      "change": "Положение руки зависит от позы; визуальная отдача от настоящего каста; конец жезла останавливается на ближней стороне укрытия.",
+      "evidence": "muzzle_stops_on_near_side_of_wall",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 10,
+      "title": "Читаемые фазы атак врага",
+      "modules": "cave_creatures.rs; cave.rs; cavern_look57.rs",
+      "change": "Реальное предупреждение, рывок, подтверждённое действие, восстановление и получение урона выбирают различные позы без второго таймера атаки.",
+      "evidence": "Existing volley/windup/cover tests; actual commit sets recovery only",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 11,
+      "title": "Тяжёлое прерывание с устойчивостью",
+      "modules": "cave_creatures.rs; cave_blast.rs; cave.rs",
+      "change": "Подтверждённый тяжёлый hit срывает действие на .18с; .9с grace против stun-lock; минеральный guard требует большего урона.",
+      "evidence": "expansion73_heavy_impact_cancels_once_with_poise_grace; expansion73_armour_resists_small_interrupt",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 12,
+      "title": "Контактная анимация среды",
+      "modules": "cave_journey73.rs; cave_feedback.rs; cavern_graphics73.rs",
+      "change": "Шаги от расстояния по опоре, всплеск входа/выхода жидкости, пузырьки при расходе воздуха. Всё ограничено очередью и маской видимости.",
+      "evidence": "Queue cap tests; UI17; review masked cue production path",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 13,
+      "title": "Региональная глубина открытых полостей",
+      "modules": "cavern_graphics73.rs",
+      "change": "6 собственных world-locked задних рисунков по Province. Слой раньше растений/объектов и только в Air; твёрдые RGB не затрагиваются.",
+      "evidence": "Existing material70/shadow/light tests; source Air guard; UI17; no worldgen changes",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 14,
+      "title": "Разные опасные атмосферы и отдельный воздух",
+      "modules": "cave_journey73.rs; cave.rs; cavern_vitals.rs",
+      "change": "Вода/масло/пар/дым расходуют один запас воздуха с разным темпом; отдельный четвёртый индикатор и предупреждение.",
+      "evidence": "atmosphere_has_distinct_costs; UI17",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 15,
+      "title": "Разделение полёта и плавания",
+      "modules": "cave.rs; cave_journey73.rs",
+      "change": "Тяга в жидкости не сжигает полётное топливо. Сохранено восстановление на опоре, в том числе на дне; устранён обнаруженный маршрутный тупик.",
+      "evidence": "bug73_swimming_must_not_burn_flight_fuel; expansion73_supported_swimmer_can_restore_flight_reserve; u32MAX ablation",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 16,
+      "title": "Контактное покрытие по полному телу",
+      "modules": "cave_combat_materials.rs; cave.rs",
+      "change": "Вода/масло учитываются по реальному следу тела 7×17, а не 3 точкам. Завал не разрешает мыться сквозь стену; горение дополнительно расходует масляное покрытие.",
+      "evidence": "expansion73_coating_uses_side_contact_and_cannot_wash_through_solid; existing coating tests",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 17,
+      "title": "Раздельный слив содержимого сосуда",
+      "modules": "cave_flask.rs; cavern_expedition73.rs",
+      "change": "Смесь/вода/масло: выбирается имеющаяся жидкость, без удаления другой фазы или создания массы.",
+      "evidence": "selected_outlet_never_discards_other_layer; absent_selection_is_atomic; UI09",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 18,
+      "title": "Обливание конечным запасом воды",
+      "modules": "cave_flask.rs; cavern.rs",
+      "change": "Из сосуда переносятся реальные water cells к телу; масло не подменяет воду. Тушение/смывание наступает от контакта, а не кнопки.",
+      "evidence": "douse_moves_real_water_and_conserves_mass_heat_fuel; douse_is_blocked_by_cover; UI19/20 actual 192→164",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 19,
+      "title": "Диагностика конечного запаса",
+      "modules": "cave_flask.rs; cavern_expedition73.rs",
+      "change": "Отдельная панель: выбранный слив, водные порции, энтальпия и максимум тепла. Честные игровые единицы, не градусы.",
+      "evidence": "UI08/18/19/20; enthalpy conservation tests",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 20,
+      "title": "Прогноз продолжительного использования жезла",
+      "modules": "cavern_forecast73.rs; cavern.rs",
+      "change": "5 секунд клона настоящего интерпретатора: число снарядов, холостые циклы, остаток маны, номинальный урон. У покупки учитывается reset_cycle; стены/попадания не обещаются.",
+      "evidence": "pure_repeatable_and_nonnegative; paid_empty_attempts_are_counted_not_wait_frames; purchase_forecast_uses_real_reset_cycle_wait; UI14/15",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 21,
+      "title": "Возврат прежнего жезла в месте обмена",
+      "modules": "cave_loot.rs; cavern.rs",
+      "change": "Один предыдущий жезл остаётся в месте покупки на этом этаже. Двусторонний swap без копирования, пополнения маны или возврата золота; дистанция/LOS/живой герой обязательны.",
+      "evidence": "expansion73_reclaim_preserves_both_wands_without_money_or_copies; purchase atomicity tests",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    },
+    {
+      "id": 22,
+      "title": "Двухфазная покупка и замена",
+      "modules": "cavern_expedition73.rs; cavern.rs",
+      "change": "Перед покупкой отдельное подтверждение с ценой, слотом и прогнозом. Commit повторно проверяет доступность и деньги; отмена не меняет мир.",
+      "evidence": "UI prepared trade/confirm + existing purchase atomicity and range/death tests",
+      "classification": "Original Emberfield adaptation, not verified exact Noita parity"
+    }
+  ],
+  "confirmed_baseline_fixes": [
+    {
+      "id": "negative_damage",
+      "description": "Отрицательный урон лечил героя, недопустимый урон мог менять состояние",
+      "regression_test": "bug73_damage_must_not_heal_or_accept_nonfinite",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    },
+    {
+      "id": "purchase_mana_mirror",
+      "description": "После покупки активная мана/ожидание оставались от прежнего жезла до тика",
+      "regression_test": "bug73_purchase_updates_active_mirrors_immediately",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    },
+    {
+      "id": "swim_fuel",
+      "description": "Плавание тратило полётное топливо до применения водной кинематики",
+      "regression_test": "bug73_swimming_must_not_burn_flight_fuel",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    },
+    {
+      "id": "rest_through_wall",
+      "description": "Убежище срабатывало на расстоянии через твёрдую стену",
+      "regression_test": "bug73_rest_must_not_reach_through_wall",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    },
+    {
+      "id": "exit_through_wall",
+      "description": "Врата активировались через стену без линии доступа",
+      "regression_test": "bug73_exit_must_not_activate_through_wall",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    },
+    {
+      "id": "rest_mana_mirror",
+      "description": "После отдыха зеркальная мана отставала от пополненных жезлов на тик",
+      "regression_test": "bug73_rest_refreshes_mana_mirror_in_same_tick",
+      "evidence_before": "bugs-before.log",
+      "evidence_after": "release-tests-all.log"
+    }
+  ],
+  "deepened_mechanics": [
+    "Finite mixed flask: selective outlets and real-water dousing",
+    "Surface coatings: full footprint, wall exclusion, finite oily burn",
+    "Flight vs swimming: correct reserve ownership and supported recovery",
+    "Atmospheric breathing: distinct media and an independent reserve",
+    "Combat: confirmed heavy-hit interruption, poise grace and resistant guard",
+    "Wand ownership/economy: recoverable old loadout, atomic swaps, real-interpreter forecast"
+  ],
+  "tests": 1301,
+  "compiled_input_pins": 315,
+  "actual_linux_captures": 25,
+  "worlds_checked_unchanged": 66,
+  "main_routes_escaped": 8,
+  "natural_roundtrips": 5,
+  "natural_attempts": 7,
+  "previous_natural_roundtrips": 4,
+  "prepared_roundtrips": 12,
+  "prepared_attempts": 26,
+  "all_previously_successful_attempts_preserved": true,
+  "wand_decks": 4096,
+  "wand_oracle_states": 1978368,
+  "paired_cpu_summary": [
+    {
+      "scene": "idle71",
+      "baseline72_p50_ms": 0.576765,
+      "candidate73_p50_ms": 0.525989,
+      "candidate73_p95_ms": 0.755519,
+      "delta_ms": -0.05077599999999993
+    },
+    {
+      "scene": "combat71",
+      "baseline72_p50_ms": 0.563576,
+      "candidate73_p50_ms": 0.525348,
+      "candidate73_p95_ms": 0.696798,
+      "delta_ms": -0.03822799999999993
+    },
+    {
+      "scene": "crowd71",
+      "baseline72_p50_ms": 0.641385,
+      "candidate73_p50_ms": 0.611585,
+      "candidate73_p95_ms": 0.784773,
+      "delta_ms": -0.029799999999999938
+    },
+    {
+      "scene": "stress-dig72",
+      "baseline72_p50_ms": 0.674671,
+      "candidate73_p50_ms": 0.64394,
+      "candidate73_p95_ms": 0.809936,
+      "delta_ms": -0.030731000000000064
+    },
+    {
+      "scene": "stress-homing72",
+      "baseline72_p50_ms": 1.025755,
+      "candidate73_p50_ms": 0.99653,
+      "candidate73_p95_ms": 1.171577,
+      "delta_ms": -0.029224999999999945
+    },
+    {
+      "scene": "stress-bounce72",
+      "baseline72_p50_ms": 0.588554,
+      "candidate73_p50_ms": 0.556365,
+      "candidate73_p95_ms": 0.724968,
+      "delta_ms": -0.03218900000000002
+    }
+  ],
+  "paired_cpu_not_rendering_or_android_fps": true,
+  "apk_sha256": "c0f6a944750d4ea285dc84e2a561a047a6191cc6f147c542be3d78d5875f9f78",
+  "rejected_changes": [
+    {
+      "change": "Disable flight reserve recovery on submerged support",
+      "reason": "Regressed u32MAX route into a fuel-zero tank-bottom deadlock; reverted while keeping no flight-fuel spend for swimming.",
+      "evidence": "rejected-underwater-refill-routes.log; ablation-restored-refill-route.log"
+    }
+  ],
+  "physical_android_tested": false,
+  "exact_noita_parity": false,
+  "download_problem_resolved": false,
+  "limits": [
+    "No disk run save",
+    "No audio backend introduced",
+    "No new Wang generator or continuous world",
+    "No body-body solver",
+    "No physical Android install/touch/lifecycle/FPS/thermal validation",
+    "Original art/state machines and coefficients; exact closed Noita engine parity not claimed"
+  ],
+  "evidence_hashes": {
+    "artifacts/v73/release-build-android.log": "9964cdecdf8b604858e976efc9440baf0f957cb68c53bfe9cbfddb47769cc742",
+    "artifacts/v73/release-build-desktop.log": "8b2cc1bbf321d2137a7d14033f52cb8edea3e351e56c2ef79876af7530b89caf",
+    "artifacts/v73/release-clippy-audit42.log": "49a6177808009361f002a3c4ae6eb284c2e3da0f97fdb7ad8a6956fc4a652bef",
+    "artifacts/v73/release-clippy.log": "b18ba28f52d4f11f39508ad68905eab63c2aca95ff33d86d381883b2117211f8",
+    "artifacts/v73/release-combat-material-audit.log": "7a8cd3494196c4bba48908f22b1312b31f6afef5eeeece17cbfc1773ab9cea78",
+    "artifacts/v73/release-depth-routes.log": "3938c6ad02a16bd44ccf8dfb677cbab0458be8dcc5c891b559ace05a6b971073",
+    "artifacts/v73/release-flask-audit.log": "af18f8270e6f6219a8657019d6e8603c9e51c2308819a11f60e3ecbf5118fb15",
+    "artifacts/v73/release-fmt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/v73/release-generation-audit.log": "cf7dca3ebb7602b44de7192b9fc5e9fada6ecc8b12b3e8b88b6da8656f38af03",
+    "artifacts/v73/release-light-cpu.log": "7385b6a488b38103ef392bc74c20e729bc1be5e57a3199ab2f150149bd21ed70",
+    "artifacts/v73/release-light-sequence.log": "3b5d58ff90bd127d4414b508c494370cf5929f21d67ad053b109071959814027",
+    "artifacts/v73/release-natural-exploration.log": "5633307ab67e2e93b74e34a9faf93333cde98b6725ade70dc629dd2d97d6c9a6",
+    "artifacts/v73/release-reach-routes.log": "bf01263f37dde4d6403c20e23eb140ca97614e6f477be2753375282a4dc4a66b",
+    "artifacts/v73/release-routes-safe.log": "32a3c348d7ae4e0af58ced43e61f2cf5c85783fcdfe70aa18a6499169187b4ea",
+    "artifacts/v73/release-routes.log": "60d57e3f214fbf97ecb43cb87bd5899217ea33a69c5fa9230feb1b43666b8a2f",
+    "artifacts/v73/release-seam-roundtrips.log": "ce20a1ae0686390da05779813181d25f1566201ff990fdac31d9446efc729028",
+    "artifacts/v73/release-tests-all.log": "1f5db5d469853c9b940343b0c3365636da69cedcd6aff19d7cc2b6e6d5cc707b",
+    "artifacts/v73/release-wand-audit.log": "8328d3d79df2a6f7d72d0c0ca58318b5ac8df7e03ef51eb652341a04e14229ce"
+  }
+}

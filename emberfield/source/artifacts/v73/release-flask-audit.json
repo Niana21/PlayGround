@@ -1,0 +1,88 @@
+{
+  "capacity": 192,
+  "minimum_120fps_verified": false,
+  "new_materials": 0,
+  "new_rooms": 0,
+  "physical_android_tested": false,
+  "scenes": [
+    {
+      "exact_enthalpy_each_tick": true,
+      "exact_mass_each_tick": true,
+      "final_vessel": 192,
+      "final_world": 1768,
+      "initial_mass": 1960,
+      "scene": "finite_roundtrip_Water",
+      "ticks": 720,
+      "transferred": 576
+    },
+    {
+      "exact_enthalpy_each_tick": true,
+      "exact_mass_each_tick": true,
+      "final_vessel": 192,
+      "final_world": 1768,
+      "initial_mass": 1960,
+      "scene": "finite_roundtrip_Oil",
+      "ticks": 720,
+      "transferred": 576
+    },
+    {
+      "collected": 187,
+      "control_peak_burning_wood": 32,
+      "peak_steam": 10,
+      "samples": [
+        {
+          "control_burning": 8,
+          "control_wood": 32,
+          "steam": 0,
+          "tick": 1,
+          "treated_burning": 8,
+          "treated_wood": 32,
+          "vessel": 183
+        },
+        {
+          "control_burning": 14,
+          "control_wood": 32,
+          "steam": 10,
+          "tick": 30,
+          "treated_burning": 8,
+          "treated_wood": 32,
+          "vessel": 127
+        },
+        {
+          "control_burning": 24,
+          "control_wood": 24,
+          "steam": 0,
+          "tick": 90,
+          "treated_burning": 0,
+          "treated_wood": 25,
+          "vessel": 7
+        },
+        {
+          "control_burning": 0,
+          "control_wood": 0,
+          "steam": 0,
+          "tick": 180,
+          "treated_burning": 0,
+          "treated_wood": 25,
+          "vessel": 0
+        },
+        {
+          "control_burning": 0,
+          "control_wood": 0,
+          "steam": 0,
+          "tick": 360,
+          "treated_burning": 0,
+          "treated_wood": 25,
+          "vessel": 0
+        }
+      ],
+      "saved_wood_cells": 25,
+      "scene": "finite_carried_water_vs_same_fire_without_pour",
+      "treated_peak_burning_wood": 8,
+      "water_equivalent_each_tick_conserved": true
+    }
+  ],
+  "scope": "Prepared isolated finite scenes; live gravity/thermal/material ticks; not Android, not natural traversal; vessel is single-liquid and inert bounded inventory, no chemistry/pressure/bottle throwing",
+  "status": "PASS",
+  "version": "0.73.0"
+}

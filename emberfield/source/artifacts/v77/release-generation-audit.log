@@ -1,0 +1,4 @@
+   Compiling emberfield-sim v0.77.0 (/workspace/game/source/crates/sim)
+    Finished `release` profile [optimized] target(s) in 2.97s
+     Running `target/release/examples/world_audit /var/tmp/ember77-world-audit`
+PASS 66 distinct raster maps with full actor-route clearance; output/var/tmp/ember77-world-audit

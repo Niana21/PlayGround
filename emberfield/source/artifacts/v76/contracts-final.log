@@ -1,0 +1,43 @@
+   Compiling emberfield v0.76.0 (/home/user/emberfield/crates/game)
+    Finished `test` profile [unoptimized] target(s) in 13.50s
+     Running unittests src/lib.rs (/var/tmp/ember-v33-target/debug/deps/emberfield-8887213c0a3af032)
+
+running 35 tests
+test cavern::style76::tests::all_hero_pose_banks_receive_the_same_invulnerability_signal ... ok
+test cavern::style76::tests::buried_east_buttress_does_not_draw_a_bright_exposed_stripe ... ok
+test cavern::style76::tests::aiming_left_flips_enemy_body_coverage ... ok
+test cavern::style76::tests::coating_strength_follows_authoritative_remaining_amount ... ok
+test cavern::style76::tests::enemy_coating_and_contour_keep_solid_pixels_untouched ... ok
+test cavern::style76::tests::flight_modifiers_rotate_with_velocity_not_screen_axes ... ok
+test cavern::style76::tests::hand_to_wand_segment_cannot_cross_a_wall ... ok
+test cavern::style76::tests::hero_finish_stays_inside_authored_silhouette ... ok
+test cavern::style76::tests::footstep_dust_uses_the_actual_support_material ... ok
+test cavern::style76::tests::individual_idle_clocks_reach_distinct_rendered_frames ... ok
+test cavern::style76::tests::landing_is_a_contact_fan_not_a_solid_horizontal_bar ... ok
+test cavern::style76::tests::lazy_ink_can_switch_material_without_stale_or_speculative_family ... ok
+test cavern::style76::tests::mixed_bottle_is_quantized_from_real_fraction_not_capacity ... ok
+test cavern::style76::tests::lower_water_contact_preserves_the_frozen_terrain_contract ... ok
+test cavern::style76::tests::new_object_style_keeps_zero_visibility_strict ... ok
+test cavern::style76::tests::one_real_liquid_cell_is_not_drawn_as_an_empty_bottle ... ok
+test cavern::style76::tests::particle_expiry_fades_and_restores_caller_opacity ... ok
+test cavern::style76::tests::oil_splash_is_not_painted_like_water ... ok
+test cavern::style76::tests::prop_finish_preserves_all_thirteen_authored_silhouettes ... ok
+test cavern::style76::tests::projectile_trail_stops_at_first_obstruction ... ok
+test cavern::style76::tests::selective_contour_changes_values_not_body_coverage ... ok
+test cavern::style76::tests::stationary_projectile_has_no_false_four_pixel_tail ... ok
+test cavern::style76::tests::spark_fire_and_drill_do_not_share_the_same_head_icon ... ok
+test cavern::style76::tests::styled_bubble_stays_in_its_medium_and_restores_opacity ... ok
+test cavern::style76_tests::actual_style76_renderer_atlas ... ok
+test cavern::style76::tests::wet_coating_does_not_create_rectangular_or_floating_pixels ... ok
+test cavern::style76_tests::bubble_rim_does_not_escape_its_liquid ... ok
+test cavern::style76_tests::emissive_respects_solid_shadow_and_caller_opacity ... ok
+test cavern::style76_tests::fixtures_restore_caller_terrain_mask ... ok
+test cavern::style76_tests::object_layer_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::sprite_uses_source_alpha_not_just_nonzero ... ok
+test cavern::style76_tests::own_trace_restores_caller_terrain_mask ... ok
+test cavern::style76_tests::visible_emissive_not_starved_by_offscreen_shots ... ok
+test cavern::style76_tests::zero_length_line_blends_once_not_twice ... ok
+test cavern::style76_tests::water_refraction_does_not_ignore_zero_visibility ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 243 filtered out; finished in 5.54s
+

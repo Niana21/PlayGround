@@ -1,0 +1,170 @@
+{
+  "version": "0.77.0-candidate",
+  "frames": [
+    {
+      "file": "reports/v0.77-landscape/surface-start.png",
+      "sha256": "e4d48a38874ffb69079d340eb95e7c60d1f20b48c30702d82107192b0e2a8f2c",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          299.0,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 27
+      }
+    },
+    {
+      "file": "reports/v0.77-landscape/surface-chart-compact.png",
+      "sha256": "0a153a029dad768256b62425a8c464358b6ae86310482fcd10aa2243ec914f04",
+      "size": [
+        768,
+        432
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          299.0,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 27
+      }
+    },
+    {
+      "file": "reports/v0.77-landscape/surface-entrance.png",
+      "sha256": "4f6b8993602ff0924cf268ee16d14739f8eeff0260b1352e013ca48c674b813c",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": true,
+        "hero": [
+          509.7994689941406,
+          150.933349609375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 174
+      }
+    },
+    {
+      "file": "reports/v0.77-landscape/surface-descent.png",
+      "sha256": "4820936df3f7baa2090ec0d9d521f1f231208d7f2dd8783d7d77d433e208c12d",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 100.0,
+        "grounded": false,
+        "hero": [
+          581.9583129882812,
+          314.57757568359375
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 243
+      }
+    },
+    {
+      "file": "reports/v0.77-landscape/surface-ridge-flight.png",
+      "sha256": "fa8727e19ff9295e7e51dc5b4b69eb1537b78a4a2711345e1470227495a89ca0",
+      "size": [
+        1536,
+        864
+      ],
+      "source": "Actual Linux natural seed41 surface run; real keyboard inputs, no camera/hero/material preparation. Not Android.",
+      "sample": {
+        "blocked": false,
+        "depth": 1,
+        "dimensions": [
+          1184,
+          1728
+        ],
+        "entry": 509.0,
+        "fuel": 1.3333333730697632,
+        "grounded": false,
+        "hero": [
+          531.712158203125,
+          80.7686538696289
+        ],
+        "hp": 100.0,
+        "mana": 100.0,
+        "rooms": 96,
+        "shots": 0,
+        "tick": 183
+      }
+    }
+  ],
+  "checks": [
+    {
+      "no_jump_or_thrust": true,
+      "entered_by_keyboard": true
+    },
+    {
+      "jet_probe_ticks": 333,
+      "hero": [
+        531.712158203125,
+        80.19646453857422
+      ],
+      "no_ridge_bypass": true,
+      "not_blocked": true
+    }
+  ],
+  "binary_sha256": "cd58b0f5c11d822e3b6138cc80d3206b5f097f593f9b0082c07303d371fbf8ab",
+  "natural_start": true,
+  "hero_and_terrain_unedited": true,
+  "physical_android_tested": false,
+  "minimum_120fps_verified": false
+}

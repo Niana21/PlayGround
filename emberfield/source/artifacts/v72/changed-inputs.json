@@ -1,0 +1,39 @@
+{
+  "changed": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "android/app/build.gradle",
+    "android/app/src/main/AndroidManifest.xml",
+    "assets/i18n/en.json",
+    "assets/i18n/ru.json",
+    "crates/game/src/cavern.rs",
+    "crates/game/src/cavern_hud63.rs",
+    "crates/game/src/cavern_light71_tests.rs",
+    "crates/game/src/cavern_lighting67.rs",
+    "crates/game/src/cavern_shadow68_tests.rs",
+    "crates/game/src/cavern_shadow69_tests.rs",
+    "crates/game/src/cavern_view66.rs",
+    "crates/game/src/cavern_visibility67_tests.rs",
+    "crates/game/src/cavern_wand_ui.rs",
+    "crates/sim/examples/wand_audit62.rs",
+    "crates/sim/src/cave.rs",
+    "crates/sim/src/cave_combat_material_tests.rs",
+    "crates/sim/src/cave_combat_materials.rs",
+    "crates/sim/src/cave_creatures.rs",
+    "crates/sim/src/cave_ecology.rs",
+    "crates/sim/src/cave_flask.rs",
+    "crates/sim/src/cave_flask_tests.rs",
+    "crates/sim/src/cave_flora_tests.rs",
+    "crates/sim/src/cave_projectile71_tests.rs",
+    "crates/sim/src/cave_tempo_tests.rs",
+    "crates/sim/src/cave_wand.rs",
+    "crates/sim/src/cave_wand62_oracle.rs",
+    "crates/sim/src/cave_wand62_tests.rs",
+    "crates/sim/src/cave_wand_tests.rs"
+  ],
+  "added": [
+    "crates/sim/examples/sim_bench72.rs",
+    "crates/sim/src/cave_spells72.rs",
+    "crates/sim/src/cave_spells72_tests.rs"
+  ]
+}

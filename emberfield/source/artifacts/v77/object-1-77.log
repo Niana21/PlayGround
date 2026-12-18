@@ -1,0 +1,9 @@
+
+running 1 test
+test cavern::object77_bench::object77_cpu_benchmark ... OBJECT77 scene=0 p50_ms=0.00920 p95_ms=0.00956 digest=764baf011959feec
+OBJECT77 scene=1 p50_ms=0.24330 p95_ms=0.27411 digest=7487d34b845f333b
+OBJECT77 scene=2 p50_ms=0.30883 p95_ms=0.45007 digest=8b2a610c747aa994
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 314 filtered out; finished in 0.98s
+
