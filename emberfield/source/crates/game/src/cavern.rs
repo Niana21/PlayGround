@@ -1935,10 +1935,21 @@ fn draw_terrain_lit(
         }
     }
     for y in 0..HEIGHT as i32 {
+        let wy = oy + y;
+        // These values are invariant across the entire scanline. Hoisting them
+        // avoids repeating row-coordinate math and biome classification for
+        // every solid pixel without changing any per-pixel inputs or output.
+        let dy = wy as f32 - game.pos.y;
+        let dy2 = dy * dy;
+        let biome = Biome::at(wy as f32);
+        let biome_index = match biome {
+            Biome::Mine => 0,
+            Biome::Cistern => 1,
+            Biome::Cinders => 2,
+        };
         let mut province_row = None;
         for x in 0..WIDTH as i32 {
             let wx = ox + x;
-            let wy = oy + y;
             let mat = game.field.get(wx, wy);
             if mat == Matter::Air {
                 let bg = cache.background(game, wx, wy);
@@ -1984,28 +1995,24 @@ fn draw_terrain_lit(
                 index = flame_index(wx, wy, game.tick);
             }
             let dx = wx as f32 - game.pos.x;
-            let dy = wy as f32 - game.pos.y;
+            let distance_sq = dx * dx + dy2;
             let i = y as usize * WIDTH + x as usize;
             let mut hero = lighting.map_or_else(
-                || ((1. - ((dx * dx + dy * dy) / 18000.).min(1.)) * 31.) as usize,
+                || ((1. - (distance_sq / 18000.).min(1.)) * 31.) as usize,
                 |l| l.hero[i] as usize,
             );
             // Shadow belongs to the walkable air, not to the rock itself: a
             // slower, floored curve keeps solid matter legible at any distance
             // while open space still falls into darkness.
             if mat.solid() {
-                let far = ((1. - ((dx * dx + dy * dy) / 64000.).min(1.)) * 22.) as usize;
+                let far = ((1. - (distance_sq / 64000.).min(1.)) * 22.) as usize;
                 hero = hero.max(far).max(13);
             }
             let fire = cache.fire[i];
             let cool = lighting.map_or(0, |l| l.cool[i]);
             let level = hero.max(fire.max(cool) as usize * 31 / 255).min(31);
-            let biome = match Biome::at(wy as f32) {
-                Biome::Mine => 0,
-                Biome::Cistern => 1,
-                Biome::Cinders => 2,
-            };
-            let mut color = cache.shades[((biome * 18 + mat as usize) * 5 + index) * 32 + level];
+            let mut color =
+                cache.shades[((biome_index * 18 + mat as usize) * 5 + index) * 32 + level];
             color = province55::depth_color(wy, mat, index, level, color);
             if wy >= emberfield_sim::cave_world::GRID_TOP as i32
                 && matches!(mat, Matter::Rock | Matter::Soil | Matter::Sand)
