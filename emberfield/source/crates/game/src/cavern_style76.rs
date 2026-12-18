@@ -141,11 +141,13 @@ pub(super) fn hero(p: &mut Paint, g: &Cave, at: (i32, i32), walking: usize) {
         (g.wetness, g.oil_coat, g.blood_coat),
     );
 }
+fn enemy_frame_index(g: &Cave, f: &cave::Foe, clock: u32) -> usize {
+    let province = Province::at(g.world.seed, f.origin.x as i32, f.origin.y as i32);
+    (province as usize * 5 + f.kind.min(4) as usize) * 6 + (clock as usize / 4) % 6
+}
 pub(super) fn enemy(p: &mut Paint, g: &Cave, f: &cave::Foe, at: (i32, i32)) {
     let clock = look57::enemy_clock(f, g.tick, g.world.seed);
-    let province = Province::at(g.world.seed, f.origin.x as i32, f.origin.y as i32);
-    let frame = (province as usize * 5 + f.kind.min(4) as usize) * 6
-        + (clock as usize / 4) % 6;
+    let frame = enemy_frame_index(g, f, clock);
     let i = frame * 2304;
     let raw = &art52::ENEMIES[i..i + 2304];
     let flip = if f.warning != 0. || f.recovery > 0. {
@@ -478,6 +480,27 @@ mod tests {
             bounced: 0,
         }
     }
+    #[test]
+    fn enemy_skin_is_selected_by_spawn_province_and_does_not_flicker_on_travel() {
+        let g = lab();
+        let mut seen = std::collections::BTreeSet::new();
+        for province in Province::ALL {
+            let point = (5..W as i32 - 5)
+                .flat_map(|x| (220..H as i32 - 5).step_by(7).map(move |y| (x, y)))
+                .find(|&(x, y)| Province::at(g.world.seed, x, y) == province)
+                .expect("every province must have a sample point");
+            let mut f = foe();
+            f.kind = 2;
+            f.origin = V2::new(point.0 as f32, point.1 as f32);
+            f.pos = f.origin;
+            assert_eq!(enemy_frame_index(&g, &f, 0), province as usize * 30 + 12);
+            seen.insert(enemy_frame_index(&g, &f, 0) / 30);
+            f.pos = V2::new((point.0 + 80) as f32, point.1 as f32);
+            assert_eq!(enemy_frame_index(&g, &f, 0) / 30, province as usize);
+        }
+        assert_eq!(seen.len(), 6);
+    }
+
     #[test]
     fn all_hero_pose_banks_receive_the_same_invulnerability_signal() {
         let mut g = lab();
