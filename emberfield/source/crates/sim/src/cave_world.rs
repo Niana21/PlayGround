@@ -459,7 +459,11 @@ mod tests {
                 assert_eq!(w.room_at(room.center), i, "seed{seed} room{i}");
             }
             for landmark in &w.landmarks {
-                assert_eq!(w.room_at(landmark.center), landmark.room, "seed{seed} landmark");
+                assert_eq!(
+                    w.room_at(landmark.center),
+                    landmark.room,
+                    "seed{seed} landmark"
+                );
                 assert_eq!(w.rooms[landmark.room].province, landmark.province);
             }
             for &(spawn, _) in &w.enemy_spawns {
@@ -469,9 +473,12 @@ mod tests {
                     "seed{seed} spawn{spawn:?} mapped to room{room}"
                 );
             }
-            assert!(Province::ALL.into_iter().all(|province| {
-                w.rooms.iter().any(|room| room.province == province)
-            }), "seed{seed} missing province");
+            assert!(
+                Province::ALL
+                    .into_iter()
+                    .all(|province| { w.rooms.iter().any(|room| room.province == province) }),
+                "seed{seed} missing province"
+            );
         }
     }
 
