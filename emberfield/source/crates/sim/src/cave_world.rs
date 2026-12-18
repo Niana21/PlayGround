@@ -515,17 +515,28 @@ mod tests {
                 assert_eq!(w.rooms[landmark.room].province, landmark.province);
                 assert!(!w.rooms[landmark.room].refuge);
             }
-            for cache in &w.caches {
-                let located = w.room_at(cache.pos);
-                assert!(
-                    located == cache.room
-                        || w.edges.iter().any(|e| {
-                            (e.a == cache.room && e.b == located)
-                                || (e.b == cache.room && e.a == located)
-                        }),
-                    "cache seed={seed} origin={} located={located}",
-                    cache.room
-                );
+            for (cache_index, cache) in w.caches.iter().enumerate() {
+                let relocated = w.reaches.iter().find(|reach| reach.cache == Some(cache_index));
+                if let Some(reach) = relocated {
+                    // A bypass cache is deliberately placed on the curved reach,
+                    // not necessarily inside the rectangular chart cell of its
+                    // source room. Validate its owning edge and exact placement.
+                    assert!(
+                        reach.a == cache.room || reach.b == cache.room,
+                        "cache seed={seed} index={cache_index} is attached to an unrelated reach"
+                    );
+                    assert_eq!(
+                        cache.pos,
+                        reach.center(),
+                        "relocated cache seed={seed} index={cache_index}"
+                    );
+                } else {
+                    assert_eq!(
+                        w.room_at(cache.pos),
+                        cache.room,
+                        "ordinary cache seed={seed} index={cache_index}"
+                    );
+                }
             }
             for (pos, _) in &w.enemy_spawns {
                 let room = w.room_at(*pos);
