@@ -516,7 +516,10 @@ mod tests {
                 assert!(!w.rooms[landmark.room].refuge);
             }
             for (cache_index, cache) in w.caches.iter().enumerate() {
-                let relocated = w.reaches.iter().find(|reach| reach.cache == Some(cache_index));
+                let relocated = w
+                    .reaches
+                    .iter()
+                    .find(|reach| reach.cache == Some(cache_index));
                 if let Some(reach) = relocated {
                     // A bypass cache is deliberately placed on the curved reach,
                     // not necessarily inside the rectangular chart cell of its
