@@ -8,11 +8,15 @@ fn main() {
     let mut worlds = Vec::new();
     for seed in [0, 1, 2, 41, 42, 778] {
         let c = Cave::new(seed);
-        let mut cells = [[0usize; 12]; 6];
+        const MATTER_KIND_COUNT: usize = Matter::Gunpowder as usize + 1;
+        let mut cells = [[0usize; MATTER_KIND_COUNT]; 6];
         for y in 216..H - 5 {
             for x in 5..W - 5 {
                 let p = Province::at(seed, x as i32, y as i32) as usize;
-                cells[p][c.field.get(x as i32, y as i32) as usize] += 1;
+                let material = c.field.get(x as i32, y as i32) as usize;
+                *cells[p]
+                    .get_mut(material)
+                    .expect("unexpected Matter discriminant in province audit") += 1;
             }
         }
         let regions:Vec<_>=Province::ALL.into_iter().map(|p| {

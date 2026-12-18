@@ -1,0 +1,114 @@
+name: Emberfield source deep audit 0.81
+
+on:
+  pull_request:
+    branches:
+      - vibe/emberfield-noita-materials-615ed2
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Isolate each commit so a newer PR update cannot silently cancel a useful build.
+  group: emberfield-source-081-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Rust, world generation and asset verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: emberfield/source
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.90.0
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: emberfield/source -> target
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install asset QA dependencies
+        run: python -m pip install --disable-pip-version-check Pillow fonttools
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+      - name: Run Clippy with warnings denied
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Run all Rust tests
+        run: cargo test --locked --workspace --all-targets
+      - name: Validate pixel-art and localization assets
+        run: python scripts/check_assets.py
+      - name: Stress-check world graph and raster generation
+        run: cargo run --locked -p emberfield-sim --example world_audit -- "${RUNNER_TEMP}/ember-world-audit"
+      - name: Audit biome populations and finite material stocks
+        run: cargo run --locked -p emberfield-sim --example biome_audit46 -- "${RUNNER_TEMP}/biome-audit.json"
+      - name: Audit six provinces and vessel interactions
+        run: cargo run --locked -p emberfield-sim --example province_audit55 -- "${RUNNER_TEMP}/province-audit.json"
+      - name: Upload world and biome evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: emberfield-source-081-audit
+          path: |
+            ${{ runner.temp }}/ember-world-audit/
+            ${{ runner.temp }}/biome-audit.json
+            ${{ runner.temp }}/province-audit.json
+          if-no-files-found: error
+          retention-days: 14
+
+  android:
+    name: Android ARM64 debug APK and unsigned AAB
+    runs-on: ubuntu-latest
+    needs: verify
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: emberfield/source
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Record Android build toolchain
+        run: |
+          java -version
+          cd android
+          ./gradlew --version
+      - name: Install Android package QA dependency
+        run: python -m pip install --disable-pip-version-check Pillow
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0 ndk;28.2.13676358'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.90.0
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: emberfield/source -> target
+      - name: Install Android Rust target
+        run: rustup target add aarch64-linux-android
+      - name: Build Android APK and unsigned AAB
+        run: bash scripts/android.sh
+      - name: Verify APK and AAB integrity
+        run: python scripts/check_android.py
+      - name: Upload verified Android packages and integrity report
+        uses: actions/upload-artifact@v4
+        with:
+          name: emberfield-source-081-android-arm64
+          path: |
+            artifacts/emberfield-0.77.0-arm64-debug.apk
+            artifacts/emberfield-0.77.0-arm64-unsigned.aab
+            artifacts/package-integrity-v77.json
+            artifacts/*-v77.log
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

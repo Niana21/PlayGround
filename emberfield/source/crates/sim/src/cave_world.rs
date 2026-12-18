@@ -329,9 +329,30 @@ impl World {
         let row = (((p.y - GRID_TOP as f32).max(0.) as usize) / 120).min(ROWS - 1);
         row * COLS + col
     }
+    /// Resolve only positions inside the finite world. The legacy room_at()
+    /// remains clamped for UI queries; discovery must never reveal an edge room
+    /// because an invalid/non-finite actor position was supplied.
+    pub fn room_at_checked(&self, p: V2) -> Option<usize> {
+        if !p.x.is_finite()
+            || !p.y.is_finite()
+            || p.x < 0.0
+            || p.y < 0.0
+            || p.x >= crate::cave::W as f32
+            || p.y >= crate::cave::H as f32
+        {
+            return None;
+        }
+        if p.y < crate::cave::surface::HEIGHT as f32 {
+            return Some(self.start_room);
+        }
+        let col = (((p.x - 16.0).max(0.0) as usize) / 144).min(COLS - 1);
+        let row = (((p.y - GRID_TOP as f32).max(0.0) as usize) / 120).min(ROWS - 1);
+        Some(row * COLS + col)
+    }
     pub fn discover(&mut self, p: V2) {
-        let i = self.room_at(p);
-        self.visited[i] = true;
+        if let Some(i) = self.room_at_checked(p) {
+            self.visited[i] = true;
+        }
     }
     /// Public chart contains only discovered rooms; no unreached seal/reward reveal.
     pub fn chart(&self) -> Vec<Option<(Biome, bool)>> {
@@ -342,6 +363,11 @@ impl World {
             .collect()
     }
     pub fn route(&self, from: usize, to: usize) -> Vec<usize> {
+        // Public callers can supply arbitrary room IDs. Validate before indexing
+        // the fixed-size predecessor array; malformed graph edges are ignored too.
+        if from >= COUNT || to >= COUNT || from >= self.rooms.len() || to >= self.rooms.len() {
+            return Vec::new();
+        }
         let mut prev = [usize::MAX; COUNT];
         let mut q = VecDeque::from([from]);
         prev[from] = from;
@@ -357,7 +383,7 @@ impl World {
                 } else {
                     continue;
                 };
-                if prev[j] == usize::MAX {
+                if j < COUNT && j < self.rooms.len() && prev[j] == usize::MAX {
                     prev[j] = i;
                     q.push_back(j);
                 }
@@ -433,11 +459,104 @@ mod tests {
         false
     }
     #[test]
+    fn invalid_room_indices_return_an_empty_route_without_panicking() {
+        let w = World::plan(41);
+        assert!(w.route(COUNT, 0).is_empty());
+        assert!(w.route(0, COUNT).is_empty());
+        assert!(w.route(usize::MAX, usize::MAX).is_empty());
+        assert_eq!(w.route(w.start_room, w.start_room), vec![w.start_room]);
+
+        let mut malformed = w.clone();
+        malformed.edges.clear();
+        malformed.edges.push(Edge {
+            a: malformed.start_room,
+            b: COUNT,
+            shaft_x: 0.0,
+        });
+        assert!(malformed.route(malformed.start_room, 0).is_empty());
+    }
+    #[test]
     fn same_seed_same_plan_and_raster() {
         let a = World::plan(0);
         let b = World::plan(0);
         assert_eq!(a.traversal(), b.traversal());
         assert_eq!(a.rasterize().cells, b.rasterize().cells);
+    }
+    #[test]
+    fn room_addresses_landmarks_caches_and_enemy_spawns_agree_across_many_seeds() {
+        for seed in 0..256 {
+            let w = World::plan(seed);
+            let mut provinces = std::collections::BTreeSet::new();
+            for (i, room) in w.rooms.iter().enumerate() {
+                assert_eq!(
+                    w.room_at(room.center),
+                    i,
+                    "room center seed={seed} room={i}"
+                );
+                assert_eq!(
+                    Biome::at(room.center.y),
+                    room.biome,
+                    "biome seed={seed} room={i}"
+                );
+                assert_eq!(
+                    Province::at(seed, room.center.x as i32, room.center.y as i32),
+                    room.province,
+                    "province seed={seed} room={i}"
+                );
+                provinces.insert(room.province);
+            }
+            assert_eq!(provinces.len(), Province::ALL.len(), "seed={seed}");
+            for landmark in &w.landmarks {
+                assert_eq!(
+                    w.room_at(landmark.center),
+                    landmark.room,
+                    "landmark seed={seed}"
+                );
+                assert_eq!(w.rooms[landmark.room].province, landmark.province);
+                assert!(!w.rooms[landmark.room].refuge);
+            }
+            for (cache_index, cache) in w.caches.iter().enumerate() {
+                let relocated = w
+                    .reaches
+                    .iter()
+                    .find(|reach| reach.cache == Some(cache_index));
+                if let Some(reach) = relocated {
+                    // A bypass cache is deliberately placed on the curved reach,
+                    // not necessarily inside the rectangular chart cell of its
+                    // source room. Validate its owning edge and exact placement.
+                    assert!(
+                        reach.a == cache.room || reach.b == cache.room,
+                        "cache seed={seed} index={cache_index} is attached to an unrelated reach"
+                    );
+                    assert_eq!(
+                        cache.pos,
+                        reach.center(),
+                        "relocated cache seed={seed} index={cache_index}"
+                    );
+                } else {
+                    let owner = &w.rooms[cache.room];
+                    // Ordinary cache sites follow the physical chamber outline.
+                    // Organic chamber geometry may cross a rectangular chart-cell
+                    // boundary, so room_at(cache.pos) is not a valid ownership test.
+                    assert!(
+                        (cache.pos.x - owner.center.x).abs() <= 46.0,
+                        "ordinary cache seed={seed} index={cache_index} is too far from its owner"
+                    );
+                    assert_eq!(
+                        cache.pos,
+                        nature::cache_site(owner, roll(seed, 82, cache.room)),
+                        "ordinary cache seed={seed} index={cache_index} placement"
+                    );
+                }
+            }
+            for (pos, _) in &w.enemy_spawns {
+                let room = w.room_at(*pos);
+                assert!(
+                    !w.rooms[room].refuge,
+                    "enemy in refuge seed={seed} pos={pos:?}"
+                );
+            }
+        }
     }
     #[test]
     fn topology_and_scene_rolls_have_separate_domains() {
@@ -487,6 +606,24 @@ mod tests {
                 }
             }
         }
+    }
+    #[test]
+    fn invalid_positions_cannot_reveal_edge_rooms() {
+        let mut w = World::plan(71);
+        let before = w.chart().iter().flatten().count();
+        for p in [
+            V2::new(-1.0, 300.0),
+            V2::new(crate::cave::W as f32, 300.0),
+            V2::new(300.0, -1.0),
+            V2::new(300.0, crate::cave::H as f32),
+            V2::new(f32::NAN, 300.0),
+            V2::new(300.0, f32::INFINITY),
+        ] {
+            assert_eq!(w.room_at_checked(p), None);
+            w.discover(p);
+        }
+        assert_eq!(w.chart().iter().flatten().count(), before);
+        assert_eq!(w.room_at_checked(w.spawn), Some(w.start_room));
     }
     #[test]
     fn chart_does_not_leak_unexplored_rooms() {

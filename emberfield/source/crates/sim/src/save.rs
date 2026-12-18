@@ -149,9 +149,13 @@ impl Profile {
         Self::decode(&std::fs::read_to_string(path).map_err(|e| e.to_string())?)
     }
     pub fn store(&self, path: &Path) -> io::Result<()> {
-        if let Some(parent) = path.parent() {
-            std::fs::create_dir_all(parent)?;
-        }
+        // A bare relative filename has an empty parent (""). Use the current
+        // directory explicitly so directory creation and Unix fsync both work.
+        let parent = path
+            .parent()
+            .filter(|parent| !parent.as_os_str().is_empty())
+            .unwrap_or_else(|| Path::new("."));
+        std::fs::create_dir_all(parent)?;
         let bytes = serde_json::to_vec_pretty(self)?;
         let temp = path.with_extension("tmp");
         let mut file = std::fs::File::create(&temp)?;
@@ -160,9 +164,122 @@ impl Profile {
         file.sync_all()?;
         std::fs::rename(&temp, path)?;
         #[cfg(unix)]
-        if let Some(parent) = path.parent() {
-            std::fs::File::open(parent)?.sync_all()?;
-        }
+        std::fs::File::open(parent)?.sync_all()?;
         Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::{
+        path::PathBuf,
+        sync::atomic::{AtomicU64, Ordering},
+    };
+
+    static NEXT_TEST_FILE: AtomicU64 = AtomicU64::new(0);
+
+    fn relative_test_path() -> PathBuf {
+        let id = NEXT_TEST_FILE.fetch_add(1, Ordering::Relaxed);
+        PathBuf::from(format!(
+            ".emberfield-profile-test-{}-{id}.json",
+            std::process::id()
+        ))
+    }
+
+    fn encoded_with(field: &str, value: serde_json::Value) -> String {
+        let mut profile = serde_json::to_value(Profile::default()).unwrap();
+        profile[field] = value;
+        profile.to_string()
+    }
+
+    #[test]
+    fn version_one_migrates_legacy_low_fx_and_applies_defaults() {
+        let profile = Profile::decode(
+            r#"{"version":1,"best_seconds":12,"total_kills":34,"runs":5,"low_fx":true}"#,
+        )
+        .unwrap();
+
+        assert_eq!(profile.version, 4);
+        assert_eq!(profile.quality, Quality::Low);
+        assert_eq!(profile.fps_limit, 60);
+        assert!(profile.show_damage);
+        assert!(profile.lighting);
+        assert_eq!(profile.best_seconds, 12);
+        assert_eq!(profile.total_kills, 34);
+        assert_eq!(profile.runs, 5);
+    }
+
+    #[test]
+    fn supported_intermediate_versions_migrate_to_current_version() {
+        for version in [2, 3] {
+            let profile =
+                Profile::decode(&encoded_with("version", serde_json::Value::from(version)))
+                    .unwrap();
+            assert_eq!(profile.version, 4);
+        }
+    }
+
+    #[test]
+    fn decoder_rejects_unsupported_versions_and_invalid_settings() {
+        for version in [0, 5] {
+            assert!(
+                Profile::decode(&encoded_with("version", serde_json::Value::from(version),))
+                    .is_err()
+            );
+        }
+
+        let mut talents = serde_json::to_value(Profile::default()).unwrap();
+        talents["talents"][3] = serde_json::Value::from(6);
+        assert!(Profile::decode(&talents.to_string()).is_err());
+
+        assert!(Profile::decode(&encoded_with("fps_limit", serde_json::Value::from(45),)).is_err());
+    }
+
+    #[test]
+    fn reset_settings_preserves_progress_and_resets_preferences() {
+        let mut profile = Profile {
+            best_seconds: 321,
+            total_kills: 654,
+            runs: 7,
+            language: Language::En,
+            embers: 900,
+            talents: [1, 2, 3, 4, 5, 0],
+            quality: Quality::High,
+            fps_limit: 30,
+            show_damage: false,
+            screen_shake: false,
+            ..Profile::default()
+        };
+
+        profile.reset_settings();
+
+        assert_eq!(profile.best_seconds, 321);
+        assert_eq!(profile.total_kills, 654);
+        assert_eq!(profile.runs, 7);
+        assert_eq!(profile.language, Language::En);
+        assert_eq!(profile.embers, 900);
+        assert_eq!(profile.talents, [1, 2, 3, 4, 5, 0]);
+        assert_eq!(profile.quality, Quality::Balanced);
+        assert_eq!(profile.fps_limit, 60);
+        assert!(profile.show_damage);
+        assert!(profile.screen_shake);
+    }
+
+    #[test]
+    fn store_and_load_support_a_bare_relative_filename() {
+        let path = relative_test_path();
+        let profile = Profile {
+            best_seconds: 123,
+            total_kills: 456,
+            ..Profile::default()
+        };
+
+        let result = profile.store(&path);
+        assert!(result.is_ok(), "store failed for relative path: {result:?}");
+        let loaded = Profile::load(&path).unwrap();
+        assert_eq!(loaded, profile);
+
+        std::fs::remove_file(&path).unwrap();
     }
 }
