@@ -25,16 +25,15 @@ get() {
   return 1
 }
 
-echo "== APK (8 частей по ~3 МБ) =="
+echo "== APK (8 частей по ~3 МБ, с докачкой) =="
 for c in 00 01 02 03 04 05 06 07; do get "$BASE/chunks/apk_part_$c" "apk_part_$c"; done
 cat apk_part_* > "$APK"
 A=$(sha256sum "$APK" | cut -d' ' -f1)
 echo "APK archive sha256: $A"
 [ "$A" = "$APK_SHA" ] && echo "  OK" || echo "  ОШИБКА КОНТРОЛЬНОЙ СУММЫ!"
 
-echo "== ИСХОДНИКИ (2 части) =="
-for c in 00 01; do get "$BASE/chunks/src_part_$c" "src_part_$c"; done
-cat src_part_* > "$SRC"
+echo "== ИСХОДНИКИ (цельный архив ~4 МБ, с докачкой) =="
+get "$BASE/emberfield-source-0.77.0.7z" "$SRC"
 S=$(sha256sum "$SRC" | cut -d' ' -f1)
 echo "SOURCE archive sha256: $S"
 [ "$S" = "$SRC_SHA" ] && echo "  OK" || echo "  ОШИБКА КОНТРОЛЬНОЙ СУММЫ!"
