@@ -169,12 +169,10 @@ struct DevilPalette {
     shade: [u8; 3],
     light: [u8; 3],
     horn: [u8; 3],
-    horn_dark: [u8; 3],
     eye: [u8; 3],
     mouth: [u8; 3],
     fang: [u8; 3],
     metal: [u8; 3],
-    metal_dark: [u8; 3],
 }
 
 /// The cave foes' own palette: the purple bank with the ink outline, gold
@@ -186,12 +184,10 @@ const RED_DEVIL: DevilPalette = DevilPalette {
     shade: [62, 46, 80],
     light: [148, 114, 172],
     horn: [219, 176, 98],
-    horn_dark: [160, 120, 60],
     eye: [244, 218, 148],
     mouth: [20, 23, 34],
     fang: [235, 225, 205],
     metal: [182, 184, 196],
-    metal_dark: [116, 118, 132],
 };
 
 const SILHOUETTE_DEVIL: DevilPalette = DevilPalette {
@@ -201,12 +197,10 @@ const SILHOUETTE_DEVIL: DevilPalette = DevilPalette {
     shade: [16, 8, 18],
     light: [46, 22, 52],
     horn: [86, 62, 110],
-    horn_dark: [58, 40, 78],
     eye: [255, 74, 52],
     mouth: [8, 3, 8],
     fang: [120, 90, 110],
     metal: [70, 62, 92],
-    metal_dark: [46, 40, 62],
 };
 
 /// The Morning Star himself, painted by the image model and re-quantized to
