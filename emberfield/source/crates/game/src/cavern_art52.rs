@@ -2,7 +2,14 @@
 use super::*;
 pub(super) const ENEMIES: &[u8] = include_bytes!("../../../assets/cave/enemies80.rgba");
 pub(super) const PROPS: &[u8] = include_bytes!("../../../assets/cave/props54.rgba");
-pub(super) fn enemy(p: &mut Paint, at: (i32, i32), kind: u8, tick: u32, province: Province, flash: bool) {
+pub(super) fn enemy(
+    p: &mut Paint,
+    at: (i32, i32),
+    kind: u8,
+    tick: u32,
+    province: Province,
+    flash: bool,
+) {
     let frame = (province as usize * 5 + kind.min(4) as usize) * 6 + (tick as usize / 4) % 6;
     let i = frame * 24 * 24 * 4;
     p.sprite_tint(
@@ -135,7 +142,10 @@ mod tests {
                     let source_index = (SOURCE_BIOME[province] * 5 + kind) * 6 + frame;
                     let out = &ENEMIES[output_index * 2304..(output_index + 1) * 2304];
                     let src = &SOURCE[source_index * 2304..(source_index + 1) * 2304];
-                    assert!(skins.insert(out.to_vec()), "duplicate province skin {province}/{kind}/{frame}");
+                    assert!(
+                        skins.insert(out.to_vec()),
+                        "duplicate province skin {province}/{kind}/{frame}"
+                    );
                     for (dst, original) in out.chunks_exact(4).zip(src.chunks_exact(4)) {
                         assert_eq!(dst[3], original[3], "alpha/collision silhouette changed");
                     }
