@@ -105,10 +105,10 @@ jobs:
         with:
           name: emberfield-source-081-android-arm64
           path: |
-            artifacts/emberfield-0.77.0-arm64-debug.apk
-            artifacts/emberfield-0.77.0-arm64-unsigned.aab
-            artifacts/package-integrity-v77.json
-            artifacts/*-v77.log
+            emberfield/source/artifacts/emberfield-0.77.0-arm64-debug.apk
+            emberfield/source/artifacts/emberfield-0.77.0-arm64-unsigned.aab
+            emberfield/source/artifacts/package-integrity-v77.json
+            emberfield/source/artifacts/*-v77.log
           if-no-files-found: error
           compression-level: 0
           retention-days: 14
