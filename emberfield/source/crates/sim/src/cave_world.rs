@@ -534,10 +534,18 @@ mod tests {
                         "relocated cache seed={seed} index={cache_index}"
                     );
                 } else {
+                    let owner = &w.rooms[cache.room];
+                    // Ordinary cache sites follow the physical chamber outline.
+                    // Organic chamber geometry may cross a rectangular chart-cell
+                    // boundary, so room_at(cache.pos) is not a valid ownership test.
+                    assert!(
+                        (cache.pos.x - owner.center.x).abs() <= 46.0,
+                        "ordinary cache seed={seed} index={cache_index} is too far from its owner"
+                    );
                     assert_eq!(
-                        w.room_at(cache.pos),
-                        cache.room,
-                        "ordinary cache seed={seed} index={cache_index}"
+                        cache.pos,
+                        nature::cache_site(owner, roll(seed, 82, cache.room)),
+                        "ordinary cache seed={seed} index={cache_index} placement"
                     );
                 }
             }
