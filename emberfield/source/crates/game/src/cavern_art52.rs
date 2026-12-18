@@ -2,14 +2,7 @@
 use super::*;
 pub(super) const ENEMIES: &[u8] = include_bytes!("../../../assets/cave/enemies80.rgba");
 pub(super) const PROPS: &[u8] = include_bytes!("../../../assets/cave/props54.rgba");
-pub(super) fn enemy(
-    p: &mut Paint,
-    at: (i32, i32),
-    kind: u8,
-    tick: u32,
-    biome: Biome,
-    flash: bool,
-) {
+pub(super) fn enemy(p: &mut Paint, at: (i32, i32), kind: u8, tick: u32, biome: Biome, flash: bool) {
     // Compatibility helper for legacy preview paths: choose one canonical
     // province per depth band. The live renderer selects the actual room skin.
     let province = match biome {
