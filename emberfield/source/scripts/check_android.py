@@ -120,18 +120,18 @@ for hook in (
 ):
     assert hook not in native, f"Debug-only hook leaked into Android binary: {hook.decode()}"
 
+# These are the production assets included by the active Android game
+# modules (cavern.rs, cavern_art52.rs, cavern_graphics73.rs,
+# cavern_organic53.rs and cavern_style76.rs). Older atlas/map source packs
+# are not the runtime asset pipeline for this client.
 embedded_assets = [
     ROOT / "assets/fonts/EmberfieldPixel.ttf",
-    ROOT / "assets/sprites/atlas.png",
-    ROOT / "assets/sprites/actions.png",
-    ROOT / "assets/sprites/actions.json",
-    ROOT / "assets/sprites/atlas.json",
-    ROOT / "assets/maps/environment.json",
-    ROOT / "assets/maps/environment.png",
-    ROOT / "assets/i18n/ru.json",
-    ROOT / "assets/i18n/en.json",
+    ROOT / "assets/cave/enemies52.rgba",
+    ROOT / "assets/cave/props54.rgba",
+    ROOT / "assets/cave/hero73.rgba",
+    ROOT / "assets/cave/organic53.idx",
+    ROOT / "assets/cave/aerial77.rgba",
 ]
-embedded_assets.extend(ROOT / f"assets/maps/terrain_{index}.png" for index in range(8))
 for asset in embedded_assets:
     assert asset.is_file(), f"Source asset missing: {asset}"
     assert asset.read_bytes() in native, f"Native library does not embed current asset: {asset.name}"
