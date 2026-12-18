@@ -1,9 +1,6 @@
 name: Emberfield source deep audit 0.81
 
 on:
-  push:
-    branches:
-      - feat/source-deep-audit-081
   pull_request:
     branches:
       - vibe/emberfield-noita-materials-615ed2
@@ -13,8 +10,8 @@ permissions:
   contents: read
 
 concurrency:
-  # Push and pull_request events for the same head branch share one run slot.
-  group: emberfield-source-081-${{ github.event.pull_request.head.ref || github.ref_name }}
+  # Run once for PR updates; manual dispatch remains available for diagnostics.
+  group: emberfield-source-081-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
