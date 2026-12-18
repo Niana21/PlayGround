@@ -3,7 +3,7 @@
 from pathlib import Path
 from PIL import Image
 from fontTools.ttLib import TTFont
-import json,re
+import hashlib,json,re
 ROOT=Path(__file__).resolve().parents[1]
 ru=json.loads((ROOT/'assets/i18n/ru.json').read_text());en=json.loads((ROOT/'assets/i18n/en.json').read_text())
 assert ru.keys()==en.keys()
@@ -193,3 +193,38 @@ frame=Image.open(ROOT/'assets/sprites/ui-frame.png')
 assert frame.size==(64,64) and frame.getpixel((32,32))[3]==0
 assert frame.tobytes()==frame.resize((32,32),Image.Resampling.NEAREST).resize((64,64),Image.Resampling.NEAREST).tobytes()
 print('PASS:88regional functional tiles mapped to compact environment; UI frame has transparent centre and exact2px corners.')
+
+# Province-aware cave enemy art: all six regions have distinct authored skins,
+# every animation clip remains distinct, and the original alpha/collision masks
+# are preserved exactly from the matching depth-band source frame.
+art80=json.loads((ROOT/'assets/cave/art80-manifest.json').read_text())
+enemy80=(ROOT/'assets/cave/enemies80.rgba').read_bytes()
+enemy52=(ROOT/'assets/cave/enemies52.rgba').read_bytes()
+assert art80['frames']==180 and art80['frame_size']==[24,24]
+assert art80['provinces']==['Timber','Shale','Karst','Mycelium','Basalt','Oil']
+assert art80['source_sha256']==hashlib.sha256(enemy52).hexdigest()
+assert art80['sha256']==hashlib.sha256(enemy80).hexdigest()
+assert len(enemy80)==6*5*6*24*24*4
+source_biome=[0,0,1,1,2,2]
+for kind in range(5):
+ for frame in range(6):
+  skins=[]
+  for province in range(6):
+   oi=((province*5+kind)*6+frame)*2304
+   si=((source_biome[province]*5+kind)*6+frame)*2304
+   out=enemy80[oi:oi+2304];src=enemy52[si:si+2304]
+   assert out[3::4]==src[3::4],(province,kind,frame,'alpha mask changed')
+   assert set(out[3::4])<={0,255}
+   assert 25<sum(a>0 for a in out[3::4])<300
+   skins.append(out)
+  assert len(set(skins))==6,(kind,frame,'province skin duplicate')
+for province in range(6):
+ for kind in range(5):
+  frames=[]
+  for frame in range(6):
+   i=((province*5+kind)*6+frame)*2304
+   frames.append(enemy80[i:i+2304])
+  assert len(set(frames))==6,(province,kind,'animation frame duplicate')
+preview=Image.open(ROOT/'assets/cave/enemies80-preview.png').convert('RGBA')
+assert preview.size==(288,1440)
+print('PASS: 180 province-aware cave enemy frames; 6 distinct regional skins per role/frame; binary alpha masks unchanged; all 30 animation clips have 6 distinct frames.')
