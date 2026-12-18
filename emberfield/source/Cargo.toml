@@ -21,10 +21,14 @@ strip = "debuginfo"
 
 [profile.android]
 inherits = "release"
-opt-level = 2
+# Size-first: 'z' optimises aggressively for code size (smaller .so, smaller APK)
+# while keeping build fast (no cross-crate LTO, high codegen parallelism).
+opt-level = "z"
 lto = false
 codegen-units = 16
-strip = "symbols"
+# Strip ALL debug information (the .so ships inside the APK; symbols are only
+# needed by the host debugger, never on device). Big size win, zero runtime cost.
+strip = true
 
 # Cellular materials run at30Hz even in the debug Linux validation client.
 [profile.dev.package.emberfield-sim]

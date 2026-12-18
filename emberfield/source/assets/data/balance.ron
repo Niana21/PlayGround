@@ -41,10 +41,12 @@
         (id: "ash_bloom", hp: 80.0, speed: 24.0, damage: 11.0, radius: 10.0, xp: 7),
         (id: "spark_wraith", hp: 45.0, speed: 61.0, damage: 11.0, radius: 11.0, xp: 3),
         (id: "coil_acolyte", hp: 83.0, speed: 27.0, damage: 12.0, radius: 12.0, xp: 7),
-        (id: "glass_matriarch", hp: 3140.0, speed: 30.0, damage: 17.0, radius: 30.0, xp: 130),
-        (id: "mire_heart", hp: 3180.0, speed: 30.0, damage: 17.0, radius: 30.0, xp: 130),
-        (id: "ossuary_king", hp: 3220.0, speed: 30.0, damage: 17.0, radius: 30.0, xp: 130),
-        (id: "tide_leviathan", hp: 3260.0, speed: 30.0, damage: 17.0, radius: 30.0, xp: 130),
-        (id: "storm_archon", hp: 3300.0, speed: 30.0, damage: 17.0, radius: 30.0, xp: 130),
+        // Bosses now carry distinct stat lines matching their biome identity instead
+        // of five copies of one profile (hp/speed/damage/radius previously identical).
+        (id: "glass_matriarch", hp: 2600.0, speed: 40.0, damage: 15.0, radius: 27.0, xp: 120),
+        (id: "mire_heart", hp: 3900.0, speed: 23.0, damage: 19.0, radius: 32.0, xp: 135),
+        (id: "ossuary_king", hp: 3400.0, speed: 27.0, damage: 21.0, radius: 30.0, xp: 130),
+        (id: "tide_leviathan", hp: 3200.0, speed: 35.0, damage: 16.0, radius: 30.0, xp: 130),
+        (id: "storm_archon", hp: 3000.0, speed: 38.0, damage: 23.0, radius: 29.0, xp: 140),
     ],
 )

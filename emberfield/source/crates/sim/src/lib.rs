@@ -1342,9 +1342,9 @@ impl Game {
                 self.drop_loot(pos, LootKind::Hourglass);
             } else if (self.kills + 1).is_multiple_of(157) {
                 self.drop_loot(pos, LootKind::Bomb);
-            } else if self.kills.is_multiple_of(37) {
+            } else if self.kills.saturating_add(1).is_multiple_of(37) {
                 self.drop_loot(pos, LootKind::Heal);
-            } else if self.kills.is_multiple_of(79) {
+            } else if self.kills.saturating_add(1).is_multiple_of(79) {
                 self.drop_loot(pos, LootKind::Magnet);
             }
             if stage::behavior(kind) == 8 {

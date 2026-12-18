@@ -139,7 +139,7 @@ impl Game {
                     len += 1;
                 }
             }
-            let last = self.choices.len() - 1;
+            let last = self.choices.len().saturating_sub(1);
             self.choices[last] = pool[self.rng.next() as usize % len];
         }
         true
