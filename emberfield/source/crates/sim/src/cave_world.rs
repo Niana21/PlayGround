@@ -342,6 +342,11 @@ impl World {
             .collect()
     }
     pub fn route(&self, from: usize, to: usize) -> Vec<usize> {
+        // Public callers can supply arbitrary room IDs. Validate before indexing
+        // the fixed-size predecessor array; malformed graph edges are ignored too.
+        if from >= COUNT || to >= COUNT || from >= self.rooms.len() || to >= self.rooms.len() {
+            return Vec::new();
+        }
         let mut prev = [usize::MAX; COUNT];
         let mut q = VecDeque::from([from]);
         prev[from] = from;
@@ -357,7 +362,7 @@ impl World {
                 } else {
                     continue;
                 };
-                if prev[j] == usize::MAX {
+                if j < COUNT && j < self.rooms.len() && prev[j] == usize::MAX {
                     prev[j] = i;
                     q.push_back(j);
                 }
@@ -431,6 +436,14 @@ mod tests {
             }
         }
         false
+    }
+    #[test]
+    fn invalid_room_indices_return_an_empty_route_without_panicking() {
+        let w = World::plan(41);
+        assert!(w.route(COUNT, 0).is_empty());
+        assert!(w.route(0, COUNT).is_empty());
+        assert!(w.route(usize::MAX, usize::MAX).is_empty());
+        assert_eq!(w.route(w.start_room, w.start_room), vec![w.start_room]);
     }
     #[test]
     fn same_seed_same_plan_and_raster() {
