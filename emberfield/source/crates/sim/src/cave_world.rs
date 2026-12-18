@@ -461,6 +461,36 @@ mod tests {
         assert_eq!(a.rasterize().cells, b.rasterize().cells);
     }
     #[test]
+    fn room_addresses_landmarks_caches_and_enemy_spawns_agree_across_many_seeds() {
+        for seed in 0..256 {
+            let w = World::plan(seed);
+            let mut provinces = std::collections::BTreeSet::new();
+            for (i, room) in w.rooms.iter().enumerate() {
+                assert_eq!(w.room_at(room.center), i, "room center seed={seed} room={i}");
+                assert_eq!(Biome::at(room.center.y), room.biome, "biome seed={seed} room={i}");
+                assert_eq!(
+                    Province::at(seed, room.center.x as i32, room.center.y as i32),
+                    room.province,
+                    "province seed={seed} room={i}"
+                );
+                provinces.insert(room.province);
+            }
+            assert_eq!(provinces.len(), Province::ALL.len(), "seed={seed}");
+            for landmark in &w.landmarks {
+                assert_eq!(w.room_at(landmark.center), landmark.room, "landmark seed={seed}");
+                assert_eq!(w.rooms[landmark.room].province, landmark.province);
+                assert!(!w.rooms[landmark.room].refuge);
+            }
+            for cache in &w.caches {
+                assert_eq!(w.room_at(cache.pos), cache.room, "cache seed={seed}");
+            }
+            for (pos, _) in &w.enemy_spawns {
+                let room = w.room_at(*pos);
+                assert!(!w.rooms[room].refuge, "enemy in refuge seed={seed} pos={pos:?}");
+            }
+        }
+    }
+    #[test]
     fn topology_and_scene_rolls_have_separate_domains() {
         let a = World::plan(41);
         let b = World::plan(42);
