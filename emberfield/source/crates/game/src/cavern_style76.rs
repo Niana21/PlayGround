@@ -486,7 +486,11 @@ mod tests {
         let g = lab();
         let mut seen = std::collections::BTreeSet::new();
         for province in Province::ALL {
-            let room = g.world.rooms.iter().find(|r| r.province == province)
+            let room = g
+                .world
+                .rooms
+                .iter()
+                .find(|r| r.province == province)
                 .expect("every province must have a room");
             let mut f = foe();
             f.kind = 2;
