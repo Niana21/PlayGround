@@ -4,13 +4,14 @@ use emberfield_sim::{
     cave_world::{Biome, World},
 };
 fn main() {
+    const MATTER_KIND_COUNT: usize = Matter::Gunpowder as usize + 1;
     let mut rows = vec![];
     let mut all_kinds = std::collections::BTreeSet::new();
     let mut all_scenes = std::collections::BTreeSet::new();
     for seed in [0, 1, 2, 41, 42, 778] {
         let w = World::plan(seed);
         let f = w.rasterize();
-        let mut mats = [0usize; 12];
+        let mut mats = [0usize; MATTER_KIND_COUNT];
         let mut water = [0usize; 3];
         let mut wood = [0usize; 3];
         let mut enemies = [0usize; 5];
@@ -21,7 +22,9 @@ fn main() {
                 Biome::Cinders => 2,
             };
             for c in row {
-                mats[c.mat as usize] += 1;
+                *mats
+                    .get_mut(c.mat as usize)
+                    .expect("Matter discriminant exceeds the audited material table") += 1;
                 water[bi] += usize::from(c.mat == Matter::Water);
                 wood[bi] += usize::from(c.mat == Matter::Wood);
             }
