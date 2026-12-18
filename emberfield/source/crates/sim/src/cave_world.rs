@@ -444,6 +444,14 @@ mod tests {
         assert!(w.route(0, COUNT).is_empty());
         assert!(w.route(usize::MAX, usize::MAX).is_empty());
         assert_eq!(w.route(w.start_room, w.start_room), vec![w.start_room]);
+
+        let mut malformed = w.clone();
+        malformed.edges.push(Edge {
+            a: malformed.start_room,
+            b: COUNT,
+            shaft_x: 0.0,
+        });
+        assert!(malformed.route(malformed.start_room, 0).is_empty());
     }
     #[test]
     fn same_seed_same_plan_and_raster() {
