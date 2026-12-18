@@ -452,6 +452,30 @@ mod tests {
         assert_ne!(a.spawn, b.spawn);
     }
     #[test]
+    fn room_centres_landmarks_and_enemy_spawns_keep_their_chart_cell() {
+        for seed in 0..256 {
+            let w = World::plan(seed);
+            for (i, room) in w.rooms.iter().enumerate() {
+                assert_eq!(w.room_at(room.center), i, "seed{seed} room{i}");
+            }
+            for landmark in &w.landmarks {
+                assert_eq!(w.room_at(landmark.center), landmark.room, "seed{seed} landmark");
+                assert_eq!(w.rooms[landmark.room].province, landmark.province);
+            }
+            for &(spawn, _) in &w.enemy_spawns {
+                let room = w.room_at(spawn);
+                assert!(
+                    (w.rooms[room].center - spawn).length_sq() < 80_f32.powi(2),
+                    "seed{seed} spawn{spawn:?} mapped to room{room}"
+                );
+            }
+            assert!(Province::ALL.into_iter().all(|province| {
+                w.rooms.iter().any(|room| room.province == province)
+            }), "seed{seed} missing province");
+        }
+    }
+
+    #[test]
     fn route_rejects_out_of_range_room_ids() {
         let w = World::plan(41);
         assert!(w.route(COUNT, 0).is_empty());
