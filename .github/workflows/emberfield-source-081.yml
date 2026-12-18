@@ -92,7 +92,7 @@ jobs:
         with:
           name: emberfield-source-081-android-arm64
           path: |
-            artifacts/emberfield-0.26.0-arm64-debug.apk
-            artifacts/emberfield-0.26.0-arm64-unsigned.aab
+            artifacts/emberfield-0.77.0-arm64-debug.apk
+            artifacts/emberfield-0.77.0-arm64-unsigned.aab
           if-no-files-found: error
           retention-days: 14
