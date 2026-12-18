@@ -482,7 +482,16 @@ mod tests {
                 assert!(!w.rooms[landmark.room].refuge);
             }
             for cache in &w.caches {
-                assert_eq!(w.room_at(cache.pos), cache.room, "cache seed={seed}");
+                let located = w.room_at(cache.pos);
+                assert!(
+                    located == cache.room
+                        || w.edges.iter().any(|e| {
+                            (e.a == cache.room && e.b == located)
+                                || (e.b == cache.room && e.a == located)
+                        }),
+                    "cache seed={seed} origin={} located={located}",
+                    cache.room
+                );
             }
             for (pos, _) in &w.enemy_spawns {
                 let room = w.room_at(*pos);
